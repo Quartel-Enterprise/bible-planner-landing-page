@@ -38,9 +38,9 @@ on:
   workflow_run:
     workflows:
       - build
-      - claude-review
-      - claude-review-on-request
-      - claude-review-refs
+      - ai-review
+      - ai-review-on-request
+      - ai-review-refs
     types:
       - completed
 
@@ -154,7 +154,7 @@ jobs:
           fi
 
           # The pull request's current head is what gets judged, not the commit of the run that
-          # started this one: claude-review's run ends on the opening commit after it pushed its fix
+          # started this one: ai-review's run ends on the opening commit after it pushed its fix
           # commit. A draft can't be merged; marking it ready runs its
           # checks again. Two labeled pull requests can share a branch (one into two bases): one is
           # handled per run, and its merge or label change starts this workflow again for the other.
@@ -214,17 +214,17 @@ jobs:
 
           # A run whose job hasn't started yet has no check, so every check can be green while a
           # workflow still has a job to run. A run of the head commit counts as unfinished until it
-          # completes; its completion starts this workflow again. So does a claude-review run of an
+          # completes; its completion starts this workflow again. So does a ai-review run of an
           # earlier commit: it ends on the opening commit after pushing its fix commit, and its
-          # threads come last. Runs started by a label (claude-review-on-request, this one) don't
+          # threads come last. Runs started by a label (ai-review-on-request, this one) don't
           # count: their job is skipped for any other label, and a skipped run starts
           # nothing; a review on request shows as a pending check instead. The run that started this
           # one counts as complete whatever the listing says, which can lag behind the event.
           running=$(GH_TOKEN="$GITHUB_TOKEN" HEAD="$head" gh api --method GET "repos/$GH_REPO/actions/runs" \
             -f branch="$HEAD_BRANCH" -f event=pull_request -f per_page=100 \
             --jq '.workflow_runs[] | select(.status != "completed" and .id != (env.TRIGGER_RUN_ID | tonumber))
-              | select(.path | test("^\\.github/workflows/(claude-review-on-request|merge-when-green)\\.yml$") | not)
-              | select(.head_sha == env.HEAD or .path == ".github/workflows/claude-review.yml")
+              | select(.path | test("^\\.github/workflows/(ai-review-on-request|merge-when-green)\\.yml$") | not)
+              | select(.head_sha == env.HEAD or .path == ".github/workflows/ai-review.yml")
               | "\(.name) (\(.head_sha[:7]))"')
           if [ -n "$running" ]; then
             echo "#$pr still has workflows running:"
@@ -241,7 +241,7 @@ jobs:
       # "Require conversation resolution" enforces it for manual merges too (see docs/ci.md).
       - id: threads
         if: steps.green.outputs.pr != ''
-        uses: Quartel-Enterprise/claude-review/threads@1.4.0
+        uses: Quartel-Enterprise/ai-review/threads@2.1.0
         with:
           command: open-threads
           pull-request: ${{ steps.green.outputs.pr }}
