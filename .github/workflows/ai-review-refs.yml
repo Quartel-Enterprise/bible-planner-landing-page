@@ -1,6 +1,6 @@
-name: claude-review-refs
+name: ai-review-refs
 
-# Fails when the workflows pin different releases of Quartel-Enterprise/claude-review. The review and
+# Fails when the workflows pin different releases of Quartel-Enterprise/ai-review. The review and
 # the threads action merge-when-green uses have to agree on which threads are the review's, so a bump
 # that misses one `uses:` is caught here.
 on:
@@ -25,12 +25,12 @@ jobs:
           fetch-depth: 1
           persist-credentials: false
           sparse-checkout: .github/workflows
-      - name: Check that every claude-review ref is the same
+      - name: Check that every ai-review ref is the same
         run: |
-          refs=$(grep -rhoE 'Quartel-Enterprise/claude-review/[a-z-]+@[^[:space:]]+' .github/workflows | sed 's/.*@//' | sort -u)
+          refs=$(grep -rhoE 'Quartel-Enterprise/ai-review/[a-z-]+@[^[:space:]]+' .github/workflows | sed 's/.*@//' | sort -u)
           if [ "$(grep -c . <<< "$refs")" -gt 1 ]; then
-            echo "::error::The workflows pin different releases of Quartel-Enterprise/claude-review: $(tr '\n' ' ' <<< "$refs")Bump every uses: to the same one."
-            grep -rnE 'Quartel-Enterprise/claude-review/[a-z-]+@' .github/workflows
+            echo "::error::The workflows pin different releases of Quartel-Enterprise/ai-review: $(tr '\n' ' ' <<< "$refs")Bump every uses: to the same one."
+            grep -rnE 'Quartel-Enterprise/ai-review/[a-z-]+@' .github/workflows
             exit 1
           fi
-          echo "Every claude-review ref is ${refs:-absent}."
+          echo "Every ai-review ref is ${refs:-absent}."

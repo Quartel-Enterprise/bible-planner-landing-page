@@ -1,4 +1,4 @@
-name: claude-review
+name: ai-review
 
 # Reviews every pull request with Claude when it opens, fixes what it found, and pushes the fixes as
 # a commit to the pull request's branch. It then posts the findings as one review: the fixed ones in
@@ -10,7 +10,7 @@ name: claude-review
 #
 # The job fails only when the run itself does (an expired token, the timeout), never because of what
 # the review found. The fix commit, like every push after the pull request opens, isn't reviewed
-# again: adding the ai-review label does (claude-review-on-request), and that review only comments.
+# again: adding the ai-review label does (ai-review-on-request), and that review only comments.
 #
 # GitHub starts no pull_request workflow while the pull request conflicts with its base, so one opened
 # (or marked ready) with a conflict gets no review on that event. That is why pushes run this
@@ -59,7 +59,8 @@ jobs:
           fetch-depth: 1
           persist-credentials: false
 
-      - uses: Quartel-Enterprise/claude-review/review@1.4.0
+      - uses: Quartel-Enterprise/ai-review/review@2.1.0
         with:
-          oauth-token: ${{ secrets.CLAUDE_CODE_OAUTH_TOKEN }}
+          providers: claude
+          claude-oauth-token: ${{ secrets.CLAUDE_CODE_OAUTH_TOKEN }}
           fix: 'true'
