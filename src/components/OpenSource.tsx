@@ -18,7 +18,7 @@ export function OpenSource() {
         {
             icon: <Globe size={40} />,
             title: t('web_client'),
-            link: 'https://github.com/Quartel-Enterprise/bible-planner-web-client',
+            link: 'https://github.com/Quartel-Enterprise/bible-planner-landing-page',
             trackId: 'web'
         }
     ];
