@@ -11,7 +11,7 @@ export function OpenSource() {
     const openSourceProjects = [
         {
             icon: <Smartphone size={40} />,
-            title: t('mobile_client'),
+            title: t('client'),
             link: 'https://github.com/Quartel-Enterprise/bible-planner-client',
             trackId: 'mobile'
         },
