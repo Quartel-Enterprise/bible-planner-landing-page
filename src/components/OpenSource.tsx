@@ -12,7 +12,7 @@ export function OpenSource() {
         {
             icon: <Smartphone size={40} />,
             title: t('mobile_client'),
-            link: 'https://github.com/Quartel-Enterprise/bible-planner-mobile-client',
+            link: 'https://github.com/Quartel-Enterprise/bible-planner-client',
             trackId: 'mobile'
         },
         {
