@@ -42,8 +42,8 @@ A modern, multilingual landing page for the Bible Planner mobile application. Bu
 
 1. Clone the repository:
 ```bash
-git clone https://github.com/your-username/bible-planner-web-client.git
-cd bible-planner-web-client
+git clone https://github.com/your-username/bible-planner-landing-page.git
+cd bible-planner-landing-page
 ```
 
 2. Install dependencies:
