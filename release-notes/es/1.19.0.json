@@ -1,0 +1,59 @@
+{
+  "date": "2026-06-27",
+  "notes": [
+    {
+      "text": "La pantalla del plan de lectura tiene un aspecto nuevo y más bonito.",
+      "platforms": [
+        "all"
+      ]
+    },
+    {
+      "text": "Una tarjeta destacada en la parte superior muestra tu próxima lectura y se adapta a tu situación — empezando, lectura de hoy, al día, adelantado o retomando donde lo dejaste.",
+      "platforms": [
+        "all"
+      ]
+    },
+    {
+      "text": "Las semanas ahora se agrupan en 'Esta semana', 'A continuación' y 'Completadas', y puedes contraer o expandir los grupos a continuación y completadas.",
+      "platforms": [
+        "all"
+      ]
+    },
+    {
+      "text": "La tarjeta de progreso ahora muestra un anillo de progreso circular junto con tu racha de días seguidos.",
+      "platforms": [
+        "all"
+      ]
+    },
+    {
+      "text": "Un botón te lleva directo a tu lectura actual y la resalta brevemente.",
+      "platforms": [
+        "all"
+      ]
+    },
+    {
+      "text": "Marcar un día como leído ahora responde al instante.",
+      "platforms": [
+        "all"
+      ]
+    },
+    {
+      "text": "Mientras el plan de lectura se carga, ahora ves marcadores de posición suaves en lugar del indicador de carga.",
+      "platforms": [
+        "all"
+      ]
+    },
+    {
+      "text": "Los números y los botones para marcar el día ahora se animan suavemente a medida que cambia tu progreso.",
+      "platforms": [
+        "all"
+      ]
+    },
+    {
+      "text": "Mientras se carga la lista de versiones de la Biblia, ahora ves marcadores de posición suaves en lugar del indicador de carga.",
+      "platforms": [
+        "all"
+      ]
+    }
+  ]
+}

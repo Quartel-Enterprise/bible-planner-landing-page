@@ -1,0 +1,29 @@
+{
+  "date": "2026-01-09",
+  "notes": [
+    {
+      "text": "Introdução de carregamento para indicar que algumas configurações remotas estão sendo buscadas no servidor.",
+      "platforms": [
+        "all"
+      ]
+    },
+    {
+      "text": "Nova tela de paywall.",
+      "platforms": [
+        "all"
+      ]
+    },
+    {
+      "text": "Links para o web app.",
+      "platforms": [
+        "all"
+      ]
+    },
+    {
+      "text": "Nova tela de livros que permite acompanhar o progresso, realizar buscas, aplicar filtros, ordenar e favoritar.",
+      "platforms": [
+        "all"
+      ]
+    }
+  ]
+}

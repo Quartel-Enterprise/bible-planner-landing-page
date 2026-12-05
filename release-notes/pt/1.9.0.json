@@ -1,0 +1,23 @@
+{
+  "date": "2026-01-13",
+  "notes": [
+    {
+      "text": "Refatoração da tela \"Mais\" para melhor organização e usabilidade.",
+      "platforms": [
+        "all"
+      ]
+    },
+    {
+      "text": "Exibição da versão atual do aplicativo na tela \"Mais\".",
+      "platforms": [
+        "all"
+      ]
+    },
+    {
+      "text": "A detecção da versão atual do aplicativo agora é dinâmica nas notas de lançamento.",
+      "platforms": [
+        "all"
+      ]
+    }
+  ]
+}

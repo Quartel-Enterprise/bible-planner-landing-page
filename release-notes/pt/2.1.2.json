@@ -1,0 +1,41 @@
+{
+  "date": "2026-07-23",
+  "notes": [
+    {
+      "text": "Corrigido um problema que podia fechar o app sozinho ao tocar em voltar rápido demais.",
+      "platforms": [
+        "all"
+      ]
+    },
+    {
+      "text": "Corrigido um problema que podia fechar o app ao abrir de novo o Estudo do dia com o aparelho na horizontal.",
+      "platforms": [
+        "all"
+      ]
+    },
+    {
+      "text": "Removido um espaço vazio que aparecia na lateral de painéis exibidos no centro da tela, como o seletor de tema em telas maiores.",
+      "platforms": [
+        "all"
+      ]
+    },
+    {
+      "text": "O cartão de 'Gerando estudo' e os avisos do app não ficam mais sobre a barra de navegação inferior: agora ficam logo acima dela e descem até a borda da tela quando a barra some conforme você rola.",
+      "platforms": [
+        "all"
+      ]
+    },
+    {
+      "text": "Agora você pode dispensar o cartão de 'Estudo do dia pronto' com um 'X', sem precisar abrir o estudo.",
+      "platforms": [
+        "all"
+      ]
+    },
+    {
+      "text": "Corrigido um problema em que, com o aparelho na horizontal, parte do conteúdo (como a lista de livros e o painel do Estudo do dia) ficava escondida atrás dos botões de navegação do Android; agora o conteúdo aparece por completo.",
+      "platforms": [
+        "android"
+      ]
+    }
+  ]
+}

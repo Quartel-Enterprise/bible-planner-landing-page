@@ -1,0 +1,11 @@
+{
+  "date": "2026-08-15",
+  "notes": [
+    {
+      "text": "La solicitud de permiso para notificaciones ya no aparece al abrir la app: ahora solo se pide cuando empiezas a descargar una versión de la Biblia, que es cuando se usan las notificaciones de progreso de la descarga.",
+      "platforms": [
+        "all"
+      ]
+    }
+  ]
+}

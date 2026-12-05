@@ -1,0 +1,11 @@
+{
+  "date": "2026-09-28",
+  "notes": [
+    {
+      "text": "Na tela Marcações, voltar pelo botão ou gesto do sistema com a busca aberta agora apenas fecha a busca, em vez de sair da tela.",
+      "platforms": [
+        "all"
+      ]
+    }
+  ]
+}

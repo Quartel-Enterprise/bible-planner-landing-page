@@ -1,0 +1,11 @@
+{
+  "date": "2026-07-15",
+  "notes": [
+    {
+      "text": "Se corrigió un problema que podía cerrar tu sesión por sí solo en algunos casos.",
+      "platforms": [
+        "all"
+      ]
+    }
+  ]
+}

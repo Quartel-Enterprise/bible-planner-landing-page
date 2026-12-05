@@ -1,0 +1,17 @@
+{
+  "date": "2025-12-14",
+  "notes": [
+    {
+      "text": "Substituição do ícone para mudar o tema na tela de planos de leitura.",
+      "platforms": [
+        "all"
+      ]
+    },
+    {
+      "text": "Exibição de mensagem no snackbar quando não há progresso de leitura para excluir.",
+      "platforms": [
+        "all"
+      ]
+    }
+  ]
+}

@@ -4,8 +4,10 @@
   "version": "0.0.0",
   "type": "module",
   "scripts": {
-    "dev": "vite",
-    "build": "tsc -b && vite build",
+    "dev": "npm run build:release-notes && vite",
+    "build": "npm run build:release-notes && tsc -b && vite build",
+    "build:release-notes": "node scripts/build-release-notes.mjs",
+    "check:release-notes": "node scripts/build-release-notes.mjs --check",
     "lint": "eslint .",
     "preview": "vite preview"
   },

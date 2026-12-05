@@ -1,0 +1,17 @@
+{
+  "date": "2026-02-27",
+  "notes": [
+    {
+      "text": "Bíblia disponible para descargar y leer en modo offline.",
+      "platforms": [
+        "all"
+      ]
+    },
+    {
+      "text": "Los usuarios ahora pueden seleccionar el texto de la sinopsis del libro.",
+      "platforms": [
+        "all"
+      ]
+    }
+  ]
+}

@@ -1,0 +1,23 @@
+{
+  "date": "2026-01-05",
+  "notes": [
+    {
+      "text": "Nova tela \"Mais\", focada em configurações gerais e links úteis.",
+      "platforms": [
+        "all"
+      ]
+    },
+    {
+      "text": "Correção da rolagem em algumas telas no formato paisagem.",
+      "platforms": [
+        "all"
+      ]
+    },
+    {
+      "text": "Uso de cartões na interface do usuário para listas de passagens na tela de detalhes do dia.",
+      "platforms": [
+        "all"
+      ]
+    }
+  ]
+}

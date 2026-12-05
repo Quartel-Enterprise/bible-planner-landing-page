@@ -1,0 +1,42 @@
+name: release-notes
+
+# Fails when a version's file under release-notes/ has something the apps can't read, or a language's notes aren't
+# English's: see scripts/build-release-notes.mjs and docs/release-notes.md. Run it locally with
+# npm run check:release-notes. merge-when-green waits for it.
+on:
+  pull_request:
+    paths:
+      - '.github/workflows/release-notes.yml'
+      - 'scripts/build-release-notes.mjs'
+      - 'release-notes/**'
+  push:
+    branches:
+      - main
+    paths:
+      - '.github/workflows/release-notes.yml'
+      - 'scripts/build-release-notes.mjs'
+      - 'release-notes/**'
+
+permissions:
+  contents: read
+
+concurrency:
+  group: ${{ github.workflow }}-${{ github.event.pull_request.number || github.ref }}
+  cancel-in-progress: true
+
+jobs:
+  release-notes:
+    runs-on: ubuntu-latest
+    timeout-minutes: 5
+    steps:
+      - uses: actions/checkout@v7
+        with:
+          fetch-depth: 1
+          persist-credentials: false
+
+      - uses: actions/setup-node@v7
+        with:
+          node-version: 24
+
+      # No dependencies to install: the check is plain Node.
+      - run: node scripts/build-release-notes.mjs --check

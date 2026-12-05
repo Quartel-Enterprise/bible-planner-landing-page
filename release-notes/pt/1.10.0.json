@@ -1,0 +1,29 @@
+{
+  "date": "2026-01-14",
+  "notes": [
+    {
+      "text": "Nova tela de detalhes do livro para acompanhar seu progresso capítulo a capítulo.",
+      "platforms": [
+        "all"
+      ]
+    },
+    {
+      "text": "Acessibilidade aprimorada para o botão de favorito.",
+      "platforms": [
+        "all"
+      ]
+    },
+    {
+      "text": "Carregamento de configurações dinâmicas aprimorado para evitar problemas de sincronização.",
+      "platforms": [
+        "ios"
+      ]
+    },
+    {
+      "text": "Adicionadas descrições localizadas de permissão de rede.",
+      "platforms": [
+        "ios"
+      ]
+    }
+  ]
+}

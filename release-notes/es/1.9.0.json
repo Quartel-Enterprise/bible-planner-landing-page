@@ -1,0 +1,23 @@
+{
+  "date": "2026-01-13",
+  "notes": [
+    {
+      "text": "Rediseño de la pantalla \"Más\" para una mejor organización y usabilidad.",
+      "platforms": [
+        "all"
+      ]
+    },
+    {
+      "text": "Visualización de la versión actual de la aplicación en la pantalla \"Más\".",
+      "platforms": [
+        "all"
+      ]
+    },
+    {
+      "text": "La detección de la versión actual de la aplicación ahora es dinámica en las notas de lanzamiento.",
+      "platforms": [
+        "all"
+      ]
+    }
+  ]
+}

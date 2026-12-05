@@ -1,0 +1,17 @@
+{
+  "date": "2025-12-14",
+  "notes": [
+    {
+      "text": "Replace icon for change theme in the reading plans screen.",
+      "platforms": [
+        "all"
+      ]
+    },
+    {
+      "text": "Show snackbar message when no reading progress to delete.",
+      "platforms": [
+        "all"
+      ]
+    }
+  ]
+}

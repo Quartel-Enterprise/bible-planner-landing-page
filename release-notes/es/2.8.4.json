@@ -1,0 +1,17 @@
+{
+  "date": "2026-09-07",
+  "notes": [
+    {
+      "text": "En la pantalla del Pro, el botón de suscribirse ahora es más corto y muestra el precio completo del plan elegido, sin cortarlo en pantallas pequeñas.",
+      "platforms": [
+        "all"
+      ]
+    },
+    {
+      "text": "Se corrigió un problema que en casos raros podía cerrar la app sola al pasar entre pantallas que leen tus datos guardados — por ejemplo, al aplicar resaltados a versículos uno tras otro en la pantalla de lectura.",
+      "platforms": [
+        "android"
+      ]
+    }
+  ]
+}

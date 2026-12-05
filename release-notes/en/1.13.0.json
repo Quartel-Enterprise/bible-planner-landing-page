@@ -1,0 +1,17 @@
+{
+  "date": "2026-05-18",
+  "notes": [
+    {
+      "text": "Fix extra whitespace below the search bar on the books screen.",
+      "platforms": [
+        "all"
+      ]
+    },
+    {
+      "text": "You can now change the app language from the 'More' screen. English, Portuguese (Brazil), and Spanish are available.",
+      "platforms": [
+        "all"
+      ]
+    }
+  ]
+}

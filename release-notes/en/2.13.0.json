@@ -1,0 +1,51 @@
+{
+  "date": "2026-10-12",
+  "notes": [
+    {
+      "text": "Fixed a problem that could stop changes made on another device from showing up right away after you came back to the app.",
+      "platforms": [
+        "all"
+      ]
+    },
+    {
+      "text": "With the app in English, the Bible version picked by default is now the New International Version (NIV) instead of the World English Bible (WEB). If you already chose a version, it stays the same.",
+      "platforms": [
+        "all"
+      ]
+    },
+    {
+      "text": "Fixed the AI chat losing the text you typed right before leaving the conversation: it is now still there when you come back.",
+      "platforms": [
+        "all"
+      ]
+    },
+    {
+      "text": "Listening to a chapter now sounds much more natural: the Bible is narrated by AI-generated voices, with a narrator, a voice for God, another for Jesus and different voices for the characters in each dialogue. To listen, sign in to your account and be online; the chapters you have already heard stay on your device and play even without a connection.",
+      "platforms": [
+        "android",
+        "ios"
+      ]
+    },
+    {
+      "text": "On the free plan, when no video is available to unlock a chapter, your first chapter of the day is now free.",
+      "platforms": [
+        "android",
+        "ios"
+      ]
+    },
+    {
+      "text": "While you listen to a chapter, the word being read is now highlighted in the text, both in the player and on the reading screen. You can turn it off with \"Highlight the word being read\" in the player.",
+      "platforms": [
+        "android",
+        "ios"
+      ]
+    },
+    {
+      "text": "On phones, the player for listening to a chapter no longer takes up almost the whole screen: it now has the same maximum height as the Bible versions screen.",
+      "platforms": [
+        "android",
+        "ios"
+      ]
+    }
+  ]
+}

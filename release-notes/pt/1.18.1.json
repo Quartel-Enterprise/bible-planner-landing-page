@@ -1,0 +1,11 @@
+{
+  "date": "2026-06-24",
+  "notes": [
+    {
+      "text": "Corrigido um piscar rápido ao reabrir o app, em que suas informações de conta e o status Pro podiam aparecer momentaneamente como se ainda estivessem carregando.",
+      "platforms": [
+        "all"
+      ]
+    }
+  ]
+}

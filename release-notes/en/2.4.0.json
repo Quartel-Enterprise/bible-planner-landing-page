@@ -1,0 +1,101 @@
+{
+  "date": "2026-08-05",
+  "notes": [
+    {
+      "text": "Fixed a problem that could show an error on the Bible versions screen even with a working internet connection.",
+      "platforms": [
+        "all"
+      ]
+    },
+    {
+      "text": "When a Bible version you downloaded receives text corrections, the app now lets you know on launch and shows an update button in the versions list — you choose when to download the new text.",
+      "platforms": [
+        "all"
+      ]
+    },
+    {
+      "text": "The Bible versions list now shows the size of each version, and downloads in progress or paused show how much has been downloaded plus a progress bar.",
+      "platforms": [
+        "all"
+      ]
+    },
+    {
+      "text": "The Bible version update notice is now clearer, showing the size of each version next to its name.",
+      "platforms": [
+        "all"
+      ]
+    },
+    {
+      "text": "The app no longer downloads a Bible version on its own the first time you open it: you now choose when to download it, with a button right on the reading screen (showing size and progress) or on the versions screen — a download left halfway is still resumed.",
+      "platforms": [
+        "all"
+      ]
+    },
+    {
+      "text": "When the Bible version includes section headings (like \"The Creation\" before Genesis 1:1), they now show up on the reading screen.",
+      "platforms": [
+        "all"
+      ]
+    },
+    {
+      "text": "Fixed a problem that could stop the app from letting you know that a Bible version you already downloaded has new text, such as the section headings.",
+      "platforms": [
+        "all"
+      ]
+    },
+    {
+      "text": "On the adjust photo screen, besides dragging and zooming, you can now mirror your profile photo horizontally or vertically and turn it a quarter at a time.",
+      "platforms": [
+        "all"
+      ]
+    },
+    {
+      "text": "Fixed a problem that made an already downloaded and up-to-date Bible version show the update notice again.",
+      "platforms": [
+        "all"
+      ]
+    },
+    {
+      "text": "Fixed a problem that made a Bible version download stall midway and only move again after pausing and resuming; downloads now also retry on their own when the connection fails.",
+      "platforms": [
+        "all"
+      ]
+    },
+    {
+      "text": "New Bible versions now show up in the list as soon as they become available, without having to close and reopen the app.",
+      "platforms": [
+        "all"
+      ]
+    },
+    {
+      "text": "Fixed a problem that could leave the Bible versions list stuck and out of date when the device clock was set back.",
+      "platforms": [
+        "all"
+      ]
+    },
+    {
+      "text": "The version tag now shows up to three letters and no longer breaks into two lines, like RVR for the Reina-Valera 1960.",
+      "platforms": [
+        "all"
+      ]
+    },
+    {
+      "text": "For those using the app in Spanish, the Bible version that comes already selected is now the Reina-Valera 1960 instead of an English one.",
+      "platforms": [
+        "all"
+      ]
+    },
+    {
+      "text": "Dynamic colors, which tint the app with the colors of your wallpaper, now come turned off — if you like them, just turn them on in the theme screen.",
+      "platforms": [
+        "android"
+      ]
+    },
+    {
+      "text": "The app icon now follows the system icon theme: if you choose icons with a custom color, the Bible Planner icon changes color too.",
+      "platforms": [
+        "android"
+      ]
+    }
+  ]
+}

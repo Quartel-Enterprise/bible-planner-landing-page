@@ -1,0 +1,41 @@
+{
+  "date": "2026-07-13",
+  "notes": [
+    {
+      "text": "New: AI Daily Study — generate an analysis of each day's readings, with an overview, historical context, and questions for reflection.",
+      "platforms": [
+        "all"
+      ]
+    },
+    {
+      "text": "Redesigned the Pro screen, theme picker, language picker, and Bible version picker for a cleaner, more consistent look.",
+      "platforms": [
+        "all"
+      ]
+    },
+    {
+      "text": "New 'Support & comments' section on the profile screen: contact support with a ready-made email, or rate the app directly on the store. On Android, rating now opens Google Play's review dialog right inside the app.",
+      "platforms": [
+        "all"
+      ]
+    },
+    {
+      "text": "You can now check for updates from the profile screen, and the app lets you know when a new version is available. On Android you can download and install the update without leaving the app.",
+      "platforms": [
+        "all"
+      ]
+    },
+    {
+      "text": "New Account details screen: see your login method and sign-in history, and manage every device connected to your account — rename a device or remotely sign it out.",
+      "platforms": [
+        "all"
+      ]
+    },
+    {
+      "text": "Switching between the Plans, Books, and More tabs now uses a smooth fade instead of a sliding animation.",
+      "platforms": [
+        "ios"
+      ]
+    }
+  ]
+}

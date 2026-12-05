@@ -1,0 +1,11 @@
+{
+  "date": "2026-06-26",
+  "notes": [
+    {
+      "text": "Se corrigió la posición de los botones de acceso rápido en la pantalla del plan de lectura, que podían quedar ocultos detrás de la barra de navegación del teléfono, superponerse al último día de la lista o dejar un espacio vacío grande encima de ellos.",
+      "platforms": [
+        "all"
+      ]
+    }
+  ]
+}

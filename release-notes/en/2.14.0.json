@@ -1,0 +1,47 @@
+{
+  "date": "2026-10-13",
+  "notes": [
+    {
+      "text": "When you are behind in your plan, the \"Resume reading\" button now opens the reader right at the first chapter of the day you haven't read yet, without going through the day screen first.",
+      "platforms": [
+        "all"
+      ]
+    },
+    {
+      "text": "On the Books tab, the choice between Old and New Testament is now a button with a menu, with a new \"All\" option that comes selected and shows every book of the Bible at once. If you had already picked one of the testaments, your choice stays the same.",
+      "platforms": [
+        "all"
+      ]
+    },
+    {
+      "text": "Fixed a problem that could rarely close the app on its own while it was syncing your data with your other devices.",
+      "platforms": [
+        "all"
+      ]
+    },
+    {
+      "text": "When an app update finishes downloading, the app now restarts on its own to install it, without you having to tap \"Restart now\".",
+      "platforms": [
+        "android"
+      ]
+    },
+    {
+      "text": "The download notification for a Bible version no longer jumps to 100% for a moment as the download starts.",
+      "platforms": [
+        "android"
+      ]
+    },
+    {
+      "text": "Bible versions now download much faster, in just a few seconds, and keep downloading for a while after you leave the app. If the app gets closed in the middle of a download, it picks up where it left off the next time you open it.",
+      "platforms": [
+        "ios"
+      ]
+    },
+    {
+      "text": "Fixed the download progress on the lock screen and in the Dynamic Island, which showed 100% from the very start of the download.",
+      "platforms": [
+        "ios"
+      ]
+    }
+  ]
+}

@@ -1,0 +1,11 @@
+{
+  "date": "2026-09-02",
+  "notes": [
+    {
+      "text": "Os menus de ordenação e de filtro na tela de Livros agora abrem com um respiro abaixo do botão, em vez de ficarem colados nele e cobrirem os filtros de testamento.",
+      "platforms": [
+        "all"
+      ]
+    }
+  ]
+}

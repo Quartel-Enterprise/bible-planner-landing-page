@@ -1,0 +1,29 @@
+{
+  "date": "2025-12-16",
+  "notes": [
+    {
+      "text": "Adición de animación de transición al navegar de la pantalla de planes a la pantalla de detalles del día. La animación se agregó en las palabras del día y la semana.",
+      "platforms": [
+        "all"
+      ]
+    },
+    {
+      "text": "Animación de contadores de progreso para el día y progreso en la pantalla de planes y pantalla de detalles del día.",
+      "platforms": [
+        "all"
+      ]
+    },
+    {
+      "text": "Adición de animación de visibilidade al botón \"ir a no leídos\".",
+      "platforms": [
+        "all"
+      ]
+    },
+    {
+      "text": "Adición de localización en inglés y español para el nombre de la aplicación.",
+      "platforms": [
+        "ios"
+      ]
+    }
+  ]
+}

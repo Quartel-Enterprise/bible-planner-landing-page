@@ -1,0 +1,41 @@
+{
+  "date": "2026-07-13",
+  "notes": [
+    {
+      "text": "Novo: Estudo do dia com IA — gere uma análise das leituras de cada dia, com visão geral, contexto histórico e perguntas para reflexão.",
+      "platforms": [
+        "all"
+      ]
+    },
+    {
+      "text": "A tela Pro, o seletor de tema, o seletor de idioma e o seletor de versão da Bíblia foram redesenhados para uma experiência mais limpa e consistente.",
+      "platforms": [
+        "all"
+      ]
+    },
+    {
+      "text": "Nova seção 'Suporte e comentários' na tela de perfil: contate o suporte com um e-mail pronto, ou avalie o aplicativo direto na loja. No Android, avaliar agora abre a janela de avaliação da Google Play direto dentro do app.",
+      "platforms": [
+        "all"
+      ]
+    },
+    {
+      "text": "Agora você pode buscar atualizações pela tela de perfil, e o app avisa quando uma nova versão está disponível. No Android, dá para baixar e instalar a atualização sem sair do aplicativo.",
+      "platforms": [
+        "all"
+      ]
+    },
+    {
+      "text": "Nova tela de Detalhes da conta: veja seu método de login e histórico de acesso, e gerencie todos os dispositivos conectados à sua conta — renomeie um dispositivo ou encerre a sessão dele remotamente.",
+      "platforms": [
+        "all"
+      ]
+    },
+    {
+      "text": "A troca entre as abas Planos, Livros e Mais agora usa uma transição suave em vez de um deslizamento.",
+      "platforms": [
+        "ios"
+      ]
+    }
+  ]
+}

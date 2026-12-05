@@ -1,0 +1,17 @@
+{
+  "date": "2026-09-01",
+  "notes": [
+    {
+      "text": "La pantalla Pro ahora muestra todos los beneficios de la suscripción, incluidos el chat con IA sin límites y la paleta completa de colores de resaltado.",
+      "platforms": [
+        "all"
+      ]
+    },
+    {
+      "text": "Se corrigió un problema que podía impedir crear notas en el plan gratuito cuando la app no lograba cargar su configuración.",
+      "platforms": [
+        "all"
+      ]
+    }
+  ]
+}

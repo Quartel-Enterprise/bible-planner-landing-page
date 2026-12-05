@@ -1,0 +1,47 @@
+{
+  "date": "2026-01-12",
+  "notes": [
+    {
+      "text": "Nueva pantalla de notas de la versión.",
+      "platforms": [
+        "all"
+      ]
+    },
+    {
+      "text": "Refactorización de la lógica de representación de fechas para que sea más dinámica.",
+      "platforms": [
+        "all"
+      ]
+    },
+    {
+      "text": "Mejoras en la interfaz de usuario para la visualización de versiones futuras.",
+      "platforms": [
+        "all"
+      ]
+    },
+    {
+      "text": "Corrección de traducciones en español y portugués.",
+      "platforms": [
+        "all"
+      ]
+    },
+    {
+      "text": "Cambio de colores de iconos en la pantalla \"Más\" para algunos elementos.",
+      "platforms": [
+        "all"
+      ]
+    },
+    {
+      "text": "Mejora en la interfaz de selección de temas: nuevo diseño del layout, adición de la selección de contraste y reubicación de la opción de colores dinámicos.",
+      "platforms": [
+        "all"
+      ]
+    },
+    {
+      "text": "Se agregaron nuevas opciones de donación.",
+      "platforms": [
+        "all"
+      ]
+    }
+  ]
+}

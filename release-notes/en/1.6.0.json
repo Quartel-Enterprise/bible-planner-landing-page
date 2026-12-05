@@ -1,0 +1,23 @@
+{
+  "date": "2026-01-05",
+  "notes": [
+    {
+      "text": "New \"More\", screen focoused in general settings and useful links.",
+      "platforms": [
+        "all"
+      ]
+    },
+    {
+      "text": "Fix scrolling in some screens in landscape format.",
+      "platforms": [
+        "all"
+      ]
+    },
+    {
+      "text": "Use cards in the user interface for passage lists in day details screen.",
+      "platforms": [
+        "all"
+      ]
+    }
+  ]
+}

@@ -1,0 +1,47 @@
+{
+  "date": "2026-01-12",
+  "notes": [
+    {
+      "text": "New release notes screen.",
+      "platforms": [
+        "all"
+      ]
+    },
+    {
+      "text": "Refactoring of date representation logic to be more dynamic.",
+      "platforms": [
+        "all"
+      ]
+    },
+    {
+      "text": "UI improvements for future version display.",
+      "platforms": [
+        "all"
+      ]
+    },
+    {
+      "text": "Fix Spanish and Portuguese translations.",
+      "platforms": [
+        "all"
+      ]
+    },
+    {
+      "text": "Change icon colors in the \"More\" screen for some items.",
+      "platforms": [
+        "all"
+      ]
+    },
+    {
+      "text": "Improved Theme Selection UI: new layout, added contrast selection, and moved dynamic colors option.",
+      "platforms": [
+        "all"
+      ]
+    },
+    {
+      "text": "Added new donation options.",
+      "platforms": [
+        "all"
+      ]
+    }
+  ]
+}

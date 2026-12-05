@@ -1,0 +1,11 @@
+{
+  "date": "2026-01-13",
+  "notes": [
+    {
+      "text": "Correção de um problema que podia causar a perda do progresso de leitura após uma atualização.",
+      "platforms": [
+        "all"
+      ]
+    }
+  ]
+}

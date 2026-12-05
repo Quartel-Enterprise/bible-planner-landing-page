@@ -1,0 +1,35 @@
+{
+  "date": "2026-05-24",
+  "notes": [
+    {
+      "text": "La pantalla del plan de lectura ahora usa un diseño de dos columnas en tabletas y pantallas más grandes, con el panel de progreso a la izquierda y la lista de semanas a la derecha, ambos con desplazamiento independiente en todo el ancho de la pantalla.",
+      "platforms": [
+        "all"
+      ]
+    },
+    {
+      "text": "La lectura de hoy ahora aparece destacada en la lista de días, facilitando encontrar dónde debes estar.",
+      "platforms": [
+        "all"
+      ]
+    },
+    {
+      "text": "Respuesta más fluida al marcar días como leídos en el plan de lectura, especialmente en dispositivos más antiguos.",
+      "platforms": [
+        "all"
+      ]
+    },
+    {
+      "text": "Mejor alineación vertical entre el panel de progreso y la lista de semanas en el nuevo diseño de dos columnas del plan de lectura.",
+      "platforms": [
+        "all"
+      ]
+    },
+    {
+      "text": "El mensaje del panel de progreso del plan ahora se adapta a tu ritmo, destacando hitos de libros, tu racha de días leídos, tu lectura de hoy o tu progreso general en la Biblia.",
+      "platforms": [
+        "all"
+      ]
+    }
+  ]
+}

@@ -1,0 +1,47 @@
+{
+  "date": "2026-07-22",
+  "notes": [
+    {
+      "text": "Fixed an issue on phones where tapping 'View' on the Daily study card did not open the study screen.",
+      "platforms": [
+        "all"
+      ]
+    },
+    {
+      "text": "The Daily study screen looks tidier on phones: the title and passages stand out at the top, and the line under the tabs now spans the full width.",
+      "platforms": [
+        "all"
+      ]
+    },
+    {
+      "text": "The historical context text is now the same size as the summary text, making it easier to read.",
+      "platforms": [
+        "all"
+      ]
+    },
+    {
+      "text": "The card at the top of the reading plan screen has more balanced spacing, making the reading, the day details, and the button easier to tell apart.",
+      "platforms": [
+        "all"
+      ]
+    },
+    {
+      "text": "The Daily study card now shows up instantly when the study was already generated before, even without an internet connection.",
+      "platforms": [
+        "all"
+      ]
+    },
+    {
+      "text": "If the Daily study generation fails, the screen now shows what happened and a button to try again.",
+      "platforms": [
+        "all"
+      ]
+    },
+    {
+      "text": "The app now also tells you about a new version when you come back to it, not just when you open it. On Android the update starts straight from Google Play, and the notice shows at most once an hour so it stays out of your way.",
+      "platforms": [
+        "all"
+      ]
+    }
+  ]
+}

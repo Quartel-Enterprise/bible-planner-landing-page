@@ -1,0 +1,11 @@
+{
+  "date": "2025-12-20",
+  "notes": [
+    {
+      "text": "Corrección en el formato de fecha para admitir nombres de meses localizados.",
+      "platforms": [
+        "all"
+      ]
+    }
+  ]
+}

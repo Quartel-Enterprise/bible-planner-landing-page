@@ -1,0 +1,47 @@
+{
+  "date": "2026-08-31",
+  "notes": [
+    {
+      "text": "Com a leitura vertical ligada, agora dá para rolar para cima e continuar no capítulo anterior — antes a leitura só seguia para frente e parava no começo do capítulo em que a tela foi aberta.",
+      "platforms": [
+        "all"
+      ]
+    },
+    {
+      "text": "A tela de leitura abre muito mais rápido: o texto que já está no seu aparelho aparece na hora, sem esperar a lista de versões da Bíblia responder pela internet. Em conexão lenta ou sem internet, isso deixava a tela parada por dezenas de segundos.",
+      "platforms": [
+        "all"
+      ]
+    },
+    {
+      "text": "O app não trava mais em raras situações ao voltar de um longo tempo em segundo plano: a sincronização em tempo real agora pausa quando você sai do app e reconecta ao voltar, buscando as novidades na hora — o que também reduz o consumo de bateria e internet em segundo plano.",
+      "platforms": [
+        "all"
+      ]
+    },
+    {
+      "text": "Corrigido o botão de cor personalizada no menu de destaque, que ficava sem fundo para usuários Pro.",
+      "platforms": [
+        "all"
+      ]
+    },
+    {
+      "text": "Você agora escolhe como o app sugere o estudo do dia ao terminar o último capítulo programado: com o aviso em destaque de sempre ou com um novo banner discreto no rodapé, que não interrompe a leitura. A escolha fica em Perfil › Preferências › Sugestão de estudo.",
+      "platforms": [
+        "all"
+      ]
+    },
+    {
+      "text": "O aviso de leitura do dia concluída ganhou a opção \"Não mostrar novamente\" — a sugestão pode ser reativada quando quiser pelas preferências.",
+      "platforms": [
+        "all"
+      ]
+    },
+    {
+      "text": "A sugestão de estudo agora pode ser sincronizada entre seus dispositivos: ative \"Sincronizar entre dispositivos\" na configuração dela e a escolha (ativada ou não e como aparece) acompanha sua conta em tempo real.",
+      "platforms": [
+        "all"
+      ]
+    }
+  ]
+}

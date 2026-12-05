@@ -1,0 +1,17 @@
+{
+  "date": "2025-12-14",
+  "notes": [
+    {
+      "text": "Reemplazo del ícono para cambiar tema en la pantalla de planes de lectura.",
+      "platforms": [
+        "all"
+      ]
+    },
+    {
+      "text": "Mostrar mensaje de snackbar cuando no hay progreso de lectura para eliminar.",
+      "platforms": [
+        "all"
+      ]
+    }
+  ]
+}

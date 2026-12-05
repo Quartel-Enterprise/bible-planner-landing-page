@@ -1,0 +1,17 @@
+{
+  "date": "2026-09-01",
+  "notes": [
+    {
+      "text": "The Pro screen now lists every benefit of the subscription, including unlimited AI chat and the full highlight color palette.",
+      "platforms": [
+        "all"
+      ]
+    },
+    {
+      "text": "Fixed a problem that could stop you from creating notes on the free plan when the app failed to load its settings.",
+      "platforms": [
+        "all"
+      ]
+    }
+  ]
+}

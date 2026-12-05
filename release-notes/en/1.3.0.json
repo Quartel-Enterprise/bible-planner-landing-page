@@ -1,0 +1,23 @@
+{
+  "date": "2025-12-30",
+  "notes": [
+    {
+      "text": "Add planned read dates to reading plan days.",
+      "platforms": [
+        "all"
+      ]
+    },
+    {
+      "text": "Fix: correct calculation of planned read date.",
+      "platforms": [
+        "all"
+      ]
+    },
+    {
+      "text": "Change text order in the top bar of day details screen.",
+      "platforms": [
+        "all"
+      ]
+    }
+  ]
+}

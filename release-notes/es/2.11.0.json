@@ -1,0 +1,110 @@
+{
+  "date": "2026-10-04",
+  "notes": [
+    {
+      "text": "Después de iniciar sesión o volver a estar en línea, tu progreso de lectura, tus marcas y tu foto de perfil aparecen mucho más rápido.",
+      "platforms": [
+        "all"
+      ]
+    },
+    {
+      "text": "Con la lectura vertical en tabletas, en computadoras y con el teléfono de lado, el estudio junto al texto y el nombre del capítulo en la parte superior ahora pasan al siguiente capítulo en cuanto llega a la parte superior de la pantalla, en lugar de quedarse atrás, e ir a un versículo te lleva directo a él.",
+      "platforms": [
+        "all"
+      ]
+    },
+    {
+      "text": "Corregimos el calendario para cambiar la fecha en que leíste un día, que en lugares como Japón o Australia podía abrirse en el día anterior y no dejar elegir el día de hoy.",
+      "platforms": [
+        "all"
+      ]
+    },
+    {
+      "text": "En la pantalla de Libros, la elección entre Antiguo y Nuevo Testamento y los botones de lista y cuadrícula son más grandes y fáciles de tocar, y con la letra del teléfono más grande el nombre del Testamento pasa a una segunda línea en lugar de quedar cortado.",
+      "platforms": [
+        "all"
+      ]
+    },
+    {
+      "text": "Si usas un lector de pantalla, ahora te dice qué hacen los botones de ordenar y filtrar en la pantalla de Libros y el círculo que marca un día como leído en el plan de lectura.",
+      "platforms": [
+        "all"
+      ]
+    },
+    {
+      "text": "Al leer, los versículos que tienen una nota ahora muestran un icono al lado, y una línea une todos los versículos de la misma nota. Toca el icono para abrir la nota. Si prefieres leer sin él, desactívalo en la apariencia de la lectura.",
+      "platforms": [
+        "all"
+      ]
+    },
+    {
+      "text": "Al seleccionar versículos que ya tienen una nota, el botón cambia a \"Ver nota\" y abre la nota completa, y ahora puedes eliminar una nota directamente desde el editor.",
+      "platforms": [
+        "all"
+      ]
+    },
+    {
+      "text": "Los menús que se abren desde la parte inferior de la pantalla, como los de tema, idioma y apariencia de la lectura, ahora se deslizan hacia abajo suavemente cuando los cierras con la X o eliges una opción, en lugar de desaparecer de golpe. Tocar la X dos veces rápido tampoco cierra ya la pantalla que está detrás.",
+      "platforms": [
+        "all"
+      ]
+    },
+    {
+      "text": "Corregimos un problema que podía cerrar la app al pasar al capítulo siguiente o al anterior con versículos seleccionados. Ahora la selección se deshace y el nuevo capítulo se abre en lugar del anterior.",
+      "platforms": [
+        "all"
+      ]
+    },
+    {
+      "text": "La pantalla de suscripción a Pro ahora deja claro que quienes se suscriben usan la app sin anuncios.",
+      "platforms": [
+        "all"
+      ]
+    },
+    {
+      "text": "El menú de versiones de la Biblia ahora se abre ocupando solo una parte de la pantalla, en lugar de cubrirla entera, y mantiene el mismo tamaño mientras desplazas la lista de versiones.",
+      "platforms": [
+        "all"
+      ]
+    },
+    {
+      "text": "¿Usaste tus estudios con IA gratis? Ahora, además de suscribirte a Pro, puedes ver un video corto para desbloquear un estudio más del capítulo o del día. Toca \"Desbloquear\" para elegir. La cantidad de videos por día es limitada.",
+      "platforms": [
+        "android",
+        "ios"
+      ]
+    },
+    {
+      "text": "En el Perfil, la nueva opción \"Opciones de privacidad\" te permite revisar tus elecciones sobre anuncios, en los lugares donde la ley pide ese consentimiento.",
+      "platforms": [
+        "android",
+        "ios"
+      ]
+    },
+    {
+      "text": "Si tocaste \"Más tarde\" después de descargar una actualización, la app ahora te recuerda que solo falta reiniciarla para instalarla cuando vuelves a ella o tocas \"Buscar actualizaciones\" en el Perfil, en lugar de pedirte que la descargues de nuevo.",
+      "platforms": [
+        "android"
+      ]
+    },
+    {
+      "text": "Si no se puede buscar actualizaciones, por ejemplo sin internet, el Perfil ahora te lo avisa en lugar de decir que ya tienes la versión más reciente.",
+      "platforms": [
+        "android",
+        "ios"
+      ]
+    },
+    {
+      "text": "La app se abre más rápido, sobre todo justo después de instalarla o actualizarla.",
+      "platforms": [
+        "android"
+      ]
+    },
+    {
+      "text": "Corregimos el botón \"Buscar actualizaciones\" en el Perfil, que justo después del lanzamiento de una nueva versión en la App Store podía decir que ya tenías la versión más reciente.",
+      "platforms": [
+        "ios"
+      ]
+    }
+  ]
+}

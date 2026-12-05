@@ -1,0 +1,11 @@
+{
+  "date": "2026-01-04",
+  "notes": [
+    {
+      "text": "Introducción de confirmación para eliminar notas.",
+      "platforms": [
+        "all"
+      ]
+    }
+  ]
+}

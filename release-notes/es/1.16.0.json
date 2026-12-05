@@ -1,0 +1,29 @@
+{
+  "date": "2026-06-18",
+  "notes": [
+    {
+      "text": "Ahora puedes iniciar sesión con Google y Apple.",
+      "platforms": [
+        "all"
+      ]
+    },
+    {
+      "text": "Tus datos ahora se sincronizan en todos tus dispositivos cuando inicias sesión.",
+      "platforms": [
+        "all"
+      ]
+    },
+    {
+      "text": "Se corrigió el Evangelio de Juan, que mostraba el texto incorrecto o aparecía como no descargado.",
+      "platforms": [
+        "all"
+      ]
+    },
+    {
+      "text": "Ahora puedes convertirte en usuario Pro.",
+      "platforms": [
+        "all"
+      ]
+    }
+  ]
+}

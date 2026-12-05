@@ -1,7 +1,18 @@
 {
+    "headers": [
+        {
+            "source": "/release-notes/(.*)",
+            "headers": [
+                {
+                    "key": "Access-Control-Allow-Origin",
+                    "value": "*"
+                }
+            ]
+        }
+    ],
     "rewrites": [
         {
-            "source": "/(.*)",
+            "source": "/((?!release-notes/).*)",
             "destination": "/index.html"
         }
     ]

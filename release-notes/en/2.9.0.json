@@ -1,0 +1,102 @@
+{
+  "date": "2026-09-27",
+  "notes": [
+    {
+      "text": "On the Profile tab, the list no longer jumps back to the top when you return from another screen, such as Become Pro or Release Notes: it stays where you left it, without briefly showing loading placeholders.",
+      "platforms": [
+        "all"
+      ]
+    },
+    {
+      "text": "The release notes now show only what changed on your device: changes made just for Android, iPhone or computer appear only there.",
+      "platforms": [
+        "all"
+      ]
+    },
+    {
+      "text": "Messages that pop up at the bottom of the screen, such as \"You're already on the latest version\", no longer hide behind the tab bar after you switch tabs.",
+      "platforms": [
+        "all"
+      ]
+    },
+    {
+      "text": "On the day screen, notes you type right before leaving the screen are no longer lost: they're saved even if you go back right away.",
+      "platforms": [
+        "all"
+      ]
+    },
+    {
+      "text": "When signing out without an internet connection, the app now tells you it couldn't sign you out instead of showing that it worked, and you stay signed in with your data until you try again.",
+      "platforms": [
+        "all"
+      ]
+    },
+    {
+      "text": "New Annotations screen, on the Profile tab: see your highlights, saved verses and notes in one place, organized by date, with filters by type, color, book and period (including a date range of your choice) and a search by reference, verse text or note.",
+      "platforms": [
+        "all"
+      ]
+    },
+    {
+      "text": "When you open a verse from the Annotations screen, the reader goes straight to it and highlights it for a moment; from each item's menu you can also write a note, share it or remove the mark.",
+      "platforms": [
+        "all"
+      ]
+    },
+    {
+      "text": "In confirmation windows, actions that delete something now appear in red.",
+      "platforms": [
+        "android",
+        "mac"
+      ]
+    },
+    {
+      "text": "Moving between screens is now quicker and smoother, with a short Android-style slide; the back gesture previews the previous screen, and the bottom bar stays still when you switch tabs.",
+      "platforms": [
+        "android"
+      ]
+    },
+    {
+      "text": "The bottom bar with the Plans, Books and Profile tabs is now the system's own tab bar — with the Liquid Glass look on iOS 26 or later — following the app's light or dark theme, and the Profile tab shows your photo when you're signed in.",
+      "platforms": [
+        "ios"
+      ]
+    },
+    {
+      "text": "Toggles, sliders, loading indicators, date and time pickers, some alerts and the option menus now use iOS's own components, with the Liquid Glass look on iOS 26 or later and following the app's light or dark theme.",
+      "platforms": [
+        "ios"
+      ]
+    },
+    {
+      "text": "The confirmations for signing out, deleting a Bible version or a highlight color, editing your name and renaming a device now use iOS's own alerts, with the Liquid Glass look on iOS 26 or later.",
+      "platforms": [
+        "ios"
+      ]
+    },
+    {
+      "text": "With your iPhone in landscape and on iPad, the Plans, Books and Profile tabs now stay in the system's own tab bar at the bottom, instead of a column of tabs on the side of the screen.",
+      "platforms": [
+        "ios"
+      ]
+    },
+    {
+      "text": "Switching tabs is now instant, like in other iPhone apps.",
+      "platforms": [
+        "ios"
+      ]
+    },
+    {
+      "text": "Panels and confirmations that open over the screen no longer darken the background as much, and the date picker no longer zooms in when Reduce Motion is on.",
+      "platforms": [
+        "ios"
+      ]
+    },
+    {
+      "text": "Moving between screens is now quicker and smoother, with a short slide instead of a slow fade.",
+      "platforms": [
+        "mac"
+      ]
+    }
+  ]
+}

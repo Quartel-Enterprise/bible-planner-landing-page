@@ -1,0 +1,47 @@
+{
+  "date": "2026-07-22",
+  "notes": [
+    {
+      "text": "Se corrigió un problema en el celular por el que tocar 'Ver' en la tarjeta de Estudio del día no abría la pantalla del estudio.",
+      "platforms": [
+        "all"
+      ]
+    },
+    {
+      "text": "La pantalla de Estudio del día se ve más prolija en el celular: el título y los pasajes se destacan arriba, y la línea de las pestañas ahora ocupa todo el ancho.",
+      "platforms": [
+        "all"
+      ]
+    },
+    {
+      "text": "El texto del contexto histórico ahora tiene el mismo tamaño que el del resumen, para leerlo con más comodidad.",
+      "platforms": [
+        "all"
+      ]
+    },
+    {
+      "text": "La tarjeta en la parte superior de la pantalla del plan de lectura ahora tiene un espaciado más equilibrado, para distinguir mejor la lectura, la información del día y el botón.",
+      "platforms": [
+        "all"
+      ]
+    },
+    {
+      "text": "La tarjeta de Estudio del día ahora aparece al instante cuando el estudio ya se generó antes, incluso sin conexión a internet.",
+      "platforms": [
+        "all"
+      ]
+    },
+    {
+      "text": "Si la generación del Estudio del día falla, la pantalla ahora muestra qué pasó y un botón para intentarlo de nuevo.",
+      "platforms": [
+        "all"
+      ]
+    },
+    {
+      "text": "La app ahora también te avisa de una nueva versión cuando vuelves a ella, y no solo al abrirla. En Android la actualización empieza directo desde Google Play, y el aviso aparece como máximo una vez por hora para no molestar.",
+      "platforms": [
+        "all"
+      ]
+    }
+  ]
+}

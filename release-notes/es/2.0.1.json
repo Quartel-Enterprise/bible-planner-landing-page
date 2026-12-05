@@ -1,0 +1,23 @@
+{
+  "date": "2026-07-14",
+  "notes": [
+    {
+      "text": "Se corrigió un problema por el que la app podía seguir reintentando la sincronización en segundo plano, gastando batería y datos de más.",
+      "platforms": [
+        "all"
+      ]
+    },
+    {
+      "text": "Se corrigió el desplazamiento del estudio del día con IA en tablets en modo horizontal: ahora se desplaza al arrastrar en cualquier parte del panel, incluidos los bordes laterales.",
+      "platforms": [
+        "all"
+      ]
+    },
+    {
+      "text": "Se corrigió un problema por el que los íconos de la barra de estado no se actualizaban correctamente al cambiar el tema de la app, dificultando su visualización.",
+      "platforms": [
+        "all"
+      ]
+    }
+  ]
+}

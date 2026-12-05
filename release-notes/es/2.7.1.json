@@ -1,0 +1,89 @@
+{
+  "date": "2026-08-26",
+  "notes": [
+    {
+      "text": "Mientras el capítulo carga, la pantalla de lectura ahora muestra un esbozo del texto en lugar del círculo girando — se ve de inmediato la forma del capítulo que llega, y la versión de la Biblia arriba ya no aparece en blanco antes de cargar.",
+      "platforms": [
+        "all"
+      ]
+    },
+    {
+      "text": "Con la lectura vertical activada, las flechas de capítulo anterior y siguiente ya no aparecen al final del capítulo — el siguiente ya viene justo abajo, así que allí queda solo el botón de marcar como leído.",
+      "platforms": [
+        "all"
+      ]
+    },
+    {
+      "text": "Con la lectura vertical activada, llegar al final del capítulo ya no detiene el desplazamiento: el esbozo del siguiente capítulo aparece justo abajo y el texto ocupa su lugar apenas carga — y el capítulo siguiente ya se empieza a buscar mientras lees.",
+      "platforms": [
+        "all"
+      ]
+    },
+    {
+      "text": "La lectura vertical ahora también funciona en pantallas más grandes, como tabletas y computadoras, donde antes la lectura se detenía al final del capítulo abierto.",
+      "platforms": [
+        "all"
+      ]
+    },
+    {
+      "text": "En pantallas más grandes, el nombre del capítulo arriba y el botón de marcar como leído ahora siguen el capítulo que estás leyendo, en lugar de quedarse en aquel con el que se abrió la pantalla.",
+      "platforms": [
+        "all"
+      ]
+    },
+    {
+      "text": "La pantalla de lectura ya no se traba mientras se descarga una versión de la Biblia: el desplazamiento sigue fluido de principio a fin.",
+      "platforms": [
+        "all"
+      ]
+    },
+    {
+      "text": "La descarga de las versiones de la Biblia es ahora varias veces más rápida — lo que antes tardaba minutos ahora termina en segundos.",
+      "platforms": [
+        "all"
+      ]
+    },
+    {
+      "text": "Ahora puedes eliminar una versión de la Biblia mientras se está descargando o está pausada: la descarga se detiene al instante y la versión vuelve a aparecer como no descargada.",
+      "platforms": [
+        "all"
+      ]
+    },
+    {
+      "text": "La confirmación que aparece al eliminar una versión de la Biblia descargada ahora está en tu idioma — antes aparecía en inglés para quienes leen en portugués o español.",
+      "platforms": [
+        "all"
+      ]
+    },
+    {
+      "text": "Corregido el espacio enorme que aparecía entre el campo de escritura y el teclado en el chat con la IA: ahora el campo queda justo encima del teclado y la parte superior de la conversación ya no se sale de la pantalla.",
+      "platforms": [
+        "all"
+      ]
+    },
+    {
+      "text": "En el chat con la IA, la conversación ahora sigue la respuesta mientras se va escribiendo, como en un chat de mensajes; y si subes para releer algo, deja de seguirla y ya no te arrastra hacia abajo.",
+      "platforms": [
+        "all"
+      ]
+    },
+    {
+      "text": "Las sugerencias de preguntas ahora desaparecen apenas envías tu pregunta, en lugar de quedarse en pantalla hasta que empieza a llegar la respuesta.",
+      "platforms": [
+        "all"
+      ]
+    },
+    {
+      "text": "El campo de escritura del chat ahora sugiere la primera letra en mayúscula, como en las apps de mensajería.",
+      "platforms": [
+        "all"
+      ]
+    },
+    {
+      "text": "En la pantalla del día, el campo de notas ya no queda oculto detrás del teclado: la pantalla se ajusta y te lleva directo a él.",
+      "platforms": [
+        "all"
+      ]
+    }
+  ]
+}

@@ -1,0 +1,17 @@
+{
+  "date": "2026-10-10",
+  "notes": [
+    {
+      "text": "Downloading a Bible version is now much faster.",
+      "platforms": [
+        "all"
+      ]
+    },
+    {
+      "text": "Fixed a Bible version downloaded right after installing the app that could be missing some books and show \"Update available\" as soon as the download finished.",
+      "platforms": [
+        "all"
+      ]
+    }
+  ]
+}

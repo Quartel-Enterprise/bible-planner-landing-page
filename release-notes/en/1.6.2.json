@@ -1,0 +1,11 @@
+{
+  "date": "2026-01-05",
+  "notes": [
+    {
+      "text": "Await for some remote configuration before bein able to proceed with other operations.",
+      "platforms": [
+        "all"
+      ]
+    }
+  ]
+}

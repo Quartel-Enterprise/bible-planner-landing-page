@@ -1,0 +1,11 @@
+{
+  "date": "2026-06-24",
+  "notes": [
+    {
+      "text": "Fixed a brief flicker when reopening the app, where your account info and Pro status could momentarily appear as still loading.",
+      "platforms": [
+        "all"
+      ]
+    }
+  ]
+}

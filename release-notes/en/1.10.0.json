@@ -1,0 +1,29 @@
+{
+  "date": "2026-01-14",
+  "notes": [
+    {
+      "text": "New book details screen to track your progress chapter by chapter.",
+      "platforms": [
+        "all"
+      ]
+    },
+    {
+      "text": "Improved accessibility for the favorite button.",
+      "platforms": [
+        "all"
+      ]
+    },
+    {
+      "text": "Improved dynamic configuration loading to prevent synchronization issues.",
+      "platforms": [
+        "ios"
+      ]
+    },
+    {
+      "text": "Added localized network permission descriptions.",
+      "platforms": [
+        "ios"
+      ]
+    }
+  ]
+}
