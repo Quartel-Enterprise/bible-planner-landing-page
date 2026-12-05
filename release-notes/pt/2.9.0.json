@@ -1,0 +1,102 @@
+{
+  "date": "2026-09-27",
+  "notes": [
+    {
+      "text": "Na aba Perfil, a lista não volta mais para o topo quando você retorna de outra tela, como Seja Pro ou Notas de Atualização: ela fica onde você parou, sem mostrar por um instante os espaços de carregamento.",
+      "platforms": [
+        "all"
+      ]
+    },
+    {
+      "text": "As notas de atualização agora mostram só o que mudou no seu aparelho: mudanças feitas apenas para Android, iPhone ou computador aparecem só neles.",
+      "platforms": [
+        "all"
+      ]
+    },
+    {
+      "text": "Os avisos que aparecem na parte de baixo da tela, como \"Você já está na versão mais recente\", não ficam mais escondidos atrás da barra de abas depois que você troca de aba.",
+      "platforms": [
+        "all"
+      ]
+    },
+    {
+      "text": "Na tela do dia, as anotações escritas logo antes de sair da tela não se perdem mais: elas são salvas mesmo que você volte imediatamente.",
+      "platforms": [
+        "all"
+      ]
+    },
+    {
+      "text": "Ao sair da conta sem internet, o app agora avisa que não foi possível sair, em vez de mostrar que deu certo, e você continua conectado com seus dados até tentar de novo.",
+      "platforms": [
+        "all"
+      ]
+    },
+    {
+      "text": "Nova tela Marcações, no Perfil: veja em um só lugar seus destaques, versículos salvos e anotações, organizados por data, com filtros por tipo, cor, livro e período (inclusive um intervalo de datas à sua escolha) e uma busca por referência, texto ou anotação.",
+      "platforms": [
+        "all"
+      ]
+    },
+    {
+      "text": "Ao abrir um versículo pela tela Marcações, a leitura vai direto até ele e o destaca por um instante; pelo menu de cada item você também pode escrever uma anotação, compartilhar ou remover a marcação.",
+      "platforms": [
+        "all"
+      ]
+    },
+    {
+      "text": "Nas janelas de confirmação, as ações que apagam algo agora aparecem em vermelho.",
+      "platforms": [
+        "android",
+        "mac"
+      ]
+    },
+    {
+      "text": "A troca entre telas ficou mais rápida e suave, com um deslize curto no estilo do Android; o gesto de voltar mostra uma prévia da tela anterior, e ao trocar de aba a barra de baixo fica parada.",
+      "platforms": [
+        "android"
+      ]
+    },
+    {
+      "text": "A barra inferior com as abas Planos, Livros e Perfil agora é a barra de abas do próprio sistema — com o visual Liquid Glass no iOS 26 ou mais recente —, segue o tema claro ou escuro do app, e a aba Perfil mostra a sua foto quando você está conectado.",
+      "platforms": [
+        "ios"
+      ]
+    },
+    {
+      "text": "Botões de liga/desliga, controles deslizantes, indicadores de carregamento, seletores de data e hora, alguns avisos e os menus de opções agora usam os componentes do próprio iOS, com o visual Liquid Glass no iOS 26 ou mais recente e seguindo o tema claro ou escuro do app.",
+      "platforms": [
+        "ios"
+      ]
+    },
+    {
+      "text": "As confirmações de sair da conta, excluir uma versão da Bíblia ou uma cor de destaque, editar seu nome e renomear um aparelho agora usam os avisos do próprio iOS, com o visual Liquid Glass no iOS 26 ou mais recente.",
+      "platforms": [
+        "ios"
+      ]
+    },
+    {
+      "text": "Com o iPhone deitado e no iPad, as abas Planos, Livros e Perfil agora ficam na barra de abas do próprio sistema, na parte de baixo, no lugar da coluna de abas na lateral da tela.",
+      "platforms": [
+        "ios"
+      ]
+    },
+    {
+      "text": "A troca entre as abas agora é instantânea, como nos outros apps do iPhone.",
+      "platforms": [
+        "ios"
+      ]
+    },
+    {
+      "text": "Painéis e confirmações que abrem sobre a tela não escurecem mais tanto o fundo, e o seletor de data não faz mais zoom quando a opção Reduzir Movimento está ligada.",
+      "platforms": [
+        "ios"
+      ]
+    },
+    {
+      "text": "A troca entre telas ficou mais rápida e suave, com um deslize curto no lugar do esmaecimento lento.",
+      "platforms": [
+        "mac"
+      ]
+    }
+  ]
+}

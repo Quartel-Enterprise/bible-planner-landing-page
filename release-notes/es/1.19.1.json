@@ -1,0 +1,11 @@
+{
+  "date": "2026-06-28",
+  "notes": [
+    {
+      "text": "Se corrigió un problema por el que la 'Fecha de finalización' de un día aparecía como 'No hay fecha establecida' cuando completabas el día leyendo sus capítulos desde la pantalla de lectura; ahora muestra la fecha de tu lectura más reciente de ese día.",
+      "platforms": [
+        "all"
+      ]
+    }
+  ]
+}

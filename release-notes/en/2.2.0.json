@@ -1,0 +1,23 @@
+{
+  "date": "2026-07-23",
+  "notes": [
+    {
+      "text": "On larger screens (tablet and desktop), you can now drag the divider between the reading panel and Daily study to resize both panels to your liking.",
+      "platforms": [
+        "all"
+      ]
+    },
+    {
+      "text": "The Daily study content is wider on larger screens, making better use of the available space.",
+      "platforms": [
+        "all"
+      ]
+    },
+    {
+      "text": "Fixed an issue that could close the app on its own on larger screens in landscape, when opening the reading and Daily study side by side or going back from that view.",
+      "platforms": [
+        "all"
+      ]
+    }
+  ]
+}

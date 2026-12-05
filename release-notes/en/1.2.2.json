@@ -1,0 +1,11 @@
+{
+  "date": "2025-12-21",
+  "notes": [
+    {
+      "text": "Fix: day details missing information when we should read specific verses.",
+      "platforms": [
+        "all"
+      ]
+    }
+  ]
+}

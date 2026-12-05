@@ -1,0 +1,23 @@
+{
+  "date": "2025-12-30",
+  "notes": [
+    {
+      "text": "Adición de fechas de lectura planificadas a los días del plan de lectura.",
+      "platforms": [
+        "all"
+      ]
+    },
+    {
+      "text": "Corrección: cálculo correcto de la fecha de lectura planificada.",
+      "platforms": [
+        "all"
+      ]
+    },
+    {
+      "text": "Cambio en el orden del texto en la barra superior de la pantalla de detalles del día.",
+      "platforms": [
+        "all"
+      ]
+    }
+  ]
+}

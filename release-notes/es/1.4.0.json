@@ -1,0 +1,23 @@
+{
+  "date": "2025-12-31",
+  "notes": [
+    {
+      "text": "Implementación de notas personales para los días del plan de lectura.",
+      "platforms": [
+        "all"
+      ]
+    },
+    {
+      "text": "Corrección de formato en la sección de notas.",
+      "platforms": [
+        "all"
+      ]
+    },
+    {
+      "text": "Ajuste en la sección de notas.",
+      "platforms": [
+        "all"
+      ]
+    }
+  ]
+}

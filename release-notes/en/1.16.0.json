@@ -1,0 +1,29 @@
+{
+  "date": "2026-06-18",
+  "notes": [
+    {
+      "text": "You can now sign in with Google and Apple.",
+      "platforms": [
+        "all"
+      ]
+    },
+    {
+      "text": "Your data now syncs across all your devices when you're signed in.",
+      "platforms": [
+        "all"
+      ]
+    },
+    {
+      "text": "Fixed the Gospel of John, which showed the wrong text or appeared as not downloaded.",
+      "platforms": [
+        "all"
+      ]
+    },
+    {
+      "text": "You can now become a Pro user.",
+      "platforms": [
+        "all"
+      ]
+    }
+  ]
+}

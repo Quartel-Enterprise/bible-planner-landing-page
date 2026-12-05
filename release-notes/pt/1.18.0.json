@@ -1,0 +1,11 @@
+{
+  "date": "2026-06-21",
+  "notes": [
+    {
+      "text": "Na tela de detalhes do livro, o 'Ver mais' da sinopse agora aparece logo após o texto, em vez de em uma linha separada abaixo.",
+      "platforms": [
+        "all"
+      ]
+    }
+  ]
+}

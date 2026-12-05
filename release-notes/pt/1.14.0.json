@@ -1,0 +1,11 @@
+{
+  "date": "2026-05-22",
+  "notes": [
+    {
+      "text": "Ao trocar o idioma do aplicativo, o idioma atual aparece em destaque no topo da lista, com os demais em ordem alfabética.",
+      "platforms": [
+        "all"
+      ]
+    }
+  ]
+}

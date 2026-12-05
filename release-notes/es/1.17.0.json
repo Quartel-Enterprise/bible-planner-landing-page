@@ -1,0 +1,17 @@
+{
+  "date": "2026-06-21",
+  "notes": [
+    {
+      "text": "La pantalla 'Más' ahora se abre al instante, con las secciones apareciendo de inmediato; solo las partes que aún se están cargando muestran un efecto de carga suave.",
+      "platforms": [
+        "all"
+      ]
+    },
+    {
+      "text": "Las sinopsis de los libros de la Biblia se reescribieron para contar de forma más clara qué sucede en cada libro y cuál es su tema central.",
+      "platforms": [
+        "all"
+      ]
+    }
+  ]
+}

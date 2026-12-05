@@ -38,6 +38,7 @@ on:
   workflow_run:
     workflows:
       - build
+      - release-notes
       - ai-review
       - ai-review-on-request
       - ai-review-refs

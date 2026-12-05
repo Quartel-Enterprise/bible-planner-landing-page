@@ -1,0 +1,17 @@
+{
+  "date": "2026-09-29",
+  "notes": [
+    {
+      "text": "Na tela Marcações, se a versão da Bíblia escolhida no aparelho não tem marcações, mas outra versão tem (por exemplo, porque você marcou em outro aparelho), agora aparece um aviso como \"1 marcação em A21\", com um botão para passar a usar essa versão. Antes, a tela aparecia vazia.",
+      "platforms": [
+        "all"
+      ]
+    },
+    {
+      "text": "No Perfil, o cartão Marcações agora também mostra quando há marcações em outras versões da Bíblia, por exemplo \"1 marcação em A21\".",
+      "platforms": [
+        "all"
+      ]
+    }
+  ]
+}

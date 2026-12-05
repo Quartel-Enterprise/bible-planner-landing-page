@@ -1,0 +1,51 @@
+{
+  "date": "2026-10-12",
+  "notes": [
+    {
+      "text": "Corregimos un problema que podía hacer que los cambios hechos en otro dispositivo dejaran de aparecer al instante después de volver a la app.",
+      "platforms": [
+        "all"
+      ]
+    },
+    {
+      "text": "Con la app en inglés, la versión de la Biblia elegida por defecto ahora es la New International Version (NIV), en lugar de la World English Bible (WEB). Si ya elegiste una versión, se mantiene igual.",
+      "platforms": [
+        "all"
+      ]
+    },
+    {
+      "text": "Corregimos el chat con IA, que podía perder el texto escrito justo antes de salir de la conversación: ahora sigue ahí cuando vuelves.",
+      "platforms": [
+        "all"
+      ]
+    },
+    {
+      "text": "Escuchar un capítulo ahora suena mucho más natural: la Biblia es narrada por voces generadas por IA, con un narrador, una voz para Dios, otra para Jesús y voces diferentes para los personajes de cada diálogo. Para escuchar, inicia sesión en tu cuenta y conéctate a internet; los capítulos que ya escuchaste quedan guardados en el dispositivo y se reproducen incluso sin conexión.",
+      "platforms": [
+        "android",
+        "ios"
+      ]
+    },
+    {
+      "text": "En el plan gratuito, cuando no hay un video disponible para desbloquear un capítulo, tu primer capítulo del día ahora es gratis.",
+      "platforms": [
+        "android",
+        "ios"
+      ]
+    },
+    {
+      "text": "Mientras escuchas un capítulo, la palabra que se está leyendo ahora se resalta en el texto, tanto en el reproductor como en la pantalla de lectura. Si prefieres, desactívalo en \"Resaltar la palabra leída\", en el reproductor.",
+      "platforms": [
+        "android",
+        "ios"
+      ]
+    },
+    {
+      "text": "En el celular, el reproductor para escuchar un capítulo ya no ocupa casi toda la pantalla: ahora tiene la misma altura máxima que la pantalla de versiones de la Biblia.",
+      "platforms": [
+        "android",
+        "ios"
+      ]
+    }
+  ]
+}

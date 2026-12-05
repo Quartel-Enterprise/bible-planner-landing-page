@@ -24,3 +24,6 @@ dist-ssr
 *.njsproj
 *.sln
 *.sw?
+
+# The release-notes feeds, written by scripts/build-release-notes.mjs at build and by npm run dev
+public/release-notes/

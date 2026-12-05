@@ -1,0 +1,29 @@
+{
+  "date": "2026-01-09",
+  "notes": [
+    {
+      "text": "Se introdujo la carga para indicar que algunas configuraciones remotas se están obteniendo del servidor.",
+      "platforms": [
+        "all"
+      ]
+    },
+    {
+      "text": "Nueva pantalla de muro de pago.",
+      "platforms": [
+        "all"
+      ]
+    },
+    {
+      "text": "Enlaces a la aplicación web.",
+      "platforms": [
+        "all"
+      ]
+    },
+    {
+      "text": "Nueva pantalla de libros que permite seguir el progreso, realizar búsquedas, aplicar filtros, ordenar y marcar como favoritos.",
+      "platforms": [
+        "all"
+      ]
+    }
+  ]
+}

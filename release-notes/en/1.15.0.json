@@ -1,0 +1,35 @@
+{
+  "date": "2026-05-24",
+  "notes": [
+    {
+      "text": "The reading plan screen now uses a two-column layout on tablets and larger displays, with the progress panel on the left and the weeks list on the right, both scrollable independently across the full screen.",
+      "platforms": [
+        "all"
+      ]
+    },
+    {
+      "text": "Today's reading is now highlighted in the day list, making it easier to find where you should be.",
+      "platforms": [
+        "all"
+      ]
+    },
+    {
+      "text": "Smoother response when marking days as read in the reading plan, especially on older devices.",
+      "platforms": [
+        "all"
+      ]
+    },
+    {
+      "text": "Improved vertical alignment between the progress panel and the weeks list in the new two-column reading plan layout.",
+      "platforms": [
+        "all"
+      ]
+    },
+    {
+      "text": "The message in the plan progress card now adapts to your journey, highlighting book milestones, your reading streak, today's reading, or your overall Bible progress.",
+      "platforms": [
+        "all"
+      ]
+    }
+  ]
+}

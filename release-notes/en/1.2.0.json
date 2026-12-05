@@ -1,0 +1,29 @@
+{
+  "date": "2025-12-16",
+  "notes": [
+    {
+      "text": "Add transition animation when navigating from plans screen to the day details screen. The animation was added in the words for the day and week.",
+      "platforms": [
+        "all"
+      ]
+    },
+    {
+      "text": "Animate progress counters for day and progress in plans screen and day details screen.",
+      "platforms": [
+        "all"
+      ]
+    },
+    {
+      "text": "Add visibility animation to the \"go to unread\" button.",
+      "platforms": [
+        "all"
+      ]
+    },
+    {
+      "text": "Add English and Spanish localization for app name.",
+      "platforms": [
+        "ios"
+      ]
+    }
+  ]
+}

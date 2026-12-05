@@ -1,0 +1,51 @@
+{
+  "date": "2026-10-12",
+  "notes": [
+    {
+      "text": "Corrigimos um problema que podia fazer as mudanças feitas em outro aparelho pararem de aparecer na hora depois de você voltar para o app.",
+      "platforms": [
+        "all"
+      ]
+    },
+    {
+      "text": "Com o app em inglês, a versão da Bíblia que vem escolhida agora é a New International Version (NIV), no lugar da World English Bible (WEB). Se você já escolheu uma versão, ela continua a mesma.",
+      "platforms": [
+        "all"
+      ]
+    },
+    {
+      "text": "Corrigimos o chat com IA, que podia perder o texto digitado logo antes de você sair da conversa: agora ele continua lá quando você volta.",
+      "platforms": [
+        "all"
+      ]
+    },
+    {
+      "text": "Ouvir o capítulo ficou muito mais natural: a Bíblia agora é narrada por vozes geradas por IA, com um narrador, uma voz para Deus, outra para Jesus e vozes diferentes para os personagens dos diálogos. Para ouvir, entre na sua conta e esteja conectado à internet; os capítulos que você já ouviu ficam guardados no aparelho e tocam mesmo sem conexão.",
+      "platforms": [
+        "android",
+        "ios"
+      ]
+    },
+    {
+      "text": "No plano grátis, quando não houver vídeo disponível para liberar um capítulo, o primeiro capítulo do dia agora é grátis.",
+      "platforms": [
+        "android",
+        "ios"
+      ]
+    },
+    {
+      "text": "Enquanto você ouve um capítulo, a palavra que está sendo lida agora fica destacada no texto, tanto no player quanto na tela de leitura. Se preferir, desligue em \"Destacar a palavra lida\", no player.",
+      "platforms": [
+        "android",
+        "ios"
+      ]
+    },
+    {
+      "text": "No celular, o player para ouvir o capítulo não ocupa mais quase a tela inteira: agora ele tem a mesma altura máxima da tela de versões da Bíblia.",
+      "platforms": [
+        "android",
+        "ios"
+      ]
+    }
+  ]
+}

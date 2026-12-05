@@ -1,0 +1,23 @@
+{
+  "date": "2025-12-31",
+  "notes": [
+    {
+      "text": "Implement personal notes for reading plan days.",
+      "platforms": [
+        "all"
+      ]
+    },
+    {
+      "text": "Correct formatting in the notes section.",
+      "platforms": [
+        "all"
+      ]
+    },
+    {
+      "text": "Adjust in notes section.",
+      "platforms": [
+        "all"
+      ]
+    }
+  ]
+}

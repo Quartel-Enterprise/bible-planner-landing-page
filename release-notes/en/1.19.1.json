@@ -1,0 +1,11 @@
+{
+  "date": "2026-06-28",
+  "notes": [
+    {
+      "text": "Fixed an issue where a day's 'Completed date' showed as 'No date set' when you finished the day by reading its chapters from the reading screen; it now shows the date of your most recent reading for that day.",
+      "platforms": [
+        "all"
+      ]
+    }
+  ]
+}

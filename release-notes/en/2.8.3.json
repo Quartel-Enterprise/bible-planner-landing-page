@@ -1,0 +1,29 @@
+{
+  "date": "2026-09-07",
+  "notes": [
+    {
+      "text": "The Pro screen has been reorganized: plans and prices now come first, before the benefits, and the title with its subtitle moved to the top bar — the benefits follow below, under \"What you unlock\".",
+      "platforms": [
+        "all"
+      ]
+    },
+    {
+      "text": "On wide screens — phone in landscape, tablet and desktop — the Pro screen now shows the plans side by side with the price standing out, and the back button sits next to the title.",
+      "platforms": [
+        "all"
+      ]
+    },
+    {
+      "text": "The subscribe button now shows the price of the plan you picked.",
+      "platforms": [
+        "all"
+      ]
+    },
+    {
+      "text": "When signing in with Google, the app no longer claims your device has no Google account when the problem lies elsewhere. The message now explains that it couldn't get the account and suggests adding one, trying again later, or signing in another way.",
+      "platforms": [
+        "android"
+      ]
+    }
+  ]
+}

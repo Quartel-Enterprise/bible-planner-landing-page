@@ -1,0 +1,17 @@
+{
+  "date": "2026-10-10",
+  "notes": [
+    {
+      "text": "Baixar uma versão da Bíblia ficou bem mais rápido.",
+      "platforms": [
+        "all"
+      ]
+    },
+    {
+      "text": "Corrigimos uma versão da Bíblia baixada logo depois de instalar o app que podia ficar sem alguns livros e já mostrar \"Atualização disponível\" ao terminar o download.",
+      "platforms": [
+        "all"
+      ]
+    }
+  ]
+}

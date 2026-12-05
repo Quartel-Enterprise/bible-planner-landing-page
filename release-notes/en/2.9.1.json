@@ -1,0 +1,11 @@
+{
+  "date": "2026-09-28",
+  "notes": [
+    {
+      "text": "On the Annotations screen, going back with the system button or gesture while the search is open now just closes the search instead of leaving the screen.",
+      "platforms": [
+        "all"
+      ]
+    }
+  ]
+}

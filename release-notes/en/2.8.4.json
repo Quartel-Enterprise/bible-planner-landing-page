@@ -1,0 +1,17 @@
+{
+  "date": "2026-09-07",
+  "notes": [
+    {
+      "text": "On the Pro screen, the subscribe button is now shorter and shows the full price of the chosen plan, without cutting it off on small screens.",
+      "platforms": [
+        "all"
+      ]
+    },
+    {
+      "text": "Fixed a problem that could rarely close the app on its own while moving between screens that read your saved data — for example, when applying highlights to verses one after another on the reading screen.",
+      "platforms": [
+        "android"
+      ]
+    }
+  ]
+}

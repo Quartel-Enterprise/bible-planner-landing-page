@@ -1,0 +1,11 @@
+{
+  "date": "2026-01-05",
+  "notes": [
+    {
+      "text": "Spacing fixes in a lot of screens, mainly for Android 15+ in system bars.",
+      "platforms": [
+        "android"
+      ]
+    }
+  ]
+}

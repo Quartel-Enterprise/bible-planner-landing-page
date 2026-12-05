@@ -1,0 +1,35 @@
+{
+  "date": "2026-08-03",
+  "notes": [
+    {
+      "text": "Fixed the order selector at the top of the reading plan, which on some devices showed its text squeezed against the edges; it now switches to the compact format when space runs short and sits next to the options button.",
+      "platforms": [
+        "all"
+      ]
+    },
+    {
+      "text": "In the compact format, the order selector now opens a list with both reading orders and marks the one in use, instead of switching straight away on tap.",
+      "platforms": [
+        "all"
+      ]
+    },
+    {
+      "text": "On the reading screen, the word next to the checkbox that marks a chapter as read always appeared in English; it now follows the app language.",
+      "platforms": [
+        "all"
+      ]
+    },
+    {
+      "text": "On short chapters, the previous and next chapter buttons and the read checkbox appeared twice on the reading screen; they now appear only once.",
+      "platforms": [
+        "all"
+      ]
+    },
+    {
+      "text": "The text of Bible versions now keeps itself up to date: when a version you downloaded receives a correction, the app fetches the new text automatically.",
+      "platforms": [
+        "all"
+      ]
+    }
+  ]
+}

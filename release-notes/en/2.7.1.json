@@ -1,0 +1,89 @@
+{
+  "date": "2026-08-26",
+  "notes": [
+    {
+      "text": "While a chapter loads, the reading screen now shows an outline of the text instead of a spinning circle — you can see the shape of the chapter that is coming, and the Bible version at the top is no longer blank before it loads.",
+      "platforms": [
+        "all"
+      ]
+    },
+    {
+      "text": "With vertical reading on, the previous and next chapter arrows no longer appear at the end of the chapter — the next one is already right below, so only the mark-as-read button stays there.",
+      "platforms": [
+        "all"
+      ]
+    },
+    {
+      "text": "With vertical reading on, reaching the end of a chapter no longer stops the scroll: an outline of the next chapter appears right below and the text takes its place as soon as it loads — and the following chapter is already being fetched while you read.",
+      "platforms": [
+        "all"
+      ]
+    },
+    {
+      "text": "Vertical reading now works on larger screens too, such as tablets and computers, where reading used to stop at the end of the chapter you opened.",
+      "platforms": [
+        "all"
+      ]
+    },
+    {
+      "text": "On larger screens, the chapter name at the top and the mark as read button now follow the chapter you are reading, instead of staying on the one the screen was opened at.",
+      "platforms": [
+        "all"
+      ]
+    },
+    {
+      "text": "The reading screen no longer stutters while a Bible version is downloading: scrolling stays smooth from start to finish.",
+      "platforms": [
+        "all"
+      ]
+    },
+    {
+      "text": "Downloading a Bible version is now several times faster — what used to take minutes now finishes in seconds.",
+      "platforms": [
+        "all"
+      ]
+    },
+    {
+      "text": "You can now delete a Bible version while it is downloading or paused: the download stops right away and the version goes back to not downloaded.",
+      "platforms": [
+        "all"
+      ]
+    },
+    {
+      "text": "The confirmation that appears when you delete a downloaded Bible version is now in your language — it used to show up in English for anyone reading in Portuguese or Spanish.",
+      "platforms": [
+        "all"
+      ]
+    },
+    {
+      "text": "Fixed the huge gap that appeared between the text field and the keyboard in the AI chat: the field now sits right above the keyboard, and the top of the conversation no longer runs off screen.",
+      "platforms": [
+        "all"
+      ]
+    },
+    {
+      "text": "In the AI chat, the conversation now follows the answer as it is being written, the way a messaging chat does — and if you scroll up to re-read something, it stops following and no longer pulls you back down.",
+      "platforms": [
+        "all"
+      ]
+    },
+    {
+      "text": "Question suggestions now disappear as soon as you send your question, instead of staying on screen until the answer starts arriving.",
+      "platforms": [
+        "all"
+      ]
+    },
+    {
+      "text": "The chat's text field now suggests a capital first letter, like messaging apps do.",
+      "platforms": [
+        "all"
+      ]
+    },
+    {
+      "text": "On the day screen, the notes field is no longer hidden behind the keyboard: the screen adjusts and takes you straight to it.",
+      "platforms": [
+        "all"
+      ]
+    }
+  ]
+}

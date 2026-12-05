@@ -1,0 +1,11 @@
+{
+  "date": "2026-06-24",
+  "notes": [
+    {
+      "text": "Se corrigió un parpadeo breve al volver a abrir la app, donde tu información de cuenta y tu estado Pro podían aparecer momentáneamente como si aún se estuvieran cargando.",
+      "platforms": [
+        "all"
+      ]
+    }
+  ]
+}

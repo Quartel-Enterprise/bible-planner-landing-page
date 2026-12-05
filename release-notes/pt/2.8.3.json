@@ -1,0 +1,29 @@
+{
+  "date": "2026-09-07",
+  "notes": [
+    {
+      "text": "A tela do Pro foi reorganizada: os planos e preços agora aparecem logo no topo, antes dos benefícios, e o título com o subtítulo passaram para a barra superior — os benefícios seguem abaixo, na seção \"O que você desbloqueia\".",
+      "platforms": [
+        "all"
+      ]
+    },
+    {
+      "text": "Em telas largas — celular deitado, tablet e computador — a tela do Pro agora mostra os planos lado a lado, com o preço em destaque, e o botão de voltar fica junto do título.",
+      "platforms": [
+        "all"
+      ]
+    },
+    {
+      "text": "O botão de assinar agora mostra o preço do plano escolhido.",
+      "platforms": [
+        "all"
+      ]
+    },
+    {
+      "text": "Ao entrar com o Google, o app não afirma mais que seu aparelho não tem uma conta Google quando o problema é outro. A mensagem agora explica que não foi possível obter a conta e sugere adicionar uma, tentar de novo mais tarde ou usar outra forma de entrar.",
+      "platforms": [
+        "android"
+      ]
+    }
+  ]
+}

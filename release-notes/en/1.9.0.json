@@ -1,0 +1,23 @@
+{
+  "date": "2026-01-13",
+  "notes": [
+    {
+      "text": "Refactored the \"More\" screen for better organization and usability.",
+      "platforms": [
+        "all"
+      ]
+    },
+    {
+      "text": "Display the current app version in the \"More\" screen.",
+      "platforms": [
+        "all"
+      ]
+    },
+    {
+      "text": "Detection of the current app version is now dynamic in the release notes.",
+      "platforms": [
+        "all"
+      ]
+    }
+  ]
+}

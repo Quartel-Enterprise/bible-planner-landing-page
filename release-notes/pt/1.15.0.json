@@ -1,0 +1,35 @@
+{
+  "date": "2026-05-24",
+  "notes": [
+    {
+      "text": "A tela do plano de leitura agora usa um layout em duas colunas em tablets e telas maiores, com o painel de progresso à esquerda e a lista de semanas à direita, ambos com rolagem independente em toda a largura da tela.",
+      "platforms": [
+        "all"
+      ]
+    },
+    {
+      "text": "A leitura de hoje agora aparece destacada na lista de dias, facilitando encontrar onde você deve estar.",
+      "platforms": [
+        "all"
+      ]
+    },
+    {
+      "text": "Resposta mais fluida ao marcar dias como lidos no plano de leitura, principalmente em aparelhos mais antigos.",
+      "platforms": [
+        "all"
+      ]
+    },
+    {
+      "text": "Melhor alinhamento vertical entre o painel de progresso e a lista de semanas no novo layout de duas colunas do plano de leitura.",
+      "platforms": [
+        "all"
+      ]
+    },
+    {
+      "text": "A mensagem do card de progresso do plano agora muda conforme seu ritmo, destacando marcos de livro, sequências de dias lidos, sua leitura de hoje ou seu progresso geral na Bíblia.",
+      "platforms": [
+        "all"
+      ]
+    }
+  ]
+}

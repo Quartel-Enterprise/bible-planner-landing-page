@@ -1,0 +1,59 @@
+{
+  "date": "2026-08-14",
+  "notes": [
+    {
+      "text": "Agora você pode excluir sua conta pelo próprio app, em Perfil › Conta e dados. Antes de confirmar, o app mostra tudo o que será apagado e lembra que a assinatura precisa ser cancelada na loja onde você assinou.",
+      "platforms": [
+        "all"
+      ]
+    },
+    {
+      "text": "A tela de apagar todo o progresso ficou mais clara: agora ela mostra o que é removido e o que continua com você, como sua conta, sua assinatura e suas preferências.",
+      "platforms": [
+        "all"
+      ]
+    },
+    {
+      "text": "Um indicador de carregamento agora aparece enquanto a câmera abre.",
+      "platforms": [
+        "all"
+      ]
+    },
+    {
+      "text": "Corrigido um problema que fazia o plano começar em datas diferentes em cada aparelho quando você nunca tinha escolhido a data de início: agora essa data vale para a conta toda e aparece igual em todos os seus aparelhos.",
+      "platforms": [
+        "all"
+      ]
+    },
+    {
+      "text": "Corrigido um travamento raro que podia acontecer ao tocar rapidamente na sugestão de próximo capítulo na tela de leitura.",
+      "platforms": [
+        "all"
+      ]
+    },
+    {
+      "text": "Você agora pode conversar com a IA sobre a leitura do dia: toque em \"Pergunte à IA\" na tela do dia, ou no cartão \"Pergunte sobre esta leitura\" dentro da aba Perguntas, e o assistente já começa sabendo quais capítulos você está lendo. A resposta aparece aos poucos, enquanto está sendo escrita.",
+      "platforms": [
+        "all"
+      ]
+    },
+    {
+      "text": "Suas conversas com a IA ficam salvas na sua conta: você pode voltar a qualquer uma pelo histórico, buscar por assunto, renomear ou excluir — e tudo isso aparece na hora nos seus outros aparelhos.",
+      "platforms": [
+        "all"
+      ]
+    },
+    {
+      "text": "Suas conversas com a IA agora ficam guardadas no aparelho: mesmo sem internet você continua abrindo o histórico e relendo o que já foi respondido — só para fazer novas perguntas é que a conexão é necessária.",
+      "platforms": [
+        "all"
+      ]
+    },
+    {
+      "text": "Corrigidos problemas ao tirar a foto de perfil com a câmera: a tela de ajuste não fica mais desfocada e os toques continuam funcionando depois de fechar as janelas de edição.",
+      "platforms": [
+        "ios"
+      ]
+    }
+  ]
+}

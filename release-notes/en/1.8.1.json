@@ -1,0 +1,11 @@
+{
+  "date": "2026-01-13",
+  "notes": [
+    {
+      "text": "Fix a bug that could cause reading progress to be lost after an update.",
+      "platforms": [
+        "all"
+      ]
+    }
+  ]
+}

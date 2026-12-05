@@ -1,0 +1,11 @@
+{
+  "date": "2026-08-15",
+  "notes": [
+    {
+      "text": "The notification permission request no longer appears when you open the app: it is now only asked when you start downloading a Bible version, which is when download progress notifications are used.",
+      "platforms": [
+        "all"
+      ]
+    }
+  ]
+}

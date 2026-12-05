@@ -1,0 +1,11 @@
+{
+  "date": "2026-07-15",
+  "notes": [
+    {
+      "text": "Fixed an issue that could sign you out of your account on its own in some cases.",
+      "platforms": [
+        "all"
+      ]
+    }
+  ]
+}

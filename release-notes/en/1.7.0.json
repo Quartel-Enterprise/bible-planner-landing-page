@@ -1,0 +1,29 @@
+{
+  "date": "2026-01-09",
+  "notes": [
+    {
+      "text": "Introduce loading to indicate that some remote configs are fetching from the server.",
+      "platforms": [
+        "all"
+      ]
+    },
+    {
+      "text": "New paywall screen.",
+      "platforms": [
+        "all"
+      ]
+    },
+    {
+      "text": "Web app links.",
+      "platforms": [
+        "all"
+      ]
+    },
+    {
+      "text": "New books screen that allows you to track progress, perform searches, apply filters, sort, and favorite.",
+      "platforms": [
+        "all"
+      ]
+    }
+  ]
+}

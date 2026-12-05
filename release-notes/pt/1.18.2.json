@@ -1,0 +1,11 @@
+{
+  "date": "2026-06-26",
+  "notes": [
+    {
+      "text": "Corrigida a posição dos botões de atalho na tela do plano de leitura, que podiam ficar escondidos atrás da barra de navegação do celular, sobrepor o último dia da lista ou deixar um espaço vazio grande acima deles.",
+      "platforms": [
+        "all"
+      ]
+    }
+  ]
+}

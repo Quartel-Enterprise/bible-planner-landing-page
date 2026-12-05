@@ -1,0 +1,11 @@
+{
+  "date": "2026-01-05",
+  "notes": [
+    {
+      "text": "Correcciones de espaciado en muchas pantallas, principalmente para Android 15+ en barras del sistema.",
+      "platforms": [
+        "android"
+      ]
+    }
+  ]
+}

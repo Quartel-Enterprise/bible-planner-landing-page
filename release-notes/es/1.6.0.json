@@ -1,0 +1,23 @@
+{
+  "date": "2026-01-05",
+  "notes": [
+    {
+      "text": "Nueva pantalla \"Más\", enfocada en configuraciones generales y enlaces útiles.",
+      "platforms": [
+        "all"
+      ]
+    },
+    {
+      "text": "Corrección del desplazamiento en algunas pantallas en formato horizontal.",
+      "platforms": [
+        "all"
+      ]
+    },
+    {
+      "text": "Uso de tarjetas en la interfaz de usuario para listas de pasajes en la pantalla de detalles del día.",
+      "platforms": [
+        "all"
+      ]
+    }
+  ]
+}

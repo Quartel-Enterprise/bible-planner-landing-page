@@ -1,0 +1,17 @@
+{
+  "date": "2026-05-18",
+  "notes": [
+    {
+      "text": "Correção do espaço em branco extra abaixo da barra de pesquisa na tela de livros.",
+      "platforms": [
+        "all"
+      ]
+    },
+    {
+      "text": "Agora é possível alterar o idioma do aplicativo pela tela 'Mais'. Inglês, Português (Brasil) e Espanhol estão disponíveis.",
+      "platforms": [
+        "all"
+      ]
+    }
+  ]
+}

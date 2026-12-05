@@ -1,0 +1,11 @@
+{
+  "date": "2026-09-28",
+  "notes": [
+    {
+      "text": "En la pantalla Anotaciones, volver con el botón o el gesto del sistema con la búsqueda abierta ahora solo cierra la búsqueda, en lugar de salir de la pantalla.",
+      "platforms": [
+        "all"
+      ]
+    }
+  ]
+}

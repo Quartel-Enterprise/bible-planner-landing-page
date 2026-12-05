@@ -1,0 +1,11 @@
+{
+  "date": "2026-06-28",
+  "notes": [
+    {
+      "text": "Corrigido um problema em que a 'Data de conclusão' de um dia aparecia como 'Nenhuma data definida' quando você concluía o dia lendo seus capítulos pela tela de leitura; agora ela mostra a data da sua leitura mais recente daquele dia.",
+      "platforms": [
+        "all"
+      ]
+    }
+  ]
+}

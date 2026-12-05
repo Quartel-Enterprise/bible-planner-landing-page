@@ -1,0 +1,11 @@
+{
+  "date": "2026-07-15",
+  "notes": [
+    {
+      "text": "Corrigido um problema que podia deslogar sua conta sozinha em alguns casos.",
+      "platforms": [
+        "all"
+      ]
+    }
+  ]
+}

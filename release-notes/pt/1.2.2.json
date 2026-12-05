@@ -1,0 +1,11 @@
+{
+  "date": "2025-12-21",
+  "notes": [
+    {
+      "text": "Correção: falta de informação nos detalhes do dia quando devemos ler versículos específicos.",
+      "platforms": [
+        "all"
+      ]
+    }
+  ]
+}

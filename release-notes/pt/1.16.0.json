@@ -1,0 +1,29 @@
+{
+  "date": "2026-06-18",
+  "notes": [
+    {
+      "text": "Agora é possível fazer login com Google e Apple.",
+      "platforms": [
+        "all"
+      ]
+    },
+    {
+      "text": "Seus dados agora sincronizam entre todos os seus dispositivos quando você está conectado.",
+      "platforms": [
+        "all"
+      ]
+    },
+    {
+      "text": "Corrigido o Evangelho de João, que exibia o texto errado ou aparecia como não baixado.",
+      "platforms": [
+        "all"
+      ]
+    },
+    {
+      "text": "Agora você pode se tornar um usuário Pro.",
+      "platforms": [
+        "all"
+      ]
+    }
+  ]
+}
