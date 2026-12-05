@@ -48,7 +48,8 @@ function readVersion(file) {
   const only = (value, keys, what) => {
     if (value === null || typeof value !== "object" || Array.isArray(value)) fail(file, `${what} is an object`);
     const other = Object.keys(value).find((key) => !keys.includes(key));
-    if (other) fail(file, `${what} takes only ${keys.join(" and ")}, not ${other}`);
+    // Why !== undefined: an empty key ("") is falsy, and would slip through into the feed.
+    if (other !== undefined) fail(file, `${what} takes only ${keys.join(" and ")}, not ${other}`);
   };
   only(release, ["date", "notes"], "the file");
   if (!isDate(release.date)) fail(file, "date is YYYY-MM-DD");
@@ -56,8 +57,9 @@ function readVersion(file) {
   release.notes.forEach((note, index) => {
     const what = `note ${index + 1}`;
     only(note, ["text", "platforms"], what);
-    // Why: the apps draw a note as one plain line.
-    if (typeof note.text !== "string" || note.text.trim() === "" || note.text !== note.text.trim() || /[\n\r\t]/.test(note.text)) {
+    // Why: the apps draw a note as one plain line, so no control character (\n, \t, \v, \f, U+0085...) and no
+    // Unicode line or paragraph separator.
+    if (typeof note.text !== "string" || note.text.trim() === "" || note.text !== note.text.trim() || /[\p{Cc}\p{Zl}\p{Zp}]/u.test(note.text)) {
       fail(file, `${what}'s text is one line, with no space around it`);
     }
     // Why: the apps draw the text as it is, so a tag or **bold** would show as written.
@@ -65,7 +67,8 @@ function readVersion(file) {
     const platforms = note.platforms;
     const choices = `["all"], or some of ${PLATFORMS.join(", ")}`;
     if (!Array.isArray(platforms) || platforms.length === 0) fail(file, `${what}'s platforms is a list: ${choices}`);
-    if (platforms.join() === "all") return;
+    // Why not platforms.join() === "all": join flattens, so [["all"]] would pass and reach the apps nested.
+    if (platforms.length === 1 && platforms[0] === "all") return;
     const unknown = platforms.find((platform) => !PLATFORMS.includes(platform));
     if (unknown !== undefined) fail(file, `${what}'s platforms takes ${choices}, not ${JSON.stringify(unknown)}`);
     if (new Set(platforms).size !== platforms.length) fail(file, `${what} names a platform twice`);
@@ -81,14 +84,17 @@ function readVersion(file) {
 function loadNotes() {
   // Why: a hidden file a system leaves (macOS's .DS_Store) isn't a misnamed language or version.
   const visible = (dir) => readdirSync(dir).filter((name) => !name.startsWith("."));
-  try { statSync(SOURCE_DIR); } catch { fail(SOURCE_DIR, "the folder is missing"); }
+  // Why isDirectory: a file in a folder's place would pass statSync, then crash readdirSync with ENOTDIR and a stack
+  // trace instead of naming the file.
+  const isFolder = (path) => { try { return statSync(path).isDirectory(); } catch { return false; } };
+  if (!isFolder(SOURCE_DIR)) fail(SOURCE_DIR, "the folder is missing");
   for (const name of visible(SOURCE_DIR)) {
     if (!LANGS.includes(name)) fail(`${SOURCE_DIR}/${name}`, `not a language of the release notes (${LANGS.join(", ")})`);
   }
   const notes = {};
   for (const lang of LANGS) {
     const dir = `${SOURCE_DIR}/${lang}`;
-    try { statSync(dir); } catch { fail(dir, "the folder is missing: every language has every version"); }
+    if (!isFolder(dir)) fail(dir, "the folder is missing: every language has every version");
     notes[lang] = {};
     for (const name of visible(dir)) {
       const version = name.replace(/\.json$/, "");
