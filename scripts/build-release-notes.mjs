@@ -142,7 +142,10 @@ function build(check) {
 }
 
 try {
-  build(process.argv.includes("--check"));
+  const args = process.argv.slice(2);
+  // Why: a mistyped --check would write the feeds and report success where only a check was asked for.
+  if (args.some((arg) => arg !== "--check")) throw new NotesError("Usage: node scripts/build-release-notes.mjs [--check]");
+  build(args.includes("--check"));
 } catch (error) {
   if (!(error instanceof NotesError)) throw error;
   console.error(error.message);
