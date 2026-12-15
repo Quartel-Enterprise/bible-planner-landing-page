@@ -13,7 +13,11 @@ Every pull request into `main` runs these workflows (`.github/workflows/`):
 
 `npm run lint` is not a check yet: it fails on `main` today.
 
-Vercel deploys the site itself, outside these workflows: a preview for each pull request, production for `main`.
+A push to `main` also runs `deploy`, which tests, builds and deploys the site to Cloudflare ([Hosting](hosting.md)). It
+isn't a pull request workflow, so `merge-when-green` doesn't wait for it.
+
+Until the domains move to Cloudflare, Vercel deploys the site too, outside these workflows: a preview for each pull
+request, production for `main`.
 
 ## AI review
 

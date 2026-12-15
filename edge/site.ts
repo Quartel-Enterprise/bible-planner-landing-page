@@ -1,0 +1,55 @@
+// What the Cloudflare Worker answers (edge/worker.ts runs it; wrangler.jsonc says for which paths): the apex's
+// redirect to www, an episode's share link, the files other programs ask for by name, and otherwise the site's own
+// files, with the landing for an unknown path. See docs/hosting.md.
+import { handleEpisodeLink, SITE_ORIGIN } from './episode-link.ts'
+
+/** The site's files, as wrangler.jsonc's `assets` binding serves them: an unknown path answers the landing. */
+export type Assets = { fetch(request: Request): Promise<Response> }
+
+const APEX_HOST = 'bibleplanner.app'
+// The folders whose files something other than a browser asks for by name: see fileOrNotFound.
+const WELL_KNOWN = '/.well-known/'
+const RELEASE_NOTES = '/release-notes/'
+// Why: the file has no extension to tell its type by, and Apple reads it only as JSON.
+const APPLE_APP_SITE_ASSOCIATION = '/.well-known/apple-app-site-association'
+
+// Why: whoever asks for a file the site doesn't have (a release-notes language, a crawler's security.txt) must hear
+// that it doesn't exist, not get the landing, which it then fails to parse.
+async function fileOrNotFound(request: Request, assets: Assets, headers: Record<string, string>): Promise<Response> {
+  const file = await assets.fetch(request)
+  // Why: "you already have it" isn't ok either, and is still the file.
+  if (file.status === 304) return withHeaders(file, headers)
+  const isLanding = (file.headers.get('Content-Type') ?? '').startsWith('text/html')
+  if (isLanding || !file.ok) {
+    return new Response('Not found\n', {
+      status: 404,
+      headers: { ...headers, 'Content-Type': 'text/plain; charset=utf-8' },
+    })
+  }
+  return withHeaders(file, headers)
+}
+
+function withHeaders(response: Response, headers: Record<string, string>): Response {
+  const copy = new Response(response.body, response)
+  for (const [name, value] of Object.entries(headers)) copy.headers.set(name, value)
+  return copy
+}
+
+export async function handleRequest(request: Request, assets: Assets, fetcher: typeof fetch = fetch): Promise<Response> {
+  const url = new URL(request.url)
+  const isReleaseNotes = url.pathname.startsWith(RELEASE_NOTES)
+  // Why the feeds are answered on the apex too: the apps ask for them there, and the web app, on another origin,
+  // can't follow a redirect that has no Access-Control-Allow-Origin.
+  if (url.hostname === APEX_HOST && !isReleaseNotes) {
+    return new Response(null, { status: 301, headers: { Location: `${SITE_ORIGIN}${url.pathname}${url.search}` } })
+  }
+  const episode = await handleEpisodeLink(request, fetcher)
+  if (episode) return episode
+  // Why any origin may read a feed, and its 404: the web app reads it from web.bibleplanner.app.
+  if (isReleaseNotes) return fileOrNotFound(request, assets, { 'Access-Control-Allow-Origin': '*' })
+  if (url.pathname === APPLE_APP_SITE_ASSOCIATION) {
+    return fileOrNotFound(request, assets, { 'Content-Type': 'application/json' })
+  }
+  if (url.pathname.startsWith(WELL_KNOWN)) return fileOrNotFound(request, assets, {})
+  return assets.fetch(request)
+}

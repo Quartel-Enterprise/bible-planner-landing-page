@@ -73,11 +73,7 @@ npm run preview
 ```
 
 ### Deploy
-The project can be deployed to any static hosting service:
-- **Vercel** - `vercel deploy`
-- **Netlify** - Drag and drop the `dist` folder
-- **GitHub Pages** - Use GitHub Actions
-- **Firebase Hosting** - `firebase deploy`
+The site runs on Cloudflare, as a Worker with static assets: every push to `main` deploys it. See [Hosting](docs/hosting.md).
 
 ## 🌍 Supported Languages
 

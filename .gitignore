@@ -27,3 +27,6 @@ dist-ssr
 
 # The release-notes feeds, written by scripts/build-release-notes.mjs at build and by npm run dev
 public/release-notes/
+
+# wrangler's local state (npx wrangler dev)
+.wrangler/
