@@ -65,14 +65,7 @@ dashboard), which also makes `wrangler deploy` fail. Pages has the same pieces, 
 
 ## Analytics
 
-Vercel Web Analytics left with Vercel, and nothing in the code replaces it: the site's events already go to Firebase
+The code has no page-view script: the site's events go to Firebase
 Analytics ([Analytics events](analytics_events.md)). Cloudflare Web Analytics can count page views with no change
 here, once it is turned on for the project in the Cloudflare dashboard (the Pages project's **Metrics**, or
 **Analytics & Logs › Web Analytics**).
-
-## Moving off Vercel
-
-Until the domains point at Cloudflare, Vercel still deploys `main` and serves `www.bibleplanner.app`, with
-`vercel.json` and `middleware.ts` (the same `edge/episode-link.ts`, as a Vercel Routing Middleware). Both are kept
-until the move is done, so pointing the records back at Vercel undoes it. Once the Vercel project is deleted, remove
-`vercel.json`, `middleware.ts` and the `@vercel/functions` dependency.
