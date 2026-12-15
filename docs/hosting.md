@@ -15,7 +15,7 @@ In this order:
 
 | Request | Answer |
 | --- | --- |
-| Anything on `bibleplanner.app` (the apex) but `/release-notes/*` | `301` to the same path and query on `https://www.bibleplanner.app` |
+| Anything on `bibleplanner.app` (the apex) but `/release-notes/*` (and `/assets/*` and `/thumbnails/*`, which the Worker never sees and are served as files on the apex too) | `301` to the same path and query on `https://www.bibleplanner.app` |
 | `/e/<book>/<number>` | An episode's share link: a crawler's preview or a person's redirect ([Episode share links](episode-links.md)) |
 | `/release-notes/*` | The feed, with `Access-Control-Allow-Origin: *`, or a `404` for a language with none ([Release notes](release-notes.md)) |
 | `/.well-known/*` | The file (`apple-app-site-association` as `application/json`), or a `404` |
