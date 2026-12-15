@@ -1,0 +1,18 @@
+{
+  "applinks": {
+    "details": [
+      {
+        "appIDs": [
+          "TTV2A365LG.com.quare.bibleplanner.BiblePlanner",
+          "TTV2A365LG.com.quare.bibleplanner.macos"
+        ],
+        "components": [
+          {
+            "/": "/e/*",
+            "comment": "An episode's share link"
+          }
+        ]
+      }
+    ]
+  }
+}

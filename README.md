@@ -106,9 +106,13 @@ The application uses Firebase Remote Config for real-time feature management. Fo
 
 The site serves the feed the Bible Planner apps read their release notes from, `/release-notes/<language>.json`, built from one file per version and language in `release-notes/`. See [Release notes](docs/release-notes.md).
 
+## 🔗 Episode share links
+
+`https://www.bibleplanner.app/e/<book>/<number>` is an episode's share link: link-preview crawlers get the episode's meta tags, a browser is redirected to the web app, and the installed apps open it themselves (`/.well-known/`). See [Episode share links](docs/episode-links.md).
+
 ## 🔁 CI
 
-Every pull request is built (`npm run build`) and reviewed by Claude when it opens; the `ai-review` label asks for another review. The `merge-when-green` label squash merges a pull request once every check passed and every review conversation is resolved. See [CI](docs/ci.md), including the secrets it needs.
+Every pull request is tested and built (`npm test`, `npm run build`) and reviewed by Claude when it opens; the `ai-review` label asks for another review. The `merge-when-green` label squash merges a pull request once every check passed and every review conversation is resolved. See [CI](docs/ci.md), including the secrets it needs.
 
 ## 📄 License
 

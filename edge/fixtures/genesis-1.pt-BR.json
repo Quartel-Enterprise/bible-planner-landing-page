@@ -1,0 +1,24 @@
+{
+  "book": "genesis",
+  "number": 1,
+  "language": "pt-BR",
+  "version": 1,
+  "url": "https://www.bibleplanner.app/e/genesis/1",
+  "title": "No princípio · Gênesis, episódio 1",
+  "description": "Gênesis 1–2 · 13 min · Ouça no Bible Planner",
+  "image": {
+    "path": "share/genesis/1/pt-BR.png",
+    "width": 1200,
+    "height": 630,
+    "type": "image/png",
+    "alt": "Capa do episódio 1 de Gênesis, “No princípio”: Gênesis 1–2, 13 min, no Bible Planner"
+  },
+  "episode": {
+    "title": "No princípio",
+    "bookName": "Gênesis",
+    "chapters": [1, 2],
+    "passage": "Gênesis 1–2",
+    "seconds": 751,
+    "minutes": 13
+  }
+}
