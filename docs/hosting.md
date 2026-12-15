@@ -6,8 +6,9 @@ The site is the Cloudflare Pages project `bible-planner-landing`, in the same Cl
 - **The files** are what `npm run build` writes to `dist/`: the landing (`index.html` and its bundles), `public/`'s
   files (`robots.txt`, `app-ads.txt`, the pictures, `/.well-known/`) and the release-notes feeds.
 - **A Pages Function** ([`functions/_middleware.ts`](../functions/_middleware.ts), whose logic is
-  [`edge/site.ts`](../edge/site.ts)) answers every path but `/assets/*` and `/thumbnails/*`, which are only ever
-  files ([`public/_routes.json`](../public/_routes.json)).
+  [`edge/site.ts`](../edge/site.ts)) answers every path but the ones that are only ever files: `/assets/*`,
+  `/thumbnails/*`, `logo.png`, `vite.svg`, `robots.txt` and `app-ads.txt`
+  ([`public/_routes.json`](../public/_routes.json)). A visit to the landing is then one call of the function.
 - [`wrangler.jsonc`](../wrangler.jsonc) names the project and its folder, for `wrangler pages dev`.
 
 ## What the function answers
@@ -16,7 +17,7 @@ In this order:
 
 | Request | Answer |
 | --- | --- |
-| Anything on `bibleplanner.app` (the apex) but `/release-notes/*` (and `/assets/*` and `/thumbnails/*`, which the Worker never sees and are served as files on the apex too) | `301` to the same path and query on `https://www.bibleplanner.app` |
+| Anything on `bibleplanner.app` (the apex) but `/release-notes/*`, `/.well-known/*` and the files the function never sees, which the apex serves too | `301` to the same path and query on `https://www.bibleplanner.app` |
 | `/e/<book>/<number>` | An episode's share link: a crawler's preview or a person's redirect ([Episode share links](episode-links.md)) |
 | `/release-notes/*` | The feed, with `Access-Control-Allow-Origin: *`, or a `404` for a language with none ([Release notes](release-notes.md)) |
 | `/.well-known/*` | The file (`apple-app-site-association` as `application/json`), or a `404` |
@@ -24,7 +25,11 @@ In this order:
 
 The apex answers the feeds itself rather than redirecting them: the apps ask for
 `https://bibleplanner.app/release-notes/<language>.json`, and the web app, on another origin, can't follow a redirect
-that has no `Access-Control-Allow-Origin`.
+that has no `Access-Control-Allow-Origin`. It answers `/.well-known/` too: whoever verifies a host by a file there
+doesn't follow a redirect.
+
+On any host but those two (the project's `pages.dev` addresses) every answer of the function says
+`X-Robots-Tag: noindex`, so a search engine doesn't list a copy of the site.
 
 ## Deploying
 
@@ -34,18 +39,19 @@ hand from the Actions tab. It needs two repository secrets, and deploys nothing 
 - `CLOUDFLARE_API_TOKEN`: an API token with **Account › Cloudflare Pages › Edit**, as the web app's.
 - `CLOUDFLARE_ACCOUNT_ID`: the account's id.
 
-By hand, from the root of a checkout of `main` with wrangler signed in (`npx wrangler login`):
+By hand, from the root of a checkout of `main` with wrangler signed in (`npx wrangler login`), with the version the
+workflow pins:
 
 ```bash
 npm ci && npm run build
-npx wrangler pages deploy dist --project-name=bible-planner-landing --branch=main
+npx wrangler@4.170.0 pages deploy dist --project-name=bible-planner-landing --branch=main
 ```
 
 `--branch=main` is what makes it production (`bible-planner-landing.pages.dev` and the project's domains). Any other
 name deploys a preview at `https://<branch>.bible-planner-landing.pages.dev`, which is how to show a change before it
 merges: there is no automatic preview per pull request.
 
-Locally, `npm run build` then `npx wrangler pages dev dist` serves the files and the function at
+Locally, `npm run build` then `npx wrangler@4.170.0 pages dev dist` serves the files and the function at
 `http://localhost:8788`:
 
 ```bash

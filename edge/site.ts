@@ -7,6 +7,7 @@ import { handleEpisodeLink, SITE_ORIGIN } from './episode-link.ts'
 export type Assets = { fetch(request: Request): Promise<Response> }
 
 const APEX_HOST = 'bibleplanner.app'
+const SITE_HOSTS = [APEX_HOST, new URL(SITE_ORIGIN).hostname]
 // The folders whose files something other than a browser asks for by name: see fileOrNotFound.
 const WELL_KNOWN = '/.well-known/'
 const RELEASE_NOTES = '/release-notes/'
@@ -16,9 +17,12 @@ const APPLE_APP_SITE_ASSOCIATION = '/.well-known/apple-app-site-association'
 // Why: whoever asks for a file the site doesn't have (a release-notes language, a crawler's security.txt) must hear
 // that it doesn't exist, not get the landing, which it then fails to parse.
 async function fileOrNotFound(request: Request, assets: Assets, headers: Record<string, string>): Promise<Response> {
-  const file = await assets.fetch(request)
-  // Why: "you already have it" isn't ok either, and is still the file.
-  if (file.status === 304) return withHeaders(file, headers)
+  // Why without the asker's conditions: "you already have it" (a 304) doesn't say whether "it" is the file or the
+  // landing, which an asker that once kept the landing under this path would then keep for good.
+  const unconditional = new Request(request)
+  unconditional.headers.delete('If-None-Match')
+  unconditional.headers.delete('If-Modified-Since')
+  const file = await assets.fetch(unconditional)
   const isLanding = (file.headers.get('Content-Type') ?? '').startsWith('text/html')
   if (isLanding || !file.ok) {
     return new Response('Not found\n', {
@@ -36,11 +40,21 @@ function withHeaders(response: Response, headers: Record<string, string>): Respo
 }
 
 export async function handleRequest(request: Request, assets: Assets, fetcher: typeof fetch = fetch): Promise<Response> {
+  const response = await answer(request, assets, fetcher)
+  // Why: the project's own pages.dev addresses, where a deployment is checked, are copies of the site that a search
+  // engine must not list beside it.
+  if (SITE_HOSTS.includes(new URL(request.url).hostname)) return response
+  return withHeaders(response, { 'X-Robots-Tag': 'noindex' })
+}
+
+async function answer(request: Request, assets: Assets, fetcher: typeof fetch): Promise<Response> {
   const url = new URL(request.url)
   const isReleaseNotes = url.pathname.startsWith(RELEASE_NOTES)
+  const isWellKnown = url.pathname.startsWith(WELL_KNOWN)
   // Why the feeds are answered on the apex too: the apps ask for them there, and the web app, on another origin,
-  // can't follow a redirect that has no Access-Control-Allow-Origin.
-  if (url.hostname === APEX_HOST && !isReleaseNotes) {
+  // can't follow a redirect that has no Access-Control-Allow-Origin. Why /.well-known/ is: whoever verifies a host
+  // by a file there (Android, Apple) doesn't follow a redirect.
+  if (url.hostname === APEX_HOST && !isReleaseNotes && !isWellKnown) {
     return new Response(null, { status: 301, headers: { Location: `${SITE_ORIGIN}${url.pathname}${url.search}` } })
   }
   const episode = await handleEpisodeLink(request, fetcher)
@@ -50,6 +64,6 @@ export async function handleRequest(request: Request, assets: Assets, fetcher: t
   if (url.pathname === APPLE_APP_SITE_ASSOCIATION) {
     return fileOrNotFound(request, assets, { 'Content-Type': 'application/json' })
   }
-  if (url.pathname.startsWith(WELL_KNOWN)) return fileOrNotFound(request, assets, {})
+  if (isWellKnown) return fileOrNotFound(request, assets, {})
   return assets.fetch(request)
 }

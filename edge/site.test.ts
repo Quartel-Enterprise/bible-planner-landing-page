@@ -22,7 +22,8 @@ const site = () => {
       const { pathname } = new URL(request.url)
       asked.push(pathname)
       const [body, type] = FILES[pathname] ?? [LANDING, 'text/html; charset=utf-8']
-      if (request.headers.get('If-None-Match') === '"same"' && FILES[pathname]) return new Response(null, { status: 304 })
+      // As Pages answers a condition: for the landing too, which is what makes a 304 say nothing.
+      if (request.headers.get('If-None-Match') === '"same"') return new Response(null, { status: 304 })
       return new Response(body, { headers: { 'Content-Type': type, ETag: '"same"' } })
     },
   }
@@ -41,7 +42,6 @@ test('the apex redirects to www, keeping the path and the query', async () => {
     ['https://bibleplanner.app/', 'https://www.bibleplanner.app/'],
     ['https://bibleplanner.app/pt/privacy?utm_source=x&a=1', 'https://www.bibleplanner.app/pt/privacy?utm_source=x&a=1'],
     ['https://bibleplanner.app/e/genesis/1?t=90', 'https://www.bibleplanner.app/e/genesis/1?t=90'],
-    ['https://bibleplanner.app/.well-known/assetlinks.json', 'https://www.bibleplanner.app/.well-known/assetlinks.json'],
     ['https://bibleplanner.app//evil.example/x', 'https://www.bibleplanner.app//evil.example/x'],
   ]) {
     const { asked, assets } = site()
@@ -59,11 +59,25 @@ test('the apex answers the release notes itself, for any origin', async () => {
   assert.equal(await response.text(), '{"releases":[]}')
 })
 
-test('any other host is answered in place', async () => {
-  for (const host of ['www.bibleplanner.app', 'bible-planner-landing.example.workers.dev', 'notbibleplanner.app']) {
+test('the apex answers the app link files itself', async () => {
+  const response = await answer('https://bibleplanner.app/.well-known/apple-app-site-association')
+  assert.equal(response.status, 200)
+  assert.equal(response.headers.get('Content-Type'), 'application/json')
+  assert.equal((await answer('https://bibleplanner.app/.well-known/security.txt')).status, 404)
+})
+
+test('any other host is answered in place, and kept out of search engines', async () => {
+  for (const host of ['bible-planner-landing.pages.dev', 'a-branch.bible-planner-landing.pages.dev', 'notbibleplanner.app']) {
     const response = await answer(`https://${host}/pt`)
     assert.equal(response.status, 200, host)
+    assert.equal(response.headers.get('X-Robots-Tag'), 'noindex', host)
     assert.equal(await response.text(), LANDING)
+    const redirect = await answer(`https://${host}/e/genesis/1`)
+    assert.equal(redirect.status, 302)
+    assert.equal(redirect.headers.get('X-Robots-Tag'), 'noindex')
+  }
+  for (const address of ['https://www.bibleplanner.app/pt', 'https://bibleplanner.app/release-notes/en.json']) {
+    assert.equal((await answer(address)).headers.get('X-Robots-Tag'), null, address)
   }
 })
 
@@ -106,12 +120,16 @@ test('a file the site does not have is a 404, not the landing', async () => {
   assert.equal((await answer('/.well-known/security.txt')).headers.get('Access-Control-Allow-Origin'), null)
 })
 
-test('a file the asker already has stays a 304', async () => {
-  const headers = { 'User-Agent': SAFARI, 'If-None-Match': '"same"' }
+test("the asker's conditions don't reach the files of those folders", async () => {
+  // Otherwise a 304 could stand for the landing, kept once under a path with no file.
+  const headers = { 'User-Agent': SAFARI, 'If-None-Match': '"same"', 'If-Modified-Since': 'Tue, 15 Dec 2026 00:00:00 GMT' }
   const feed = await answer('/release-notes/en.json', headers)
-  assert.equal(feed.status, 304)
-  assert.equal(feed.headers.get('Access-Control-Allow-Origin'), '*')
-  assert.equal((await answer('/.well-known/apple-app-site-association', headers)).status, 304)
+  assert.equal(feed.status, 200)
+  assert.equal(await feed.text(), '{"releases":[]}')
+  assert.equal((await answer('/release-notes/fr.json', headers)).status, 404)
+  assert.equal((await answer('/.well-known/apple-app-site-association', headers)).status, 200)
+  // Any other file keeps them.
+  assert.equal((await answer('/robots.txt', headers)).status, 304)
 })
 
 test('every other path is the site’s own file, or the landing', async () => {
