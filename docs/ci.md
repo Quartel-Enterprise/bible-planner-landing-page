@@ -16,9 +16,6 @@ Every pull request into `main` runs these workflows (`.github/workflows/`):
 A push to `main` also runs `deploy`, which tests, builds and deploys the site to Cloudflare ([Hosting](hosting.md)). It
 isn't a pull request workflow, so `merge-when-green` doesn't wait for it.
 
-Until the domains move to Cloudflare, Vercel deploys the site too, outside these workflows: a preview for each pull
-request, production for `main`.
-
 ## AI review
 
 Claude reviews a pull request at two points:
@@ -66,9 +63,8 @@ The build is cheap, so it isn't gated on the review the way blitz-split-client's
 ## Merge when green
 
 Adding the `merge-when-green` label to a pull request makes the `merge-when-green` workflow squash merge it once every
-check on its head commit has passed (`build`, the Claude review, Vercel's deployment, …) and every review conversation
-is resolved, then remove the label. GitHub's own auto-merge can't do this: it waits only for required checks, and none
-is required here.
+check on its head commit has passed (`build`, the Claude review, …) and every review conversation is resolved, then
+remove the label. GitHub's own auto-merge can't do this: it waits only for required checks, and none is required here.
 
 The workflow runs when the label is added and each time a pull request workflow completes (the `workflow_run` list in
 `merge-when-green.yml`), so the last check to finish triggers the merge. Since GitHub loses some of those events, a
