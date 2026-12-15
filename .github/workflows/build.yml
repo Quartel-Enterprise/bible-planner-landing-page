@@ -1,6 +1,6 @@
 name: build
 
-# Runs the unit tests (`npm test`) and builds the site the way Vercel does (`npm run build`: the
+# Runs the unit tests (`npm test`) and builds the site the way the deploy does (`npm run build`: the
 # release-notes feeds, the TypeScript check, then Vite), so a pull request that breaks either fails
 # here before it merges. merge-when-green waits for it.
 on:

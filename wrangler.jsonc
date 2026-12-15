@@ -1,0 +1,7 @@
+{
+  // The landing on Cloudflare Pages: the files `npm run build` writes to dist/, with the Pages Function
+  // functions/_middleware.ts in front of them. See docs/hosting.md.
+  "name": "bible-planner-landing",
+  "pages_build_output_dir": "./dist",
+  "compatibility_date": "2026-12-01"
+}

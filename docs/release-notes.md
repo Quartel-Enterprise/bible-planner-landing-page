@@ -58,9 +58,10 @@ Apps in people's hands read it for years, so it can gain keys but never lose or 
 `notes`, `text` and `platforms`. `beta` is always `false`: the apps hide a `beta: true` release from every build but
 that version's, and only stable versions are written here.
 
-[`vercel.json`](../vercel.json) answers it with `Access-Control-Allow-Origin: *`, since the web app reads it from
-another origin (`web.bibleplanner.app`), and keeps `/release-notes/` out of the rewrite that answers every other path
-with the site's page: a language with no feed is a real 404, which the apps read as "no feed".
+The site's Pages Function ([Hosting](hosting.md)) answers it with `Access-Control-Allow-Origin: *`, since the web app reads
+it from another origin (`web.bibleplanner.app`), on the apex as on `www`, and doesn't answer `/release-notes/` with
+the site's page as it does every other unknown path: a language with no feed is a real 404, which the apps read as
+"no feed".
 
 ## How a release adds a version
 
@@ -76,7 +77,7 @@ that, with a checkout of this repository:
    it at once with its own token (`SITE_RELEASE_NOTES_TOKEN`, a secret of bible-planner-client). That only works
    while `main` requires no check and no approval ([CI](ci.md#setup)).
 
-Vercel deploys the merge, which puts the version in the feeds.
+The `deploy` workflow deploys the merge ([Hosting](hosting.md)), which puts the version in the feeds.
 
 To correct a version's notes, edit its files here in a pull request, in every language. The apps' repository doesn't
 get the correction back, and its release never overwrites a version that is here.

@@ -1,7 +1,7 @@
 // Writes the feed the Bible Planner apps download, public/release-notes/<language>.json (every version of that
 // language, newest first), from release-notes/<language>/<version>.json, the one place the notes are written.
 //
-// The feeds are not in git: `npm run build` (Vercel's build) and `npm run dev` write them first.
+// The feeds are not in git: `npm run build` (the deploy's build) and `npm run dev` write them first.
 //
 //   node scripts/build-release-notes.mjs           writes the feeds
 //   node scripts/build-release-notes.mjs --check   only fails on a wrong file, writing nothing (CI)

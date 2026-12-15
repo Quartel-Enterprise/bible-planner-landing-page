@@ -1,0 +1,58 @@
+name: deploy
+
+# Tests and builds the site, then deploys it to the Cloudflare Pages project bible-planner-landing: the files of
+# dist/, with the Pages Function of functions/ in front of them. See docs/hosting.md.
+# The deploy needs the CLOUDFLARE_API_TOKEN (Account > Cloudflare Pages > Edit) and CLOUDFLARE_ACCOUNT_ID secrets;
+# without them the job builds the site and deploys nothing.
+# It runs on every push to main, so a merge is published (the release notes the apps' release sends included), and
+# by hand from the Actions tab, on main only.
+on:
+  push:
+    branches:
+      - main
+  workflow_dispatch:
+
+permissions:
+  contents: read
+
+concurrency:
+  group: ${{ github.workflow }}
+  # Why: a second push must not kill a deploy that is already uploading; it deploys after it.
+  cancel-in-progress: false
+
+jobs:
+  deploy:
+    # Only main's code is published.
+    if: github.ref == 'refs/heads/main'
+    runs-on: ubuntu-latest
+    timeout-minutes: 10
+    steps:
+      - uses: actions/checkout@v7
+        with:
+          fetch-depth: 1
+          persist-credentials: false
+
+      - uses: actions/setup-node@v7
+        with:
+          node-version: 24
+          cache: npm
+
+      - run: npm ci
+
+      - run: npm test
+
+      - run: npm run build
+
+      # Why: wrangler uploads dist/ as it is and bundles functions/; Pages runs no build of its own.
+      - name: Deploy to Cloudflare Pages
+        env:
+          CLOUDFLARE_API_TOKEN: ${{ secrets.CLOUDFLARE_API_TOKEN }}
+          CLOUDFLARE_ACCOUNT_ID: ${{ secrets.CLOUDFLARE_ACCOUNT_ID }}
+        run: |
+          if [ -z "$CLOUDFLARE_API_TOKEN" ] || [ -z "$CLOUDFLARE_ACCOUNT_ID" ]; then
+            echo "::warning::No Cloudflare secrets: the site was built but not deployed."
+            exit 0
+          fi
+          # The version is pinned since the step runs with the Cloudflare token. Run from the repository's root:
+          # wrangler reads functions/ from where it runs.
+          npx --yes wrangler@4.170.0 pages deploy dist --project-name=bible-planner-landing --branch=main --commit-dirty=true
