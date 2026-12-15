@@ -109,6 +109,16 @@ test('the app link files are JSON', async () => {
   assert.equal(await apple.text(), '{"applinks":{}}')
 })
 
+test("the site's assetlinks.json names the app and a SHA-256 fingerprint", () => {
+  const file = readFileSync(new URL('../public/.well-known/assetlinks.json', import.meta.url), 'utf8')
+  const [statement] = JSON.parse(file)
+  assert.equal(statement.target.package_name, 'com.quare.bibleplanner')
+  assert.ok(statement.target.sha256_cert_fingerprints.length > 0)
+  for (const fingerprint of statement.target.sha256_cert_fingerprints) {
+    assert.match(fingerprint, /^([0-9A-F]{2}:){31}[0-9A-F]{2}$/)
+  }
+})
+
 test('a file the site does not have is a 404, not the landing', async () => {
   for (const path of ['/.well-known/security.txt', '/.well-known/', '/release-notes/fr.json', '/release-notes/']) {
     const response = await answer(path)

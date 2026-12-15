@@ -71,9 +71,9 @@ answers an unknown `/.well-known/` path with a 404, not the landing.
 
 - **[`assetlinks.json`](../public/.well-known/assetlinks.json)** (Android App Links): lets `com.quare.bibleplanner`
   handle the site's links. The app's manifest only claims the `/e/` prefix, which is what scopes it: the file's format
-  has no paths. `sha256_cert_fingerprints` must hold the **app signing key** certificate's SHA-256 from Play Console
-  (**Test and release › App integrity › App signing**); until `REPLACE_WITH_PLAY_APP_SIGNING_KEY_SHA256_FINGERPRINT`
-  is replaced with it, Android verifies nothing and opens the link in the browser.
+  has no paths. `sha256_cert_fingerprints` holds the **app signing key** certificate's SHA-256, copied from Play Console
+  (**Test and release › App integrity › App signing**): the key Play signs the store's build with. A build signed
+  with another key (a debug build, the upload key) isn't verified and opens the link in the browser.
 - **[`apple-app-site-association`](../public/.well-known/apple-app-site-association)** (Universal Links): the iOS app
   (`TTV2A365LG.com.quare.bibleplanner.BiblePlanner`) and the Mac app (`TTV2A365LG.com.quare.bibleplanner.macos`), for
   `/e/*` only. The file has no extension, so the function gives it its `Content-Type`.
@@ -81,8 +81,8 @@ answers an unknown `/.well-known/` path with a 404, not the landing.
 After a change, check both:
 
 ```bash
-curl -si https://www.bibleplanner.app/.well-known/assetlinks.json | head -n 12
-curl -si https://www.bibleplanner.app/.well-known/apple-app-site-association | head -n 12
+curl -si https://www.bibleplanner.app/.well-known/assetlinks.json
+curl -si https://www.bibleplanner.app/.well-known/apple-app-site-association
 ```
 
 ## Tests
