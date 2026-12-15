@@ -1,17 +1,7 @@
 {
-  // The landing on Cloudflare: a Worker (edge/worker.ts) in front of the files `npm run build` writes to dist/.
-  // See docs/hosting.md.
+  // The landing on Cloudflare Pages: the files `npm run build` writes to dist/, with the Pages Function
+  // functions/_middleware.ts in front of them. See docs/hosting.md.
   "name": "bible-planner-landing",
-  "main": "edge/worker.ts",
-  "compatibility_date": "2026-12-01",
-  "assets": {
-    "directory": "./dist",
-    "binding": "ASSETS",
-    // The Worker answers every path (the apex's redirect, /e/*, /.well-known/*, /release-notes/*) but the
-    // bundles and the pictures, which are only ever files. An unknown path answers the landing (index.html).
-    "run_worker_first": ["/*", "!/assets/*", "!/thumbnails/*"],
-    "not_found_handling": "single-page-application"
-  },
-  // https://bible-planner-landing.<account>.workers.dev, the address to check a deployment at.
-  "workers_dev": true
+  "pages_build_output_dir": "./dist",
+  "compatibility_date": "2026-12-01"
 }

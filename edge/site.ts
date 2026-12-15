@@ -1,9 +1,9 @@
-// What the Cloudflare Worker answers (edge/worker.ts runs it; wrangler.jsonc says for which paths): the apex's
-// redirect to www, an episode's share link, the files other programs ask for by name, and otherwise the site's own
-// files, with the landing for an unknown path. See docs/hosting.md.
+// What the site answers on Cloudflare Pages (functions/_middleware.ts runs it; public/_routes.json says for which
+// paths): the apex's redirect to www, an episode's share link, the files other programs ask for by name, and
+// otherwise the site's own files, with the landing for an unknown path. See docs/hosting.md.
 import { handleEpisodeLink, SITE_ORIGIN } from './episode-link.ts'
 
-/** The site's files, as wrangler.jsonc's `assets` binding serves them: an unknown path answers the landing. */
+/** The site's files, as Pages serves them (`env.ASSETS`): an unknown path answers the landing. */
 export type Assets = { fetch(request: Request): Promise<Response> }
 
 const APEX_HOST = 'bibleplanner.app'

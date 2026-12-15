@@ -58,7 +58,7 @@ Apps in people's hands read it for years, so it can gain keys but never lose or 
 `notes`, `text` and `platforms`. `beta` is always `false`: the apps hide a `beta: true` release from every build but
 that version's, and only stable versions are written here.
 
-The site's Worker ([Hosting](hosting.md)) answers it with `Access-Control-Allow-Origin: *`, since the web app reads
+The site's Pages Function ([Hosting](hosting.md)) answers it with `Access-Control-Allow-Origin: *`, since the web app reads
 it from another origin (`web.bibleplanner.app`), on the apex as on `www`, and doesn't answer `/release-notes/` with
 the site's page as it does every other unknown path: a language with no feed is a real 404, which the apps read as
 "no feed".

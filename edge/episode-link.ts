@@ -1,7 +1,7 @@
 // What the landing answers for an episode's share link, /e/<book>/<number>[?t=<seconds>][&lang=<language>]:
 // a link-preview crawler gets a small page whose meta tags come from the episode's share JSON
 // (media.bibleplanner.app), and a person's browser is redirected to the web app, where the episode plays.
-// The site's Worker runs it (edge/site.ts), and middleware.ts on Vercel until the site leaves it; see
+// The site's Pages Function runs it (edge/site.ts), and middleware.ts on Vercel until the site leaves it; see
 // docs/episode-links.md.
 
 export const SITE_ORIGIN = 'https://www.bibleplanner.app'

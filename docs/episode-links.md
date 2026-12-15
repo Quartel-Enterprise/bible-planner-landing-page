@@ -19,7 +19,7 @@ The site has no page for an episode. What a request for the link gets depends on
 | A person's browser | A `302` to `https://web.bibleplanner.app/e/<book>/<number>`, where the episode plays |
 | A phone or Mac with the app installed | Nothing: the system opens the app instead ([App links](#app-links)) |
 
-The site's Cloudflare Worker ([Hosting](hosting.md)) answers it before the site's files; what it answers is
+The site's Pages Function ([Hosting](hosting.md)) answers it before the site's files; what it answers is
 [`edge/episode-link.ts`](../edge/episode-link.ts). A path under
 `/e/` that isn't exactly a slug and a number (`/e/Genesis/01`, `/e/genesis`) is not an episode link: the landing
 answers it, as it does any unknown path.
@@ -66,7 +66,7 @@ read for a browser.
 
 ## App links
 
-Both files are in `public/.well-known/`, served as JSON without a redirect on `www.bibleplanner.app`. The Worker
+Both files are in `public/.well-known/`, served as JSON without a redirect on `www.bibleplanner.app`. The function
 answers an unknown `/.well-known/` path with a 404, not the landing.
 
 - **[`assetlinks.json`](../public/.well-known/assetlinks.json)** (Android App Links): lets `com.quare.bibleplanner`
@@ -76,7 +76,7 @@ answers an unknown `/.well-known/` path with a 404, not the landing.
   is replaced with it, Android verifies nothing and opens the link in the browser.
 - **[`apple-app-site-association`](../public/.well-known/apple-app-site-association)** (Universal Links): the iOS app
   (`TTV2A365LG.com.quare.bibleplanner.BiblePlanner`) and the Mac app (`TTV2A365LG.com.quare.bibleplanner.macos`), for
-  `/e/*` only. The file has no extension, so the Worker gives it its `Content-Type`.
+  `/e/*` only. The file has no extension, so the function gives it its `Content-Type`.
 
 After a change, check both:
 
@@ -88,7 +88,7 @@ curl -si https://www.bibleplanner.app/.well-known/apple-app-site-association | h
 ## Tests
 
 `npm test` runs [`edge/episode-link.test.ts`](../edge/episode-link.test.ts) and
-[`edge/site.test.ts`](../edge/site.test.ts) (the Worker around it) with Node's own test runner. It needs
+[`edge/site.test.ts`](../edge/site.test.ts) (the Pages Function around it) with Node's own test runner. It needs
 Node 24 or newer, which runs TypeScript as is (an older one fails with `ERR_UNKNOWN_FILE_EXTENSION`). It covers who
 is a crawler, the tags built from a fixture of the share JSON, the landing's tags when it can't be read (and that
 their description is still `src/i18n.ts`'s), and which paths and parameters reach the redirect. The `build` workflow

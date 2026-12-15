@@ -73,7 +73,7 @@ npm run preview
 ```
 
 ### Deploy
-The site runs on Cloudflare, as a Worker with static assets: every push to `main` deploys it. See [Hosting](docs/hosting.md).
+The site runs on Cloudflare Pages: every push to `main` deploys it. See [Hosting](docs/hosting.md).
 
 ## 🌍 Supported Languages
 
