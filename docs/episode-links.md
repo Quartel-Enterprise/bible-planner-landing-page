@@ -81,8 +81,8 @@ answers an unknown `/.well-known/` path with a 404, not the landing.
 After a change, check both:
 
 ```bash
-curl -si https://www.bibleplanner.app/.well-known/assetlinks.json | head -n 12
-curl -si https://www.bibleplanner.app/.well-known/apple-app-site-association | head -n 12
+curl -si https://www.bibleplanner.app/.well-known/assetlinks.json
+curl -si https://www.bibleplanner.app/.well-known/apple-app-site-association
 ```
 
 ## Tests
