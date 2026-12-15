@@ -9,10 +9,12 @@
     "build:release-notes": "node scripts/build-release-notes.mjs",
     "check:release-notes": "node scripts/build-release-notes.mjs --check",
     "lint": "eslint .",
+    "test": "node --test \"edge/**/*.test.ts\"",
     "preview": "vite preview"
   },
   "dependencies": {
     "@vercel/analytics": "^2.0.1",
+    "@vercel/functions": "^4.0.1",
     "firebase": "^12.19.0",
     "i18next": "^26.4.2",
     "i18next-browser-languagedetector": "^8.2.0",

@@ -8,11 +8,20 @@
                     "value": "*"
                 }
             ]
+        },
+        {
+            "source": "/.well-known/apple-app-site-association",
+            "headers": [
+                {
+                    "key": "Content-Type",
+                    "value": "application/json"
+                }
+            ]
         }
     ],
     "rewrites": [
         {
-            "source": "/((?!release-notes/).*)",
+            "source": "/((?!release-notes/|\\.well-known/).*)",
             "destination": "/index.html"
         }
     ]

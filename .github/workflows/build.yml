@@ -1,8 +1,8 @@
 name: build
 
-# Builds the site the way Vercel does (`npm run build`: the release-notes feeds, the TypeScript check,
-# then Vite), so a pull request that breaks the build fails here before it merges. merge-when-green
-# waits for it.
+# Runs the unit tests (`npm test`) and builds the site the way Vercel does (`npm run build`: the
+# release-notes feeds, the TypeScript check, then Vite), so a pull request that breaks either fails
+# here before it merges. merge-when-green waits for it.
 on:
   pull_request:
   push:
@@ -32,5 +32,7 @@ jobs:
           cache: npm
 
       - run: npm ci
+
+      - run: npm test
 
       - run: npm run build
