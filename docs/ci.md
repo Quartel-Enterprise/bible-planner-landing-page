@@ -63,9 +63,8 @@ The build is cheap, so it isn't gated on the review the way blitz-split-client's
 ## Merge when green
 
 Adding the `merge-when-green` label to a pull request makes the `merge-when-green` workflow squash merge it once every
-check on its head commit has passed (`build`, the Claude review, …) and every review conversation
-is resolved, then remove the label. GitHub's own auto-merge can't do this: it waits only for required checks, and none
-is required here.
+check on its head commit has passed (`build`, the Claude review, …) and every review conversation is resolved, then
+remove the label. GitHub's own auto-merge can't do this: it waits only for required checks, and none is required here.
 
 The workflow runs when the label is added and each time a pull request workflow completes (the `workflow_run` list in
 `merge-when-green.yml`), so the last check to finish triggers the merge. Since GitHub loses some of those events, a

@@ -65,7 +65,7 @@ dashboard), which also makes `wrangler deploy` fail. Pages has the same pieces, 
 
 ## Analytics
 
-The code has no page-view script: the site's events go to Firebase
-Analytics ([Analytics events](analytics_events.md)). Cloudflare Web Analytics can count page views with no change
-here, once it is turned on for the project in the Cloudflare dashboard (the Pages project's **Metrics**, or
-**Analytics & Logs › Web Analytics**).
+No web analytics script counts the site's visits (the Meta and OpenAI pixels in `index.html` report to the ad
+platforms): the site's events go to Firebase Analytics ([Analytics events](analytics_events.md)). Cloudflare Web
+Analytics can count page views with no change here, once it is turned on for the project in the Cloudflare dashboard
+(the Pages project's **Metrics**, or **Analytics & Logs › Web Analytics**).

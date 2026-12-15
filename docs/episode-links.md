@@ -42,7 +42,7 @@ https://media.bibleplanner.app/share/<book>/<number>/<language>.json
 https://media.bibleplanner.app/share/<book>/<number>/<language>.png
 ```
 
-The middleware reads the JSON in the link's `lang` (`pt-BR` when the link has none or an unknown one) and writes
+The function reads the JSON in the link's `lang` (`pt-BR` when the link has none or an unknown one) and writes
 `<title>`, `og:title`, `og:description`, `og:image` (with its width, height, type and alt), `og:url`, `og:type`
 (`website`), `og:site_name`, `og:locale` and the Twitter card tags (`summary_large_image`).
 
