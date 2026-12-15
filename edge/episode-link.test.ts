@@ -46,8 +46,12 @@ test('browsers are people', () => {
     'Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/141.0.0.0 Safari/537.36',
     'Mozilla/5.0 (Linux; Android 16; Pixel 9) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/141.0.0.0 Mobile Safari/537.36',
     'Mozilla/5.0 (Macintosh; Intel Mac OS X 10.15; rv:143.0) Gecko/20100101 Firefox/143.0',
-    // Instagram's in-app browser: a person, whatever else it says.
+    // In-app browsers and a phone whose name has "bot" in it: people, whatever else they say.
     'Mozilla/5.0 (iPhone; CPU iPhone OS 26_0 like Mac OS X) AppleWebKit/605.1.15 (KHTML, like Gecko) Mobile/15E148 Instagram 350.0.0.0.0',
+    'Mozilla/5.0 (Linux; Android 16; Pixel 9 Build/BP1A; wv) AppleWebKit/537.36 (KHTML, like Gecko) Version/4.0 Chrome/141.0.0.0 Mobile Safari/537.36 Telegram-Android/11.2.0 (Google Pixel 9; Android 16; SDK 36; HIGH)',
+    'Mozilla/5.0 (iPhone; CPU iPhone OS 26_0 like Mac OS X) AppleWebKit/605.1.15 (KHTML, like Gecko) Mobile/15E148 [Pinterest/iOS]',
+    'Mozilla/5.0 (Linux; Android 10; CUBOT X30) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/141.0.0.0 Mobile Safari/537.36',
+    'Mozilla/5.0 (Macintosh; Intel Mac OS X 10_15_7) AppleWebKit/537.36 (KHTML, like Gecko) Slack/4.41.0 Chrome/141.0.0.0 Electron/38.0.0 Safari/537.36',
   ]) {
     assert.equal(isCrawler(agent), false, agent)
   }
@@ -63,6 +67,10 @@ test('link-preview fetchers are crawlers', () => {
     'Slackbot-LinkExpanding 1.0 (+https://api.slack.com/robots)',
     'Mozilla/5.0 (compatible; Discordbot/2.0; +https://discordapp.com)',
     'Twitterbot/1.0',
+    'Mozilla/5.0 (compatible; Googlebot/2.1; +http://www.google.com/bot.html)',
+    'Mozilla/5.0 (compatible; bingbot/2.0; +http://www.bing.com/bingbot.htm)',
+    'Mozilla/5.0 (compatible; Pinterestbot/1.0; +https://www.pinterest.com/bot.html)',
+    'Slack-ImgProxy (+https://api.slack.com/robots)',
     'LinkedInBot/1.0 (compatible; Mozilla/5.0; Apache-HttpClient +http://www.linkedin.com)',
     'Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/141.0.0.0 Safari/537.36 SkypeUriPreview Preview/0.5',
     'curl/8.7.1',
@@ -132,8 +140,9 @@ test('the redirect keeps only t and lang, on the web app', () => {
   assert.equal(webAppUrl(link('/e/genesis/1?t=abc&lang=fr')!), 'https://web.bibleplanner.app/e/genesis/1')
 })
 
-test('the canonical link has no t', () => {
+test('the canonical link has no t, and no lang when it is the default', () => {
   assert.equal(canonicalUrl(link('/e/genesis/1?t=492')!), 'https://www.bibleplanner.app/e/genesis/1')
+  assert.equal(canonicalUrl(link('/e/genesis/1?lang=pt-BR')!), 'https://www.bibleplanner.app/e/genesis/1')
   assert.equal(canonicalUrl(link('/e/genesis/1?t=492&lang=en')!), 'https://www.bibleplanner.app/e/genesis/1?lang=en')
 })
 
@@ -293,6 +302,13 @@ test("an episode that can't be read answers the landing's tags, never an error",
     throw new TypeError('fetch failed')
   }) as typeof fetch
   await assertLandingTags(await handleEpisodeLink(request('/e/genesis/999', null), failing), portuguese)
+})
+
+test("the landing's description is the one the landing shows", () => {
+  const strings = readFileSync(new URL('../src/i18n.ts', import.meta.url), 'utf8')
+  for (const language of ['pt-BR', 'en', 'es'] as const) {
+    assert.ok(strings.includes(`"app_description": ${JSON.stringify(landingPreview(language).description)}`), language)
+  }
 })
 
 test("the landing's tags speak the language of the link", async () => {

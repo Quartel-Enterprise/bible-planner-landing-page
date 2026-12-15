@@ -40,8 +40,11 @@ const SECONDS = /^(?:0|[1-9][0-9]{0,4})$/
 // treated as a crawler, so a fetcher nobody listed still gets the link's tags. iMessage, Discord and Slack say
 // Mozilla too, with one of these words after it.
 const BROWSER = /Mozilla\//
-const NOT_A_PERSON =
-  /bot|crawl|spider|preview|facebookexternalhit|facebot|whatsapp|telegram|slack|discord|skype|embed|fetch|vkshare|pinterest/i
+// Why the case and the word's end: Twitterbot, TelegramBot, Slackbot, Discordbot and Googlebot end in it, and a
+// CUBOT phone's browser is a person's.
+const BOT = /[Bb]ot\b/
+// Why no app's bare name (telegram, pinterest, slack): their in-app browsers say it too, and are a person's.
+const FETCHER = /crawl|spider|preview|facebookexternalhit|whatsapp\/|embed|fetch|vkshare/i
 
 // Why: a preview fetcher gives a page a few seconds before it shows no preview at all, so a slow answer gives way to
 // the landing's own tags.
@@ -53,7 +56,7 @@ const FALLBACK_CACHE = 'no-store'
 
 const LOCALES: Record<Language, string> = { 'pt-BR': 'pt_BR', en: 'en_US', es: 'es_ES' }
 
-// The landing's own words: index.html's title and src/i18n.ts's app_description.
+// The landing's own words: index.html's title and src/i18n.ts's app_description (a test keeps them the same).
 const LANDING_DESCRIPTIONS: Record<Language, string> = {
   'pt-BR':
     'Leia a Bíblia inteira em 1 ano. Organize sua leitura, acompanhe seu progresso e mergulhe na Palavra com o companheiro definitivo.',
@@ -68,7 +71,7 @@ const OPEN_LABELS: Record<Language, string> = {
 
 export function isCrawler(userAgent: string | null): boolean {
   const agent = userAgent ?? ''
-  return !BROWSER.test(agent) || NOT_A_PERSON.test(agent)
+  return !BROWSER.test(agent) || BOT.test(agent) || FETCHER.test(agent)
 }
 
 function isLanguage(value: string | null): value is Language {
@@ -104,10 +107,11 @@ export function webAppUrl(link: EpisodeLink): string {
 
 /**
  * The link a preview stands for: without `t`. Why it keeps `lang`: Facebook reads a page again at its og:url, and
- * without it an English link's preview would come back in Portuguese.
+ * without it an English link's preview would come back in Portuguese. The default language is left out, so the
+ * Portuguese preview has one address.
  */
 export function canonicalUrl(link: EpisodeLink): string {
-  return episodeUrl(SITE_ORIGIN, link, { lang: link.language })
+  return episodeUrl(SITE_ORIGIN, link, { lang: link.language === DEFAULT_LANGUAGE ? null : link.language })
 }
 
 export function shareJsonUrl(link: EpisodeLink): string {

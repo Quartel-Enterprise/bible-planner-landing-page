@@ -26,9 +26,10 @@ answers it, as it does any unknown path.
 
 ## Who is a crawler
 
-A browser's `User-Agent` says `Mozilla/` and none of the words preview fetchers use (`bot`, `preview`,
-`facebookexternalhit`, `whatsapp`, `telegram`, `slack`, `discord`…). Everything else is a crawler, a request with no
-`User-Agent` included, so a fetcher nobody listed still gets the link's tags. The page a crawler gets also carries a
+A browser's `User-Agent` says `Mozilla/` and none of the words preview fetchers use: a name that ends in `bot` or
+`Bot` (Twitterbot, TelegramBot, Slackbot, Discordbot), `preview`, `facebookexternalhit`, `crawl`, `spider`… An app's
+bare name isn't one of them: Telegram's, Pinterest's and Slack's own in-app browsers say it too. Everything else is a
+crawler, a request with no `User-Agent` included, so a fetcher nobody listed still gets the link's tags. The page a crawler gets also carries a
 link and a one-line script to the web app, for a person whose browser was taken for one.
 
 ## The preview
@@ -45,8 +46,9 @@ The middleware reads the JSON in the link's `lang` (`pt-BR` when the link has no
 `<title>`, `og:title`, `og:description`, `og:image` (with its width, height, type and alt), `og:url`, `og:type`
 (`website`), `og:site_name`, `og:locale` and the Twitter card tags (`summary_large_image`).
 
-- **`og:url`** is the link without `t`. It keeps a valid `lang`: Facebook reads a page again at its `og:url`, and
-  without `lang` an English link's preview would come back in Portuguese.
+- **`og:url`** is the link without `t`. It keeps `lang=en` or `lang=es`: Facebook reads a page again at its `og:url`,
+  and without `lang` an English link's preview would come back in Portuguese. `lang=pt-BR`, the default, is left
+  out, so the Portuguese preview has one address.
 - **The image** is `image.path` of the JSON, resolved on `https://media.bibleplanner.app`; a path that leaves that
   origin makes the JSON unreadable.
 - **When the JSON can't be read** (an episode not published answers 401 or 404; a timeout of 3 s; a shape that isn't
@@ -85,9 +87,11 @@ curl -si https://www.bibleplanner.app/.well-known/apple-app-site-association | h
 
 ## Tests
 
-`npm test` runs [`edge/episode-link.test.ts`](../edge/episode-link.test.ts) with Node's own test runner (no
-dependency; Node 24 runs TypeScript as is): who is a crawler, the tags built from a fixture of the share JSON, the
-landing's tags when it can't be read, and which paths and parameters reach the redirect. The `build` workflow runs it.
+`npm test` runs [`edge/episode-link.test.ts`](../edge/episode-link.test.ts) with Node's own test runner. It needs
+Node 24 or newer, which runs TypeScript as is (an older one fails with `ERR_UNKNOWN_FILE_EXTENSION`). It covers who
+is a crawler, the tags built from a fixture of the share JSON, the landing's tags when it can't be read (and that
+their description is still `src/i18n.ts`'s), and which paths and parameters reach the redirect. The `build` workflow
+runs it.
 
 To see what a deployment answers:
 
