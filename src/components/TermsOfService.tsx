@@ -68,7 +68,7 @@ export function TermsOfService() {
                         {
                             title: "4.3 Management, Plan Changes, and Cancellation",
                             list: [
-                                "You can manage or cancel your subscription at any time where you subscribed: in Google Play, in the App Store, or, for subscriptions made on the website, in the subscriber portal. The App shows you the way",
+                                "You can manage or cancel your subscription at any time where you subscribed: in Google Play, in the App Store, or, for subscriptions made in the Web version of the App, in the subscriber portal. The App shows you the way",
                                 "When you cancel, you keep Pro until the end of the period already paid for",
                                 "You can switch between the monthly and annual plans. When the change takes effect and how it is charged depend on the store and are shown before you confirm",
                                 "Refunds follow the policies of the store where you subscribed and applicable consumer protection law"
@@ -328,7 +328,7 @@ export function TermsOfService() {
                         {
                             title: "4.3 Gerenciamento, Troca de Plano e Cancelamento",
                             list: [
-                                "Você pode gerenciar ou cancelar sua assinatura a qualquer momento onde a contratou: na Google Play, na App Store ou, para assinaturas feitas no site, no portal do assinante. O App mostra o caminho",
+                                "Você pode gerenciar ou cancelar sua assinatura a qualquer momento onde a contratou: na Google Play, na App Store ou, para assinaturas feitas na versão Web do App, no portal do assinante. O App mostra o caminho",
                                 "Ao cancelar, você mantém o Pro até o fim do período já pago",
                                 "Você pode trocar entre os planos mensal e anual. Quando a troca começa a valer e como ela é cobrada dependem da loja e são informados antes da confirmação",
                                 "Reembolsos seguem as políticas da loja em que você assinou e a legislação de proteção ao consumidor aplicável"
@@ -588,7 +588,7 @@ export function TermsOfService() {
                         {
                             title: "4.3 Gestión, Cambio de Plan y Cancelación",
                             list: [
-                                "Puedes gestionar o cancelar tu suscripción en cualquier momento donde la contrataste: en Google Play, en la App Store o, para suscripciones hechas en el sitio web, en el portal del suscriptor. La App te indica el camino",
+                                "Puedes gestionar o cancelar tu suscripción en cualquier momento donde la contrataste: en Google Play, en la App Store o, para suscripciones hechas en la versión Web de la App, en el portal del suscriptor. La App te indica el camino",
                                 "Al cancelar, conservas Pro hasta el final del período ya pagado",
                                 "Puedes cambiar entre los planes mensual y anual. Cuándo entra en vigor el cambio y cómo se cobra dependen de la tienda y se informan antes de confirmar",
                                 "Los reembolsos siguen las políticas de la tienda donde te suscribiste y la legislación de protección al consumidor aplicable"

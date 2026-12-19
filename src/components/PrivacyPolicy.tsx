@@ -18,7 +18,7 @@ export function PrivacyPolicy() {
                     subsections: [
                         {
                             title: "2.1 Dados de Conta (Ao Fazer Login)",
-                            content: "Fazer login é opcional — a maior parte dos recursos funciona sem conta. Se você optar por entrar com sua conta Google ou Apple (via Supabase Auth), coletamos:",
+                            content: "Fazer login é opcional: sem conta, você pode seguir os planos, ler a Bíblia e acompanhar seu progresso. O login é necessário para os estudos com IA, o chat, a narração dos capítulos e os episódios do Pro. Se você optar por entrar com sua conta Google ou Apple (via Supabase Auth), coletamos:",
                             list: [
                                 "Nome e endereço de e-mail associados à sua conta Google ou Apple",
                                 "Foto de perfil (se disponibilizada pelo provedor de login)",
@@ -94,7 +94,7 @@ export function PrivacyPolicy() {
                             title: "2.8 Medição de Anúncios e de Instalações",
                             content: "Divulgamos o Bible Planner em plataformas de anúncios, como os anúncios do ChatGPT (OpenAI). Para medir se esses anúncios funcionam, utilizamos:",
                             list: [
-                                "No site: o Google Analytics (Firebase), que registra páginas visitadas e cliques; o pixel de medição da OpenAI e o Meta Pixel, que registram páginas visitadas e cliques nos botões de download e usam cookies próprios do site (como __oppref e __obref) para associar a visita ao anúncio clicado",
+                                "No site (bibleplanner.app, e não na versão Web do App): o Google Analytics (Firebase), que registra páginas visitadas e cliques; o pixel de medição da OpenAI e o Meta Pixel, que registram páginas visitadas e cliques nos botões de download e usam cookies próprios do site (como __oppref e __obref) para associar a visita ao anúncio clicado",
                                 "No link para a Google Play: repassamos o identificador da campanha e do clique no anúncio, para que o App saiba de qual anúncio veio a instalação",
                                 "No App Android, na primeira abertura: enviamos ao nosso servidor um identificador aleatório da instalação, o identificador do clique no anúncio (se houver) e o ID de publicidade do Google (exceto se você tiver desativado a personalização de anúncios). Nosso servidor repassa esses dados à OpenAI, junto com o endereço IP e o tipo de dispositivo, apenas para atribuir a instalação à campanha",
                                 "Esses dados não incluem seu nome, e-mail ou conteúdo do App. Você pode redefinir ou desativar o ID de publicidade nas configurações do Android"
@@ -167,7 +167,7 @@ export function PrivacyPolicy() {
                         },
                         {
                             title: "4.3 Retenção de Dados",
-                            content: "Mantemos seus dados de conta enquanto ela estiver ativa. Quando você exclui sua conta pelo App, os dados vinculados a ela são apagados do nosso banco de dados no momento da exclusão, exceto quando a retenção for exigida por lei. Registros mantidos por terceiros, como os de compras nas lojas de aplicativos e na RevenueCat e os dados de analytics, seguem os prazos de retenção desses serviços."
+                            content: "Mantemos seus dados de conta enquanto ela estiver ativa. Quando você exclui sua conta pelo App, os dados vinculados a ela são apagados do nosso banco de dados ativo no momento da exclusão, exceto quando a retenção for exigida por lei. Cópias de segurança mantidas pelo provedor do banco de dados podem conter esses dados por um período limitado, até serem substituídas. Registros mantidos por terceiros, como os de compras nas lojas de aplicativos e na RevenueCat e os dados de analytics, seguem os prazos de retenção desses serviços."
                         }
                     ]
                 },
@@ -202,7 +202,7 @@ export function PrivacyPolicy() {
                 },
                 {
                     title: "7. Exclusão de Conta e Dados",
-                    content: "Você pode excluir sua conta diretamente no App, na opção \"Excluir conta\" do Perfil. A exclusão é permanente e apaga dos nossos servidores sua conta, foto de perfil, progresso, marcações, notas, conversas do chat, dados de episódios, preferências e dispositivos conectados. Ela não cancela a assinatura Pro: cancele-a antes na loja ou no site em que você assinou. Se não tiver acesso ao App, peça a exclusão pelo e-mail quare.software@gmail.com, informando o e-mail utilizado no login. Você também pode apagar o progresso de leitura pelo próprio App, sem excluir a conta."
+                    content: "Você pode excluir sua conta diretamente no App, na opção \"Excluir conta\" do Perfil. A exclusão é permanente e apaga dos nossos servidores sua conta, foto de perfil, progresso, marcações, notas, conversas e rascunhos do chat, registros de uso da IA e de conteúdos desbloqueados, dados de episódios, preferências e dispositivos conectados. Cópias de segurança e registros de compra seguem a Seção 4.3. A exclusão não cancela a assinatura Pro: cancele-a antes na loja ou na versão Web do App, onde você assinou. Se não tiver acesso ao App, peça a exclusão pelo e-mail quare.software@gmail.com, informando o e-mail utilizado no login. Você também pode apagar o progresso de leitura pelo próprio App, sem excluir a conta."
                 },
                 {
                     title: "8. Privacidade de Crianças",
@@ -240,7 +240,7 @@ export function PrivacyPolicy() {
                     subsections: [
                         {
                             title: "2.1 Account Data (When You Sign In)",
-                            content: "Signing in is optional — most features work without an account. If you choose to sign in with Google or Apple (via Supabase Auth), we collect:",
+                            content: "Signing in is optional: without an account, you can follow the plans, read the Bible, and track your progress. Signing in is required for AI studies, the chat, chapter narration, and Pro episodes. If you choose to sign in with Google or Apple (via Supabase Auth), we collect:",
                             list: [
                                 "Name and email address associated with your Google or Apple account",
                                 "Profile photo (if provided by the sign-in provider)",
@@ -316,7 +316,7 @@ export function PrivacyPolicy() {
                             title: "2.8 Ad and Install Measurement",
                             content: "We promote Bible Planner on ad platforms, such as ChatGPT ads (OpenAI). To measure whether these ads work, we use:",
                             list: [
-                                "On the website: Google Analytics (Firebase), which records pages visited and clicks; the OpenAI measurement pixel and the Meta Pixel, which record pages visited and clicks on the download buttons, and use the site's own cookies (such as __oppref and __obref) to link the visit to the ad that was clicked",
+                                "On the website (bibleplanner.app, not the Web version of the App): Google Analytics (Firebase), which records pages visited and clicks; the OpenAI measurement pixel and the Meta Pixel, which record pages visited and clicks on the download buttons, and use the site's own cookies (such as __oppref and __obref) to link the visit to the ad that was clicked",
                                 "On the Google Play link: we pass along the campaign and ad-click identifiers so the App knows which ad the install came from",
                                 "In the Android App, on first launch: we send our server a random install identifier, the ad-click identifier (if any), and your Google Advertising ID (unless you have opted out of ad personalization). Our server forwards this data to OpenAI, together with the IP address and device type, only to attribute the install to the campaign",
                                 "This data does not include your name, email, or App content. You can reset or turn off the Advertising ID in your Android settings"
@@ -389,7 +389,7 @@ export function PrivacyPolicy() {
                         },
                         {
                             title: "4.3 Data Retention",
-                            content: "We keep your account data while your account is active. When you delete your account in the App, the data linked to it is erased from our database at the time of deletion, except where retention is required by law. Records kept by third parties, such as purchase records at the app stores and RevenueCat and analytics data, follow those services' retention periods."
+                            content: "We keep your account data while your account is active. When you delete your account in the App, the data linked to it is erased from our active database at the time of deletion, except where retention is required by law. Backup copies kept by our database provider may contain that data for a limited time, until they are replaced. Records kept by third parties, such as purchase records at the app stores and RevenueCat and analytics data, follow those services' retention periods."
                         }
                     ]
                 },
@@ -424,7 +424,7 @@ export function PrivacyPolicy() {
                 },
                 {
                     title: "7. Account and Data Deletion",
-                    content: "You can delete your account directly in the App, with the \"Delete account\" option in your Profile. Deletion is permanent and erases from our servers your account, profile photo, progress, annotations, notes, chat conversations, episode data, preferences, and connected devices. It does not cancel your Pro subscription: cancel it first in the store or on the website where you subscribed. If you cannot access the App, request deletion by email at quare.software@gmail.com, stating the email used to sign in. You can also erase your reading progress in the App itself, without deleting your account."
+                    content: "You can delete your account directly in the App, with the \"Delete account\" option in your Profile. Deletion is permanent and erases from our servers your account, profile photo, progress, annotations, notes, chat conversations and drafts, AI usage and unlocked content records, episode data, preferences, and connected devices. Backup copies and purchase records follow Section 4.3. Deletion does not cancel your Pro subscription: cancel it first in the store or in the Web version of the App, wherever you subscribed. If you cannot access the App, request deletion by email at quare.software@gmail.com, stating the email used to sign in. You can also erase your reading progress in the App itself, without deleting your account."
                 },
                 {
                     title: "8. Children's Privacy",
@@ -538,7 +538,7 @@ export function PrivacyPolicy() {
                             title: "2.8 Medición de Anuncios e Instalaciones",
                             content: "Promocionamos Bible Planner en plataformas de anuncios, como los anuncios de ChatGPT (OpenAI). Para medir si estos anuncios funcionan, utilizamos:",
                             list: [
-                                "En el sitio web: Google Analytics (Firebase), que registra las páginas visitadas y los clics; el píxel de medición de OpenAI y el Meta Pixel, que registran las páginas visitadas y los clics en los botones de descarga, y usan cookies propias del sitio (como __oppref y __obref) para asociar la visita al anuncio en el que se hizo clic",
+                                "En el sitio web (bibleplanner.app, no en la versión Web de la App): Google Analytics (Firebase), que registra las páginas visitadas y los clics; el píxel de medición de OpenAI y el Meta Pixel, que registran las páginas visitadas y los clics en los botones de descarga, y usan cookies propias del sitio (como __oppref y __obref) para asociar la visita al anuncio en el que se hizo clic",
                                 "En el enlace a Google Play: transmitimos los identificadores de la campaña y del clic en el anuncio, para que la App sepa de qué anuncio provino la instalación",
                                 "En la App de Android, en la primera apertura: enviamos a nuestro servidor un identificador aleatorio de la instalación, el identificador del clic en el anuncio (si existe) y tu ID de publicidad de Google (salvo que hayas desactivado la personalización de anuncios). Nuestro servidor reenvía estos datos a OpenAI, junto con la dirección IP y el tipo de dispositivo, solo para atribuir la instalación a la campaña",
                                 "Estos datos no incluyen tu nombre, correo electrónico ni el contenido de la App. Puedes restablecer o desactivar el ID de publicidad en los ajustes de Android"
@@ -611,7 +611,7 @@ export function PrivacyPolicy() {
                         },
                         {
                             title: "4.3 Retención de Datos",
-                            content: "Mantenemos los datos de tu cuenta mientras esté activa. Cuando eliminas tu cuenta desde la App, los datos vinculados a ella se borran de nuestra base de datos en el momento de la eliminación, excepto cuando la ley exija su retención. Los registros mantenidos por terceros, como los de compras en las tiendas de aplicaciones y en RevenueCat y los datos de analítica, siguen los plazos de retención de esos servicios."
+                            content: "Mantenemos los datos de tu cuenta mientras esté activa. Cuando eliminas tu cuenta desde la App, los datos vinculados a ella se borran de nuestra base de datos activa en el momento de la eliminación, excepto cuando la ley exija su retención. Las copias de seguridad que mantiene el proveedor de la base de datos pueden contener esos datos durante un período limitado, hasta que se reemplacen. Los registros mantenidos por terceros, como los de compras en las tiendas de aplicaciones y en RevenueCat y los datos de analítica, siguen los plazos de retención de esos servicios."
                         }
                     ]
                 },
@@ -646,7 +646,7 @@ export function PrivacyPolicy() {
                 },
                 {
                     title: "7. Eliminación de Cuenta y Datos",
-                    content: "Puedes eliminar tu cuenta directamente en la App, con la opción \"Eliminar cuenta\" del Perfil. La eliminación es permanente y borra de nuestros servidores tu cuenta, foto de perfil, progreso, anotaciones, notas, conversaciones del chat, datos de episodios, preferencias y dispositivos conectados. No cancela la suscripción Pro: cancélala antes en la tienda o en el sitio donde te suscribiste. Si no tienes acceso a la App, solicita la eliminación por correo a quare.software@gmail.com, indicando el correo utilizado para iniciar sesión. También puedes borrar tu progreso de lectura desde la propia App, sin eliminar la cuenta."
+                    content: "Puedes eliminar tu cuenta directamente en la App, con la opción \"Eliminar cuenta\" del Perfil. La eliminación es permanente y borra de nuestros servidores tu cuenta, foto de perfil, progreso, anotaciones, notas, conversaciones y borradores del chat, registros de uso de la IA y de contenidos desbloqueados, datos de episodios, preferencias y dispositivos conectados. Las copias de seguridad y los registros de compra siguen la Sección 4.3. La eliminación no cancela la suscripción Pro: cancélala antes en la tienda o en la versión Web de la App, donde te hayas suscrito. Si no tienes acceso a la App, solicita la eliminación por correo a quare.software@gmail.com, indicando el correo utilizado para iniciar sesión. También puedes borrar tu progreso de lectura desde la propia App, sin eliminar la cuenta."
                 },
                 {
                     title: "8. Privacidad de los Niños",
