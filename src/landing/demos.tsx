@@ -6,18 +6,18 @@ import episode1 from '../assets/landing/episode_1.webp';
 import episode2 from '../assets/landing/episode_2.webp';
 import episode3 from '../assets/landing/episode_3.webp';
 import narrationEn from '../assets/landing/narration-en.mp3';
+import narrationEs from '../assets/landing/narration-es.mp3';
 import narrationPt from '../assets/landing/narration-pt.mp3';
 import { useStoreLinks } from '../hooks/useStoreLinks';
 import { fill, useLandingCopy, type HighlightColor } from './copy';
 
 const SCENES = [episode0, episode1, episode2, episode3];
 const COLORS: HighlightColor[] = ['yellow', 'green', 'blue', 'pink'];
-const SECONDS_PER_VERSE = 2.6;
-// marks.verses read aloud, and the second each verse starts at: changing a verse means recording it again. Spanish has
-// none, as the app narrates no Spanish version, so its example only moves through the verses.
+// marks.verses read aloud, and the second each verse starts at: changing a verse means recording it again.
 const NARRATIONS: Record<string, { src: string; starts: number[] }> = {
     'en-US': { src: narrationEn, starts: [0, 3.44, 12.12] },
     'pt-BR': { src: narrationPt, starts: [0, 2.58, 11.52] },
+    es: { src: narrationEs, starts: [0, 3.83, 15.78] },
 };
 const SIZES = [20, 25, 30, 36];
 
@@ -109,12 +109,6 @@ export function ListenDemo() {
     const [playing, setPlaying] = useState(false);
     const [verse, setVerse] = useState(0);
 
-    useEffect(() => {
-        if (!playing || narration) return;
-        const timer = setInterval(() => setVerse((current) => (current + 1) % marks.verses.length), SECONDS_PER_VERSE * 1000);
-        return () => clearInterval(timer);
-    }, [playing, narration, marks.verses.length]);
-
     // An <audio> taken off the page would keep playing.
     useEffect(() => {
         const audio = audioRef.current;
@@ -124,25 +118,22 @@ export function ListenDemo() {
     const toggle = () => {
         track('listen', playing ? 'pause' : 'play');
         const audio = audioRef.current;
-        if (!audio) setPlaying(!playing);
-        else if (playing) audio.pause();
-        else audio.play().catch(() => setPlaying(false));
+        if (playing) audio?.pause();
+        else audio?.play().catch(() => setPlaying(false));
     };
 
     return (
         <div className={`tile-visual listen-demo ${playing ? 'is-playing' : ''}`}>
-            {narration && (
-                <audio
-                    ref={audioRef} src={narration.src} preload="none"
-                    onPlay={() => setPlaying(true)}
-                    onPause={() => setPlaying(false)}
-                    onEnded={() => setVerse(0)}
-                    onTimeUpdate={(e) => {
-                        const { currentTime, ended } = e.currentTarget;
-                        if (!ended) setVerse(narration.starts.filter((start) => currentTime >= start).length - 1);
-                    }}
-                />
-            )}
+            <audio
+                ref={audioRef} src={narration.src} preload="none"
+                onPlay={() => setPlaying(true)}
+                onPause={() => setPlaying(false)}
+                onEnded={() => setVerse(0)}
+                onTimeUpdate={(e) => {
+                    const { currentTime, ended } = e.currentTarget;
+                    if (!ended) setVerse(narration.starts.filter((start) => currentTime >= start).length - 1);
+                }}
+            />
             <p className="scripture">
                 {marks.verses.map((text, i) => <span key={text} className={i === verse ? 'now' : undefined}>{text} </span>)}
             </p>

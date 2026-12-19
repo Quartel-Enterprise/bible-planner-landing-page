@@ -488,10 +488,10 @@ const es: LandingCopy = {
         },
         listen: {
             title: 'Escucha el capítulo',
-            body: 'El capítulo se narra mientras la app sigue cada versículo en pantalla, en versiones seleccionadas en inglés y portugués.',
+            body: 'El capítulo se narra mientras la app sigue cada versículo en pantalla, en versiones seleccionadas en inglés y portugués, y pronto en español.',
             play: 'Reproducir el ejemplo',
             pause: 'Pausar el ejemplo',
-            note: 'Ejemplo sin sonido',
+            note: 'Voz de IA',
         },
         progress: {
             title: 'Mira cuánto has avanzado',
