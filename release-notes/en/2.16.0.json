@@ -1,0 +1,1087 @@
+{
+  "date": "2026-12-19",
+  "notes": [
+    {
+      "text": "On tablets and open foldables, the panel beside the reader now switches between Study and Listen: follow the text with the full player beside it, and the app remembers your choice.",
+      "platforms": [
+        "android"
+      ]
+    },
+    {
+      "text": "You can now choose how big the cards of the Books grid are, from three sizes in the layout options.",
+      "platforms": [
+        "all"
+      ]
+    },
+    {
+      "text": "Pinch the Books grid to make its cards bigger or smaller.",
+      "platforms": [
+        "android",
+        "ios"
+      ]
+    },
+    {
+      "text": "Press ⌘+ or ⌘− to make the cards of the Books grid bigger or smaller.",
+      "platforms": [
+        "mac"
+      ]
+    },
+    {
+      "text": "Tell us what you think of an episode: tap the thumbs up or thumbs down under its title. Tap it again to take your vote back.",
+      "platforms": [
+        "all"
+      ]
+    },
+    {
+      "text": "When you sign in on a new device, your progress starts arriving sooner, and a small \"Bringing your data…\" note shows until it's all here, without stopping you from using the app.",
+      "platforms": [
+        "all"
+      ]
+    },
+    {
+      "text": "When mixing a custom highlight color, you can now type its hex or RGB code. The color kept is the closest one that stays readable behind the verse text.",
+      "platforms": [
+        "android"
+      ]
+    },
+    {
+      "text": "Custom highlight colors (Pro) now have a saturation and brightness square, next to the hue bar and the color code.",
+      "platforms": [
+        "ios",
+        "mac"
+      ]
+    },
+    {
+      "text": "Custom highlight colors (Pro) now have a saturation and brightness square, next to the hue bar and the color code.",
+      "platforms": [
+        "web"
+      ]
+    },
+    {
+      "text": "Custom highlight colors (Pro) now have a saturation and brightness square, next to the hue bar and the color code.",
+      "platforms": [
+        "android"
+      ]
+    },
+    {
+      "text": "The subscription status now has \"Manage subscription\", which opens your subscriptions on Google Play, or tells you where to change or cancel a subscription made elsewhere.",
+      "platforms": [
+        "android"
+      ]
+    },
+    {
+      "text": "The \"Become Pro\" screen now has a \"Try again\" button when the plans can't be loaded, and links to the Terms of Service and the Privacy Policy under the Subscribe button.",
+      "platforms": [
+        "android"
+      ]
+    },
+    {
+      "text": "A link to an episode now opens it in the app, at the minute the link points to.",
+      "platforms": [
+        "android",
+        "ios",
+        "mac"
+      ]
+    },
+    {
+      "text": "\"Rate the app\" now asks whether you want to rate it on Google Play or on the App Store.",
+      "platforms": [
+        "web"
+      ]
+    },
+    {
+      "text": "The reader has a \"More options\" menu at the top: open your annotations, manage Bible versions, and turn vertical reading and the reading ruler on or off without opening the appearance settings.",
+      "platforms": [
+        "android"
+      ]
+    },
+    {
+      "text": "The reading ruler is now on the web: turn it on in Reading appearance or in More options. With a mouse the band follows the pointer, the arrow keys move it a line and Esc turns it off.",
+      "platforms": [
+        "web"
+      ]
+    },
+    {
+      "text": "New Episodes tab: listen to conversations that walk you through each book of the Bible, starting with Genesis, with the first episode free and the whole series in Pro.",
+      "platforms": [
+        "all"
+      ]
+    },
+    {
+      "text": "Pro subscribers can now switch between the monthly and annual plans, or cancel the subscription, right from the Subscription page in Profile.",
+      "platforms": [
+        "all"
+      ]
+    },
+    {
+      "text": "The Study this chapter card at the end of a chapter now shows what the study costs: how many free studies you have left, PRO, or Generated when it is already yours.",
+      "platforms": [
+        "android"
+      ]
+    },
+    {
+      "text": "You can now type a custom highlight color as a hex or RGB code (such as #3A7BD5); the sliders and the code follow each other. The color kept is the closest one that stays readable.",
+      "platforms": [
+        "ios",
+        "mac"
+      ]
+    },
+    {
+      "text": "The reader has a More Options menu in its top bar: open your annotations, manage Bible versions, and turn vertical reading and the reading ruler on or off without leaving the chapter.",
+      "platforms": [
+        "ios",
+        "mac"
+      ]
+    },
+    {
+      "text": "On wide screens, the panel beside the reader now switches between Study and Listen: listen to the chapter with the full player beside the text, and the app remembers your choice.",
+      "platforms": [
+        "ios",
+        "mac"
+      ]
+    },
+    {
+      "text": "When mixing a custom highlight color, you can now type its hex or RGB code. The color kept is the closest one that stays readable behind the verse text.",
+      "platforms": [
+        "web"
+      ]
+    },
+    {
+      "text": "Subscription Status now has \"Manage subscription\", which opens your subscriptions on Google Play, or tells you to use the App Store for a subscription made there.",
+      "platforms": [
+        "web"
+      ]
+    },
+    {
+      "text": "The reader has a new More options menu, with shortcuts to your annotations, the Bible versions and vertical reading.",
+      "platforms": [
+        "web"
+      ]
+    },
+    {
+      "text": "Search for a passage on the Books tab: type a reference like \"John 3:16\", \"Gn 1 13\" or \"1 Cor 13:4-7\" and jump straight to it in the reader.",
+      "platforms": [
+        "all"
+      ]
+    },
+    {
+      "text": "Search for a book by voice: tap the microphone on the Books tab and say its name.",
+      "platforms": [
+        "all"
+      ]
+    },
+    {
+      "text": "Drag an episode's video down, or swipe back, to shrink it into the mini player while it keeps playing. Tap the mini player to open it again.",
+      "platforms": [
+        "android",
+        "ios"
+      ]
+    },
+    {
+      "text": "Episodes now show \"In this episode\" below their buttons: the parts of the episode with the time each starts, the one playing highlighted, and a tap on any of them jumps there.",
+      "platforms": [
+        "all"
+      ]
+    },
+    {
+      "text": "Share an episode with its link, right from the episode's page.",
+      "platforms": [
+        "all"
+      ]
+    },
+    {
+      "text": "Right-click the video (on the web, the iPad and the Mac) to copy the episode's link, or the link that starts at the moment you are watching.",
+      "platforms": [
+        "ios",
+        "mac",
+        "web"
+      ]
+    },
+    {
+      "text": "Episodes now play at any speed from 0.25× to 2×: fine-tune it in 0.05× steps with − and +, drag the slider, or tap a suggested speed.",
+      "platforms": [
+        "all"
+      ]
+    },
+    {
+      "text": "You can now listen to the chapter on the web, read aloud by a natural voice, with the verse and the word being read highlighted in the text. A player stays at the bottom of the screen while you browse, with the speed, a sleep timer and going on to the next chapter.",
+      "platforms": [
+        "web"
+      ]
+    },
+    {
+      "text": "A link to an episode now opens it on the web, at the minute the link points to.",
+      "platforms": [
+        "web"
+      ]
+    },
+    {
+      "text": "Account details now shows your photo, name and e-mail at the top.",
+      "platforms": [
+        "android"
+      ]
+    },
+    {
+      "text": "On a foldable standing half open, the Profile tab, the Daily study and the AI study of a chapter now keep what you read on the upright half and what you tap on the flat one.",
+      "platforms": [
+        "android"
+      ]
+    },
+    {
+      "text": "Bible Version is now a screen of its own, or a window on larger screens, where you can search versions by name or abbreviation as you type and filter them to the ones downloaded or to one language.",
+      "platforms": [
+        "all"
+      ]
+    },
+    {
+      "text": "In the Assistant's answers, the words quoted from the Bible now appear in a serif font that sets them apart from the rest of the answer.",
+      "platforms": [
+        "ios",
+        "mac"
+      ]
+    },
+    {
+      "text": "In the Assistant's answers, the words quoted from the Bible now appear in a serif font that sets them apart from the rest of the answer.",
+      "platforms": [
+        "web"
+      ]
+    },
+    {
+      "text": "In the Assistant's answers, the words quoted from the Bible now appear in a serif font that sets them apart from the rest of the answer.",
+      "platforms": [
+        "android"
+      ]
+    },
+    {
+      "text": "On wide screens, a day of your plan now opens in a window over the plan, with its Daily study inside.",
+      "platforms": [
+        "all"
+      ]
+    },
+    {
+      "text": "Click anywhere on a passage of your day to start reading it.",
+      "platforms": [
+        "web"
+      ]
+    },
+    {
+      "text": "Windows that only needed closing, such as Theme or Subscription Status, now close from an X at the top instead of a button.",
+      "platforms": [
+        "ios",
+        "mac",
+        "web"
+      ]
+    },
+    {
+      "text": "The donation window now closes from an X at the top.",
+      "platforms": [
+        "android"
+      ]
+    },
+    {
+      "text": "An episode's video now has buttons for the previous and next episode, a double tap on either side skips 10 seconds, and autoplay is a switch at the top of the video that the app remembers.",
+      "platforms": [
+        "all"
+      ]
+    },
+    {
+      "text": "In full screen, an episode's progress bar now shows only with the controls, and its dot is easier to see and drag.",
+      "platforms": [
+        "all"
+      ]
+    },
+    {
+      "text": "Episodes search works like the Books search: type or say a passage like “Genesis 3” to find the episode about it, and a misspelled book still finds its series.",
+      "platforms": [
+        "all"
+      ]
+    },
+    {
+      "text": "The Episodes tab and series pages show a preview of their rows while they load, instead of a spinner.",
+      "platforms": [
+        "all"
+      ]
+    },
+    {
+      "text": "The main button of the reading plan card, such as \"Start reading\", now opens the chapter to read straight away instead of the day.",
+      "platforms": [
+        "android",
+        "ios",
+        "mac"
+      ]
+    },
+    {
+      "text": "In the reader on a phone, the top and bottom bars now slide away as you scroll down through the text, giving the chapter the whole screen, and come back as soon as you scroll up.",
+      "platforms": [
+        "ios",
+        "web"
+      ]
+    },
+    {
+      "text": "Going on to the next chapter by itself is now your choice in today's reading too: turn it off in the player and listening stops at the end of each chapter.",
+      "platforms": [
+        "android",
+        "ios",
+        "mac"
+      ]
+    },
+    {
+      "text": "On the Mac, Pro is now bought and restored right in the app through the Mac App Store, with no trip to the browser.",
+      "platforms": [
+        "mac"
+      ]
+    },
+    {
+      "text": "The sidebar with Plans, Books and Profile now stays beside a plan day, a book or the reader, and going back returns you to where you were in the list.",
+      "platforms": [
+        "mac"
+      ]
+    },
+    {
+      "text": "A subscription made on the website can now be changed or cancelled from the app: \"Manage subscription\" opens its page in the browser.",
+      "platforms": [
+        "ios",
+        "mac"
+      ]
+    },
+    {
+      "text": "A subscription made on the website can now be changed or cancelled here: the subscription status has \"Manage subscription\", which opens its page.",
+      "platforms": [
+        "web"
+      ]
+    },
+    {
+      "text": "A subscription made on the website can now be changed or cancelled from the app: \"Manage subscription\" opens its page in the browser.",
+      "platforms": [
+        "android"
+      ]
+    },
+    {
+      "text": "The options in the app's menus, such as the reader's, now come with an icon, so they are quicker to find.",
+      "platforms": [
+        "all"
+      ]
+    },
+    {
+      "text": "A chapter you're listening to keeps playing when you leave the reader, and its mini player stays on every screen.",
+      "platforms": [
+        "android",
+        "ios",
+        "mac"
+      ]
+    },
+    {
+      "text": "Tapping the mini player opens the full player at full height, with an X to close it.",
+      "platforms": [
+        "ios"
+      ]
+    },
+    {
+      "text": "Restoring a purchase now says so next to the restore link instead of spinning the Subscribe button.",
+      "platforms": [
+        "android"
+      ]
+    },
+    {
+      "text": "On wide screens, the Profile tab now shows your account across the top and its sections in two columns.",
+      "platforms": [
+        "all"
+      ]
+    },
+    {
+      "text": "The Instagram row of the Profile tab now shows the Instagram logo.",
+      "platforms": [
+        "ios",
+        "mac",
+        "web"
+      ]
+    },
+    {
+      "text": "When you're signed in, the Profile tab now shows your profile photo instead of the generic icon.",
+      "platforms": [
+        "ios",
+        "mac",
+        "web"
+      ]
+    },
+    {
+      "text": "The reading ruler was redesigned for tablets, foldables and a phone on its side: only the text dims, and a small bar sets the band's height and turns the ruler off.",
+      "platforms": [
+        "android"
+      ]
+    },
+    {
+      "text": "The reading ruler was redesigned for the iPad, the Mac and an iPhone on its side: only the text dims, a small bar sets the band's height and turns it off, and on the Mac the band follows the pointer.",
+      "platforms": [
+        "ios",
+        "mac"
+      ]
+    },
+    {
+      "text": "The release notes now open right away, even without a connection, and stay up to date with what each version brought.",
+      "platforms": [
+        "all"
+      ]
+    },
+    {
+      "text": "When choosing a Bible version, a search with a typo now shows the closest version and offers other names just as close under \"Did you mean:\", as the Books search already does.",
+      "platforms": [
+        "all"
+      ]
+    },
+    {
+      "text": "Searching for a book now forgives typos: \"genezis\" finds Genesis, and when several books are close you can pick the one you meant.",
+      "platforms": [
+        "all"
+      ]
+    },
+    {
+      "text": "Annotations, Release Notes and the share options have a new look: the highlights are the only strong colors in the list, and the labels in Release Notes are calmer.",
+      "platforms": [
+        "android"
+      ]
+    },
+    {
+      "text": "On large foldables open flat like a book, Annotations now keeps the filters on one side of the hinge and the list on the other.",
+      "platforms": [
+        "android"
+      ]
+    },
+    {
+      "text": "The Bible version list has a new look: rounded rows grouped by language, calmer action icons, and each version's abbreviation beside its status.",
+      "platforms": [
+        "android"
+      ]
+    },
+    {
+      "text": "A book's screen has a new look: a calmer progress card, the favorite heart and read chapters in the app's color, and placeholders instead of a spinner while it loads.",
+      "platforms": [
+        "android"
+      ]
+    },
+    {
+      "text": "On tablets in landscape and other wide screens, tapping a book now opens it beside the list instead of covering it, so you can jump from one book to another.",
+      "platforms": [
+        "android"
+      ]
+    },
+    {
+      "text": "On a book's screen, \"Mark all as unread\" now asks for confirmation before clearing every chapter.",
+      "platforms": [
+        "android"
+      ]
+    },
+    {
+      "text": "On foldables, Books now respects the hinge: opened like a book, the list fills both halves or keeps the list on one side and the open book on the other; standing like a laptop, a book shows its progress and synopsis on top and its chapters below.",
+      "platforms": [
+        "android"
+      ]
+    },
+    {
+      "text": "Searching, filtering or sorting in the Books tab now shows how many books were found, and tells you when none match instead of leaving the screen blank.",
+      "platforms": [
+        "android"
+      ]
+    },
+    {
+      "text": "The Books tab shows placeholders while it loads instead of a spinner.",
+      "platforms": [
+        "android"
+      ]
+    },
+    {
+      "text": "On tablets and other wide screens, the Books list now uses two columns, read down the left and then down the right, instead of stretching each row across the screen.",
+      "platforms": [
+        "android"
+      ]
+    },
+    {
+      "text": "The Books tab has a new look: books come grouped in tidy blocks, finished books and favorites use the app's blue, and the active sort and filter buttons are easier to spot.",
+      "platforms": [
+        "android"
+      ]
+    },
+    {
+      "text": "On foldables, the Assistant chat now keeps the hinge clear: conversations on one side and the chat on the other, or the conversation on top and the field below when the phone stands half open.",
+      "platforms": [
+        "android"
+      ]
+    },
+    {
+      "text": "On foldables, the day screen now follows the hinge: opened like a book, the day and its study each take one side, and standing like a laptop, the passages and dates stay above the fold with the buttons and your notes below it.",
+      "platforms": [
+        "android"
+      ]
+    },
+    {
+      "text": "The day screen has a new look: the daily study is the one highlighted action, each passage has its checkbox at the start of the row, and the dates and your notes are easier to scan.",
+      "platforms": [
+        "android"
+      ]
+    },
+    {
+      "text": "On foldables, sheets and dialogs now stay on one half of the screen instead of lying across the hinge: the half after the hinge when it is open with the hinge upright, the bottom half when standing half open.",
+      "platforms": [
+        "android"
+      ]
+    },
+    {
+      "text": "On a foldable standing half open, Annotations now shows the list on the upright half and the search and filters on the half lying flat.",
+      "platforms": [
+        "android"
+      ]
+    },
+    {
+      "text": "On tablets and other wide windows, Sign in now opens as a card in the middle of the screen instead of a sheet across the bottom. On foldables it stays on one half.",
+      "platforms": [
+        "android"
+      ]
+    },
+    {
+      "text": "The \"Become Pro\" screen has a new look, shows the outline of the plans while they load, and now says next to the button how much the plan renews for and how often.",
+      "platforms": [
+        "android"
+      ]
+    },
+    {
+      "text": "On foldables, the \"Become Pro\" screen now keeps the hinge clear: the benefits on one side and the plans on the other, or the benefits on top and the plans below when the phone stands half open.",
+      "platforms": [
+        "android"
+      ]
+    },
+    {
+      "text": "The Pro sheets (subscribe, unlock with a video, Pro unlocked), the subscription status and the donation sheet have a new look, with larger buttons and no orange or gold.",
+      "platforms": [
+        "android"
+      ]
+    },
+    {
+      "text": "The sheets for an app update, contacting support and a completed reading day now show their icon in the same neutral tile as the Pro sheets.",
+      "platforms": [
+        "android"
+      ]
+    },
+    {
+      "text": "On foldables, the Plans tab now respects the hinge: opened like a book, today's reading stays on one side and the weeks on the other; standing like a laptop, the top half shows what you read and the bottom half what you tap.",
+      "platforms": [
+        "android"
+      ]
+    },
+    {
+      "text": "The Plans tab has a new look: the reading order selector stays at the top while you scroll, today's reading stands out with a single main button, and each week is easier to scan.",
+      "platforms": [
+        "android"
+      ]
+    },
+    {
+      "text": "On tablets and unfolded foldables held upright, the Plans tab now keeps a single comfortable column, and splits into two columns only on wider screens.",
+      "platforms": [
+        "android"
+      ]
+    },
+    {
+      "text": "In the listening player, today's reading now shows its progress right under the chapter's name, and the version and verse count moved to the bottom.",
+      "platforms": [
+        "android"
+      ]
+    },
+    {
+      "text": "On tablets held sideways and on foldables open like a book, Theme, App Language, Study suggestion and Account details now open in a panel beside the Profile tab, with the open row marked, instead of a sheet over it.",
+      "platforms": [
+        "android"
+      ]
+    },
+    {
+      "text": "On the Profile tab, the Pro and Donate cards now stack when their column is very narrow, as on an open foldable, instead of squeezing their text side by side.",
+      "platforms": [
+        "android"
+      ]
+    },
+    {
+      "text": "The Profile tab has a new look: sections as grouped rows, \"Become Pro\" as the one highlighted card, no gold on the Pro card, and red kept for the buttons that confirm signing out or deleting.",
+      "platforms": [
+        "android"
+      ]
+    },
+    {
+      "text": "On the Profile tab, the two-column layout now starts on wider windows, so rows no longer stretch on tablets held upright.",
+      "platforms": [
+        "android"
+      ]
+    },
+    {
+      "text": "On foldables, the Profile tab now splits its two columns at the hinge.",
+      "platforms": [
+        "android"
+      ]
+    },
+    {
+      "text": "The login sheet now has a title and each provider's own button: Google's with the colored G, and Apple's in solid black or white.",
+      "platforms": [
+        "android"
+      ]
+    },
+    {
+      "text": "Account details, Edit profile and Profile photo have a new look, with grouped rows. Signing out and deleting now keep red for the button that confirms.",
+      "platforms": [
+        "android"
+      ]
+    },
+    {
+      "text": "Theme, App language and Study suggestion have a new look, with grouped rows and calmer colors.",
+      "platforms": [
+        "android"
+      ]
+    },
+    {
+      "text": "Reading appearance has a cleaner look: the switches for how the text is shown now sit together as one group.",
+      "platforms": [
+        "android"
+      ]
+    },
+    {
+      "text": "On a foldable standing like a laptop, the reader keeps Scripture on the upper half and puts every control below the hinge. On unfolded foldables and small tablets held upright, the reader's controls move to the top bar, leaving more room for the text.",
+      "platforms": [
+        "android"
+      ]
+    },
+    {
+      "text": "Listening to a chapter has a new look: the mini player floats over the text as a card, and the player's speed, sleep timer and other options sit together as one group.",
+      "platforms": [
+        "android"
+      ]
+    },
+    {
+      "text": "The reader has a new look: a floating bar holds previous, listen and next, with the Mark as Read button beside it, and the end of the chapter names the previous and the next one.",
+      "platforms": [
+        "android"
+      ]
+    },
+    {
+      "text": "While a study loads, you now see the outline of its text and cards instead of a spinner.",
+      "platforms": [
+        "android"
+      ]
+    },
+    {
+      "text": "The Assistant chat has a new look: your questions sit in a softer bubble, the free questions counter is discreet, and the conversations list is easier to scan.",
+      "platforms": [
+        "android"
+      ]
+    },
+    {
+      "text": "The daily study and the chapter study have a new look: calmer colors, larger text, neutral PRO and free badges, and the chapter outline in a single card.",
+      "platforms": [
+        "android"
+      ]
+    },
+    {
+      "text": "Account details now shows your photo, name and e-mail at the top.",
+      "platforms": [
+        "ios",
+        "mac"
+      ]
+    },
+    {
+      "text": "On a wide screen, Annotations now shows its filters in a column beside the list, with how many passages each type, color, period and book has.",
+      "platforms": [
+        "ios",
+        "mac"
+      ]
+    },
+    {
+      "text": "Marking a whole book as unread now asks you to confirm first, so a slip of the finger no longer erases what you read.",
+      "platforms": [
+        "ios",
+        "mac"
+      ]
+    },
+    {
+      "text": "On an iPad on its side, an open foldable iPhone and the Mac, a book now opens beside the Books list, so you can move from one book to another without going back.",
+      "platforms": [
+        "ios",
+        "mac"
+      ]
+    },
+    {
+      "text": "The Books tab and each book's page have a new look: on wide screens the list shows its books in two columns, and with an iPhone on its side a book shows its chapters beside its progress and synopsis.",
+      "platforms": [
+        "ios"
+      ]
+    },
+    {
+      "text": "The Books tab and each book's page have a new look, and the list shows its books in two columns.",
+      "platforms": [
+        "mac"
+      ]
+    },
+    {
+      "text": "On a wide iPad and on the Mac, your conversations with the assistant now stay in a column beside the chat, so switching between them takes one tap.",
+      "platforms": [
+        "ios",
+        "mac"
+      ]
+    },
+    {
+      "text": "The reading day has a new look: the day's study is the one highlighted action, the completed date has its own Edit button, and the screen shows the shape of its content while it loads.",
+      "platforms": [
+        "ios",
+        "mac"
+      ]
+    },
+    {
+      "text": "On the reading day, Mark as Read and Ask the AI are now in the window's toolbar.",
+      "platforms": [
+        "mac"
+      ]
+    },
+    {
+      "text": "The Pro screen has a new look and says more: how the plan renews, links to the Terms of Use and the Privacy Policy, and a way to try again when the plans don't load. The subscription status now shows where to manage or cancel it.",
+      "platforms": [
+        "ios",
+        "mac"
+      ]
+    },
+    {
+      "text": "The Plans tab has a new look: on iPhone, the reading order sits in the top bar, the shortcut back to today's reading floats above the tab bar, and with the phone on its side today's reading shows beside the weeks.",
+      "platforms": [
+        "ios"
+      ]
+    },
+    {
+      "text": "The Plans tab has a new look: today's reading and your progress now stand out as cards beside the weeks.",
+      "platforms": [
+        "mac"
+      ]
+    },
+    {
+      "text": "The listening player is simpler: in today's reading, a line under the chapter's title says where you are (\"Today's reading · 1 of 2 chapters\"), and the version and verse count moved to the bottom.",
+      "platforms": [
+        "ios",
+        "mac"
+      ]
+    },
+    {
+      "text": "On a wide screen the Profile tab now uses the room: its sections sit in two columns, and the theme, the language, the study suggestion and the account details open beside the list instead of over it.",
+      "platforms": [
+        "ios",
+        "mac"
+      ]
+    },
+    {
+      "text": "The Profile tab and the sign-in sheet have a new look: one color for every row's icon and red only on the button that confirms signing out or deleting.",
+      "platforms": [
+        "ios",
+        "mac"
+      ]
+    },
+    {
+      "text": "In the reader, the chapter study card now shows what the study costs: your free studies left, PRO, or that it is already generated.",
+      "platforms": [
+        "ios",
+        "mac"
+      ]
+    },
+    {
+      "text": "The reader has a new look: the read button stands out beside the chapter controls, the end of a chapter names the chapters before and after, the chapter study card is easier to spot, and the chapter shows the shape of its text while it loads.",
+      "platforms": [
+        "ios",
+        "mac"
+      ]
+    },
+    {
+      "text": "The day study, the chapter study and the chat with the assistant have a new look: calmer colors, larger text in the study, a placeholder of the study while it loads, and a floating field to write your question.",
+      "platforms": [
+        "ios",
+        "mac"
+      ]
+    },
+    {
+      "text": "Annotations, the release notes and the verse image composer have a calmer look: the highlight colors are the only strong colors in your annotations, and each screen keeps a single main button.",
+      "platforms": [
+        "ios",
+        "mac"
+      ]
+    },
+    {
+      "text": "The app's colors now come from the blue of its icon: buttons, accents and backgrounds have a more vivid blue, in the light and dark themes and in the contrast options.",
+      "platforms": [
+        "android"
+      ]
+    },
+    {
+      "text": "The app now uses the logo's blue as its accent color: buttons, links, read days and chapters, completed books, favorites and switches now use that blue instead of green, orange and pink.",
+      "platforms": [
+        "ios"
+      ]
+    },
+    {
+      "text": "The app now uses the logo's blue as its accent color: buttons, links, read days and chapters, completed books and favorites now use that blue instead of green, orange and pink.",
+      "platforms": [
+        "mac"
+      ]
+    },
+    {
+      "text": "Dialogs now carry their title on top and Done at the bottom, and the login buttons follow each provider's own look.",
+      "platforms": [
+        "web"
+      ]
+    },
+    {
+      "text": "Account details now shows your photo, name and e-mail at the top.",
+      "platforms": [
+        "web"
+      ]
+    },
+    {
+      "text": "Annotations and Release Notes now open inside the app, with the path back to Profile on top and the new look.",
+      "platforms": [
+        "web"
+      ]
+    },
+    {
+      "text": "The navigation has a new look: a sidebar on large screens, an icon bar on tablets and a simpler bottom bar on phones, with Plans, Books and Profile.",
+      "platforms": [
+        "web"
+      ]
+    },
+    {
+      "text": "A book now opens without leaving the navigation: on a large screen it opens in a panel beside the books, and picking another book swaps it right there.",
+      "platforms": [
+        "web"
+      ]
+    },
+    {
+      "text": "The Books tab has a new look: on wider screens the list comes in two columns, so the rows no longer stretch across the screen, and the book's page is cleaner.",
+      "platforms": [
+        "web"
+      ]
+    },
+    {
+      "text": "The Assistant chat now opens inside the app, with your conversations beside it on wide screens and the new look.",
+      "platforms": [
+        "web"
+      ]
+    },
+    {
+      "text": "On a day of the plan, the daily study card now shows how many free analyses you have left, and its button says what it does: generate the study, view it, or unlock it.",
+      "platforms": [
+        "web"
+      ]
+    },
+    {
+      "text": "A day of the plan has a new look and opens inside the app, with the tabs still in view: its passages, daily study, dates and notes come in cleaner cards, and a trail at the top shows where you are.",
+      "platforms": [
+        "web"
+      ]
+    },
+    {
+      "text": "While a payment waits in another browser tab, the Become Pro screen now offers \"Open again\" in case that tab was closed.",
+      "platforms": [
+        "web"
+      ]
+    },
+    {
+      "text": "Become Pro now states that the plan renews automatically, links the Terms of Service and the Privacy Policy, tells you to finish the payment in the browser tab, and lets you try again when the plans don't load.",
+      "platforms": [
+        "web"
+      ]
+    },
+    {
+      "text": "The Become Pro screen now opens inside the app, with the plans in a card of their own and the new look.",
+      "platforms": [
+        "web"
+      ]
+    },
+    {
+      "text": "The Plans tab now takes you straight to the reading: the main button of today's card opens the reader on the day's first chapter left to read.",
+      "platforms": [
+        "web"
+      ]
+    },
+    {
+      "text": "The Plans tab has a new look: today's reading, your progress and each week come in cleaner cards, with a single highlighted button.",
+      "platforms": [
+        "web"
+      ]
+    },
+    {
+      "text": "The Pro dialogs (what Pro adds, Pro Unlocked, Subscription Status and the ways to donate) got the new look.",
+      "platforms": [
+        "web"
+      ]
+    },
+    {
+      "text": "Profile no longer shows Check for updates, which the web never needs.",
+      "platforms": [
+        "web"
+      ]
+    },
+    {
+      "text": "The Profile tab got the new look: lighter rows, an Edit profile button on your account card, and red only on the buttons that confirm deleting something.",
+      "platforms": [
+        "web"
+      ]
+    },
+    {
+      "text": "In vertical reading, the study card at the end of each chapter now keeps its own badge, instead of only the chapter on screen having one.",
+      "platforms": [
+        "web"
+      ]
+    },
+    {
+      "text": "At the end of a chapter, the study card now shows how many free analyses you have left, that the study is already generated, or PRO when the free ones are used up.",
+      "platforms": [
+        "web"
+      ]
+    },
+    {
+      "text": "In the reader, the Study button now stands out with a tinted background, and the verse numbers are quieter.",
+      "platforms": [
+        "web"
+      ]
+    },
+    {
+      "text": "The reader has a new look and opens inside the app: the buttons that act on the chapter stay in view as you read, the chapter's study stands out at its end, and Previous and Next name the chapter they open.",
+      "platforms": [
+        "web"
+      ]
+    },
+    {
+      "text": "Sharing a verse as an image got the new look: Share stands out as the main action, and the chosen font and background are marked in neutral tones.",
+      "platforms": [
+        "web"
+      ]
+    },
+    {
+      "text": "The daily study and the chapter study now open inside the app, with the navigation beside them and the new look.",
+      "platforms": [
+        "web"
+      ]
+    },
+    {
+      "text": "Mark All as Unread now asks for confirmation before clearing a book's chapters, so a click by mistake no longer loses what you read.",
+      "platforms": [
+        "web"
+      ]
+    },
+    {
+      "text": "With more than one microphone, you can choose which one the voice search listens to.",
+      "platforms": [
+        "mac",
+        "web"
+      ]
+    },
+    {
+      "text": "The Bible Planner logo now appears in the sidebar and in the browser tab.",
+      "platforms": [
+        "web"
+      ]
+    },
+    {
+      "text": "The episode player is now a watch page: the controls sit on the video, and the whole series and the transcript are beside it.",
+      "platforms": [
+        "web"
+      ]
+    },
+    {
+      "text": "In \"Delete all progress\", when the progress can't be deleted, the window now tells you something went wrong instead of just going back to the confirmation.",
+      "platforms": [
+        "android"
+      ]
+    },
+    {
+      "text": "In \"Delete all progress\", when you are not signed in to an account, the confirmation no longer mentions the cloud or an account: it says the progress is removed from this device.",
+      "platforms": [
+        "all"
+      ]
+    },
+    {
+      "text": "A book's synopsis only offers \"Show More\" when there is more to show.",
+      "platforms": [
+        "ios",
+        "mac",
+        "web"
+      ]
+    },
+    {
+      "text": "The Bible download progress on the Lock Screen and in the Dynamic Island now shows in the app's language instead of always in English.",
+      "platforms": [
+        "ios"
+      ]
+    },
+    {
+      "text": "Fixed a problem that could rarely close the app on its own right after opening it, when the internet connection changed at that moment (for example, switching between Wi-Fi and mobile data).",
+      "platforms": [
+        "ios"
+      ]
+    },
+    {
+      "text": "When you open the app without internet, screens that depend on the app's settings no longer keep loading forever.",
+      "platforms": [
+        "ios"
+      ]
+    },
+    {
+      "text": "When you sign out and what is still pending can't be synced, the warning now talks about your latest changes instead of saying it was only your favorites.",
+      "platforms": [
+        "all"
+      ]
+    },
+    {
+      "text": "When you open a plan day, a book or the reader, the window's bar now shows a single back button and only that screen's title and buttons, with nothing left over from the previous screen.",
+      "platforms": [
+        "mac"
+      ]
+    },
+    {
+      "text": "Fixed a problem that closed the app when going back from the reader to the plan day.",
+      "platforms": [
+        "mac"
+      ]
+    },
+    {
+      "text": "On the Books screen, long book names are no longer cut off.",
+      "platforms": [
+        "ios",
+        "mac"
+      ]
+    },
+    {
+      "text": "With VoiceOver, you can now open a book from the Books screen.",
+      "platforms": [
+        "mac"
+      ]
+    },
+    {
+      "text": "Fixed a problem that could open the reading plan with the wrong week expanded and the one you are on collapsed.",
+      "platforms": [
+        "all"
+      ]
+    },
+    {
+      "text": "Fixed the message on the reading plan, which never celebrated your streak of days in a row or the books you finished.",
+      "platforms": [
+        "all"
+      ]
+    },
+    {
+      "text": "In Contact support, when the device has no email app, the app now tells you so instead of doing nothing.",
+      "platforms": [
+        "android"
+      ]
+    },
+    {
+      "text": "The verse image composer no longer shows a Save image button that always failed.",
+      "platforms": [
+        "mac"
+      ]
+    },
+    {
+      "text": "The mouse pointer now changes over buttons, menus and other things you can click.",
+      "platforms": [
+        "web"
+      ]
+    }
+  ]
+}
