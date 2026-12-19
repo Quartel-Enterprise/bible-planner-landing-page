@@ -76,7 +76,8 @@ export function PrivacyPolicy() {
                                 "Relatórios de erros e falhas do aplicativo",
                                 "Informações técnicas do dispositivo: modelo, sistema operacional, versão do App, idioma e tema",
                                 "Se você é assinante Pro (sem detalhes da assinatura) — usado apenas para segmentar métricas de uso",
-                                "Esses dados são tratados de forma agregada e, na maioria dos casos, não são vinculados diretamente ao seu nome ou e-mail"
+                                "Esses dados são tratados de forma agregada e, na maioria dos casos, não são vinculados diretamente ao seu nome ou e-mail",
+                                "As versões para Windows e Linux foram descontinuadas em dezembro de 2026. Quem ainda usa uma versão antiga continua enviando relatórios de falha ao Sentry e dados de uso ao Google Analytics"
                             ]
                         },
                         {
@@ -298,7 +299,8 @@ export function PrivacyPolicy() {
                                 "App error and crash reports",
                                 "Technical device information: model, operating system, App version, language, and theme",
                                 "Whether you are a Pro subscriber (no subscription details) — used only to segment usage metrics",
-                                "This data is handled in aggregate and, in most cases, is not directly linked to your name or email"
+                                "This data is handled in aggregate and, in most cases, is not directly linked to your name or email",
+                                "The Windows and Linux versions were discontinued in December 2026. Anyone still using an old version continues to send crash reports to Sentry and usage data to Google Analytics"
                             ]
                         },
                         {
@@ -520,7 +522,8 @@ export function PrivacyPolicy() {
                                 "Informes de errores y fallos de la aplicación",
                                 "Información técnica del dispositivo: modelo, sistema operativo, versión de la App, idioma y tema",
                                 "Si eres suscriptor Pro (sin detalles de la suscripción) — usado solo para segmentar métricas de uso",
-                                "Estos datos se tratan de forma agregada y, en la mayoría de los casos, no se vinculan directamente a tu nombre o correo electrónico"
+                                "Estos datos se tratan de forma agregada y, en la mayoría de los casos, no se vinculan directamente a tu nombre o correo electrónico",
+                                "Las versiones para Windows y Linux se descontinuaron en diciembre de 2026. Quien aún use una versión antigua sigue enviando informes de fallos a Sentry y datos de uso a Google Analytics"
                             ]
                         },
                         {
