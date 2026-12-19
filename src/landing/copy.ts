@@ -111,7 +111,7 @@ const en = {
             body: 'The chapter is narrated while the app follows each verse on screen, in selected English and Portuguese versions.',
             play: 'Play the example',
             pause: 'Pause the example',
-            note: 'Silent example',
+            note: 'AI voice',
         },
         progress: {
             title: 'See how far you have come',
@@ -302,7 +302,7 @@ const pt: LandingCopy = {
             body: 'O capítulo é narrado enquanto o app acompanha cada versículo na tela, em versões selecionadas em português e inglês.',
             play: 'Tocar o exemplo',
             pause: 'Pausar o exemplo',
-            note: 'Exemplo sem som',
+            note: 'Voz de IA',
         },
         progress: {
             title: 'Veja o quanto já andou',

@@ -34,7 +34,7 @@ function Tile({ icon, title, body, size = '', children }: { icon: ReactNode; tit
 }
 
 function Features() {
-    const { features } = useLandingCopy();
+    const { features, locale } = useLandingCopy();
     return (
         <section className="section section-alt" id="features">
             <div className="wrap">
@@ -61,7 +61,7 @@ function Features() {
                     </div>
                     <Tile size="wide" icon={<Highlighter size={20} />} title={features.marks.title} body={features.marks.body}><HighlightsDemo /></Tile>
                     <Tile size="wide" icon={<Sparkles size={20} />} title={features.study.title} body={features.study.body}><StudyDemo /></Tile>
-                    <Tile size="wide" icon={<Headphones size={20} />} title={features.listen.title} body={features.listen.body}><ListenDemo /></Tile>
+                    <Tile size="wide" icon={<Headphones size={20} />} title={features.listen.title} body={features.listen.body}><ListenDemo key={locale} /></Tile>
                     <Tile size="wide" icon={<Image size={20} />} title={features.share.title} body={features.share.body}>
                         <div className="tile-visual">
                             <div className="share-card">

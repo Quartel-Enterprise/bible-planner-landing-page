@@ -100,6 +100,8 @@ demos, the steps, the platforms, Free and Pro, privacy and the FAQ.
 - **The phone** (`PhonePreview.tsx`) shows week 16 of the app's own plans; marking a day moves every number.
 - **Scripture** is quoted from public domain texts: the World English Bible, the Almeida of 1911 and the Reina-Valera of
   1909, the last two with today's spelling.
+- **The narration** of the listening example (`src/assets/landing/narration-*.mp3`) was generated with ElevenLabs, with
+  each verse's start in `demos.tsx`. Spanish has none, as the app narrates no Spanish version.
 - **Motion** hangs on `.motion`, which `index.html` sets unless the visitor asked for reduced motion.
 
 ## 📊 Analytics
