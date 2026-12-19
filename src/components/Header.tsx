@@ -1,11 +1,10 @@
-import { useCallback, useEffect, useRef, useState, type ReactNode } from 'react';
+import { useCallback, useEffect, useRef, useState, type MouseEvent, type ReactNode } from 'react';
 import { ChevronDown, Globe, Languages, Monitor, Moon, Sun } from 'lucide-react';
 import { useTranslation } from 'react-i18next';
 import { Link, useLocation, useNavigate } from 'react-router-dom';
 import { logEvent } from '../analytics';
 import { useDeviceDetection } from '../hooks/useDeviceDetection';
-import { useDownloadConfirmation } from '../hooks/useDownloadConfirmation';
-import { useStoreLinks } from '../hooks/useStoreLinks';
+import { useOpenTarget } from '../hooks/useOpenTarget';
 import type { ThemePreference } from '../hooks/useTheme';
 import { useLandingCopy } from '../landing/copy';
 import { AppleIcon, GooglePlayIcon } from './Icons';
@@ -49,6 +48,12 @@ function Menu({ id, label, buttonClass, button, children }: { id: string; label:
         };
     }, [open, close]);
 
+    const onPick = (event: MouseEvent) => {
+        if (!(event.target as Element).closest('a, button')) return;
+        close('navigation');
+        buttonRef.current?.focus();
+    };
+
     return (
         <div className="menu" ref={ref}>
             <button
@@ -64,7 +69,7 @@ function Menu({ id, label, buttonClass, button, children }: { id: string; label:
             >
                 {button}
             </button>
-            {open && <div className="menu-pop" onClick={() => close('navigation')}>{children}</div>}
+            {open && <div className="menu-pop" onClick={onPick}>{children}</div>}
         </div>
     );
 }
@@ -75,8 +80,7 @@ export function Header({ theme, onThemeChange }: HeaderProps) {
     const navigate = useNavigate();
     const location = useLocation();
     const { isIos, isAndroid, isApple } = useDeviceDetection();
-    const { playStoreUrl, appStoreUrl, webAppUrl } = useStoreLinks();
-    const { handleDownload, DownloadConfirmationModal } = useDownloadConfirmation();
+    const { linkTo, confirmation } = useOpenTarget();
     const [scrolled, setScrolled] = useState(false);
 
     useEffect(() => {
@@ -93,12 +97,15 @@ export function Header({ theme, onThemeChange }: HeaderProps) {
     const changeLanguage = (language: string) => {
         logEvent({ name: 'language_change', params: { language } });
         i18n.changeLanguage(language);
-        navigate({ pathname: location.pathname.replace(/^\/[^/]+/, `/${language}`), search: location.search });
+        navigate(
+            { pathname: location.pathname.replace(/^\/[^/]+/, `/${language}`), search: location.search, hash: location.hash },
+            { state: { keepScroll: true } },
+        );
     };
 
     const stores = [
-        { platform: 'android' as const, url: playStoreUrl, icon: <GooglePlayIcon size={18} />, label: t('option_android') },
-        { platform: 'ios' as const, url: appStoreUrl, icon: <AppleIcon size={18} />, label: t('option_ios') },
+        { platform: 'android' as const, icon: <GooglePlayIcon size={18} />, label: t('option_android') },
+        { platform: 'ios' as const, icon: <AppleIcon size={18} />, label: t('option_ios') },
     ];
     if (isApple) stores.reverse();
     const phoneStore = isIos || isAndroid ? stores[0] : null;
@@ -143,33 +150,16 @@ export function Header({ theme, onThemeChange }: HeaderProps) {
                         ))}
                     </Menu>
                     {phoneStore ? (
-                        <a
-                            className="btn btn-primary btn-sm header-get" href={phoneStore.url} target="_blank" rel="noopener noreferrer"
-                            onClick={() => logEvent({ name: 'download_click', params: { platform: phoneStore.platform, origin: 'header_main_button' } })}
-                        >
-                            {copy.header.get}
-                        </a>
+                        <a className="btn btn-primary btn-sm header-get" {...linkTo(phoneStore.platform, 'header_main_button')}>{copy.header.get}</a>
                     ) : (
                         <Menu id="download_menu" label={copy.header.get} buttonClass="btn btn-primary btn-sm header-get" button={<>{copy.header.get}<ChevronDown size={15} /></>}>
-                            {stores.map((store) => (
-                                <a
-                                    key={store.platform} href={store.url} target="_blank" rel="noopener noreferrer"
-                                    onClick={(e) => {
-                                        logEvent({ name: 'download_click', params: { platform: store.platform, origin: 'header_menu' } });
-                                        handleDownload(store.platform, store.url, e);
-                                    }}
-                                >
-                                    {store.icon}{store.label}
-                                </a>
-                            ))}
-                            <a href={webAppUrl} target="_blank" rel="noopener noreferrer" onClick={() => logEvent({ name: 'web_app_click', params: { origin: 'header_menu' } })}>
-                                <Globe size={18} />{copy.header.openWeb}
-                            </a>
+                            {stores.map((store) => <a key={store.platform} {...linkTo(store.platform, 'header_menu')}>{store.icon}{store.label}</a>)}
+                            <a {...linkTo('web', 'header_menu')}><Globe size={18} />{copy.header.openWeb}</a>
                         </Menu>
                     )}
                 </div>
             </div>
-            {DownloadConfirmationModal}
+            {confirmation}
         </header>
     );
 }

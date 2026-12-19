@@ -29,8 +29,8 @@ function LanguageRedirect({ to }: { to?: string }) {
     }
 
     // Redirect to detected language
-    const search = window.location.search;
-    const targetPath = to ? `/${targetLang}/${to}${search}` : `/${targetLang}${search}`;
+    const { search, hash } = window.location;
+    const targetPath = to ? `/${targetLang}/${to}${search}${hash}` : `/${targetLang}${search}${hash}`;
     navigate(targetPath, { replace: true });
   }, [navigate, to]);
 
@@ -56,10 +56,10 @@ function AppContent() {
     document.querySelector('meta[name="description"]')?.setAttribute('content', copy.meta.description);
   }, [copy]);
 
-  // The router doesn't scroll to a #section by itself.
+  // The router doesn't scroll to a #section by itself. A change of language keeps the reader where they are.
   useEffect(() => {
-    if (location.hash) document.getElementById(location.hash.slice(1))?.scrollIntoView();
-  }, [location.hash, location.key]);
+    if (location.hash && !location.state?.keepScroll) document.getElementById(location.hash.slice(1))?.scrollIntoView();
+  }, [location.hash, location.key, location.state]);
 
   // Update page title based on current page and language
   useEffect(() => {

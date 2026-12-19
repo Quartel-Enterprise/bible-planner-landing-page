@@ -1,6 +1,7 @@
 // The landing's words, one object per language of the same shape, so a missing translation fails the build.
 // What they promise is what the stores' listings do (fastlane/metadata in bible-planner-client): change them together.
 import { useTranslation } from 'react-i18next';
+import { DESCRIPTIONS } from './descriptions';
 
 export type BookCode = '1KI' | '1SA' | '2SA' | 'PSA';
 export type HighlightColor = 'yellow' | 'green' | 'blue' | 'pink';
@@ -11,7 +12,7 @@ const en = {
     locale: 'en-US',
     meta: {
         title: 'Bible Planner · The whole Bible, one day at a time',
-        description: 'Read the whole Bible in one year: the plan, the Bible text, the study and episodes about every book, in one app. Free on Android, iPhone, iPad, Mac and the web.',
+        description: DESCRIPTIONS.en,
     },
     skip: 'Skip to content',
     nav: { label: 'Main', features: 'Features', how: 'How it works', platforms: 'Platforms', pricing: 'Free and Pro', faq: 'FAQ' },
@@ -202,7 +203,7 @@ const pt: LandingCopy = {
     locale: 'pt-BR',
     meta: {
         title: 'Bible Planner · A Bíblia inteira, um dia por vez',
-        description: 'Leia a Bíblia inteira em 1 ano: o plano, o texto bíblico, o estudo e episódios sobre cada livro, no mesmo app. Grátis no Android, iPhone, iPad, Mac e na web.',
+        description: DESCRIPTIONS.pt,
     },
     skip: 'Pular para o conteúdo',
     nav: { label: 'Principal', features: 'Recursos', how: 'Como funciona', platforms: 'Plataformas', pricing: 'Grátis e Pro', faq: 'Dúvidas' },
@@ -391,7 +392,7 @@ const es: LandingCopy = {
     locale: 'es',
     meta: {
         title: 'Bible Planner · Toda la Biblia, un día a la vez',
-        description: 'Lee toda la Biblia en 1 año: el plan, el texto bíblico, el estudio y episodios sobre cada libro, en la misma app. Gratis en Android, iPhone, iPad, Mac y la web.',
+        description: DESCRIPTIONS.es,
     },
     skip: 'Saltar al contenido',
     nav: { label: 'Principal', features: 'Funciones', how: 'Cómo funciona', platforms: 'Plataformas', pricing: 'Gratis y Pro', faq: 'Preguntas' },

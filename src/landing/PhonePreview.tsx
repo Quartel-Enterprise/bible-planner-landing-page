@@ -1,4 +1,4 @@
-import { useState } from 'react';
+import { useMemo, useState } from 'react';
 import { ArrowRight, BookOpen, CalendarDays, Check, ChevronLeft, CirclePlay, Flame, Lock, WifiOff } from 'lucide-react';
 import { logEvent } from '../analytics';
 import episode0 from '../assets/landing/episode_0.webp';
@@ -78,9 +78,12 @@ export function PhonePreview() {
     };
 
     const chaptersThisWeek = WEEK.book.reduce((sum, [[, from, to]], i) => sum + (doneDays.book.has(FIRST_DAY + i) ? to - from + 1 : 0), 0);
-    const monthDay = new Intl.DateTimeFormat(copy.locale, { day: 'numeric', month: 'short' });
-    const month = new Intl.DateTimeFormat(copy.locale, { month: 'short' });
-    const percent = new Intl.NumberFormat(copy.locale, { style: 'percent', maximumFractionDigits: 1 }).format(count / TOTAL_DAYS);
+    const { monthDay, month, share } = useMemo(() => ({
+        monthDay: new Intl.DateTimeFormat(copy.locale, { day: 'numeric', month: 'short' }),
+        month: new Intl.DateTimeFormat(copy.locale, { month: 'short' }),
+        share: new Intl.NumberFormat(copy.locale, { style: 'percent', maximumFractionDigits: 1 }),
+    }), [copy.locale]);
+    const percent = share.format(count / TOTAL_DAYS);
     const passage = phone.passages[order];
     const todayDone = done.has(TODAY);
 
@@ -184,7 +187,7 @@ export function PhonePreview() {
                             <p className="reader-title">{passage.title}</p>
                             <p className="scripture"><sup>1</sup>{passage.text}</p>
                             <div className="reader-rest" aria-hidden="true">{[96, 88, 93, 72, 0, 94, 90, 60].map((width, i) => <i key={i} style={{ width: `${width}%` }} />)}</div>
-                            <button type="button" className="reader-done" onClick={() => { if (!todayDone) toggle(TODAY); setReading(false); }}><Check size={15} />{phone.markRead}</button>
+                            <button type="button" className="reader-done" onClick={() => { if (!todayDone) toggle(TODAY); setReading(false); }}>{todayDone ? <ChevronLeft size={15} /> : <Check size={15} />}{todayDone ? phone.back : phone.markRead}</button>
                         </div>
                     ) : (
                         <>

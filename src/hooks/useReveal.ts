@@ -3,8 +3,8 @@ import { useEffect, useRef } from 'react';
 /**
  * Adds .in to each [data-reveal] inside the returned ref as it scrolls into view, the ones that arrive together one
  * after another, and gives the cards the pointer's position for their light. Nothing waits for it without .motion
- * (index.html sets it unless the visitor asked for reduced motion). It looks for them once: key them by position, never by
- * their words, or changing the language would put new ones on the page that stay hidden.
+ * (index.html sets it unless the visitor asked for reduced motion). Those that join the page
+ * later are watched too.
  */
 export function useReveal<T extends HTMLElement>() {
     const ref = useRef<T>(null);
@@ -24,19 +24,37 @@ export function useReveal<T extends HTMLElement>() {
                     observer.unobserve(element);
                 });
         }, { threshold: 0.12, rootMargin: '0px 0px -6% 0px' });
-        root.querySelectorAll('[data-reveal]').forEach((element) => observer.observe(element));
+        const watch = (parent: Element) => parent.querySelectorAll('[data-reveal]:not(.in)').forEach((element) => observer.observe(element));
+        watch(root);
+        const additions = new MutationObserver((records) => {
+            for (const { addedNodes } of records) {
+                addedNodes.forEach((node) => {
+                    if (!(node instanceof Element)) return;
+                    if (node.matches('[data-reveal]')) observer.observe(node);
+                    watch(node);
+                });
+            }
+        });
+        additions.observe(root, { childList: true, subtree: true });
 
-        const followPointer = (event: PointerEvent) => {
-            const card = (event.target as Element).closest<HTMLElement>('.tile, .platform, .steps li');
-            if (!card) return;
-            const box = card.getBoundingClientRect();
-            card.style.setProperty('--mx', `${event.clientX - box.left}px`);
-            card.style.setProperty('--my', `${event.clientY - box.top}px`);
+        // Once a frame at most: the position needs the card measured.
+        let frame = 0;
+        const followPointer = ({ target, clientX, clientY }: PointerEvent) => {
+            cancelAnimationFrame(frame);
+            frame = requestAnimationFrame(() => {
+                const card = (target as Element).closest<HTMLElement>('.tile, .platform, .steps li');
+                if (!card) return;
+                const box = card.getBoundingClientRect();
+                card.style.setProperty('--mx', `${clientX - box.left}px`);
+                card.style.setProperty('--my', `${clientY - box.top}px`);
+            });
         };
         root.addEventListener('pointermove', followPointer, { passive: true });
 
         return () => {
             observer.disconnect();
+            additions.disconnect();
+            cancelAnimationFrame(frame);
             root.removeEventListener('pointermove', followPointer);
         };
     }, []);

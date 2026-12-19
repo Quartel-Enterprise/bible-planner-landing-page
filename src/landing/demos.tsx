@@ -8,7 +8,7 @@ import episode3 from '../assets/landing/episode_3.webp';
 import narrationEn from '../assets/landing/narration-en.mp3';
 import narrationEs from '../assets/landing/narration-es.mp3';
 import narrationPt from '../assets/landing/narration-pt.mp3';
-import { useStoreLinks } from '../hooks/useStoreLinks';
+import { useOpenTarget } from '../hooks/useOpenTarget';
 import { fill, useLandingCopy, type HighlightColor } from './copy';
 
 const SCENES = [episode0, episode1, episode2, episode3];
@@ -24,9 +24,8 @@ const SIZES = [20, 25, 30, 36];
 const track = (demo: string, action: string) => logEvent({ name: 'demo_interaction', params: { demo, action } });
 
 export function EpisodesDemo() {
-    const { episodes } = useLandingCopy().features;
-    const { phone } = useLandingCopy();
-    const { webAppUrl } = useStoreLinks();
+    const { phone, features: { episodes } } = useLandingCopy();
+    const { linkTo } = useOpenTarget();
     const [picked, setPicked] = useState(1);
     const episode = episodes.list[picked];
 
@@ -38,7 +37,7 @@ export function EpisodesDemo() {
                     <small>{episode.ref}</small>
                     <b>{episode.title}</b>
                 </div>
-                <a className="stage-play" href={webAppUrl} target="_blank" rel="noopener noreferrer" onClick={() => logEvent({ name: 'web_app_click', params: { origin: 'episodes' } })}>
+                <a className="stage-play" {...linkTo('web', 'episodes')}>
                     {episodes.play}<ArrowRight size={15} />
                 </a>
             </div>

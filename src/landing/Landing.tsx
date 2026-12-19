@@ -4,9 +4,8 @@ import { useTranslation } from 'react-i18next';
 import { Link } from 'react-router-dom';
 import { logEvent } from '../analytics';
 import shareArt from '../assets/landing/ruth.webp';
-import { useDownloadConfirmation } from '../hooks/useDownloadConfirmation';
+import { useOpenTarget } from '../hooks/useOpenTarget';
 import { useReveal } from '../hooks/useReveal';
-import { useStoreLinks } from '../hooks/useStoreLinks';
 import { EpisodesDemo, HighlightsDemo, ListenDemo, StudyDemo, TextSizeDemo } from './demos';
 import { PhonePreview } from './PhonePreview';
 import { StoreButtons } from './StoreButtons';
@@ -82,13 +81,12 @@ function Features() {
 
 function Platforms() {
     const { platforms } = useLandingCopy();
-    const { playStoreUrl, appStoreUrl, webAppUrl } = useStoreLinks();
-    const { handleDownload, DownloadConfirmationModal } = useDownloadConfirmation();
+    const { linkTo, confirmation } = useOpenTarget();
     const cards = [
-        { name: 'Android', body: platforms.android, icon: <Smartphone size={26} />, target: 'android', url: playStoreUrl, action: platforms.onPlay },
-        { name: platforms.iosName, body: platforms.ios, icon: <Tablet size={26} />, target: 'ios', url: appStoreUrl, action: platforms.onAppStore },
-        { name: 'Mac', body: platforms.mac, icon: <Laptop size={26} />, target: 'ios', url: appStoreUrl, action: platforms.onAppStore },
-        { name: 'Web', body: platforms.web, icon: <Globe size={26} />, target: 'web', url: webAppUrl, action: platforms.onWeb },
+        { name: 'Android', body: platforms.android, icon: <Smartphone size={26} />, target: 'android', action: platforms.onPlay },
+        { name: platforms.iosName, body: platforms.ios, icon: <Tablet size={26} />, target: 'ios', action: platforms.onAppStore },
+        { name: 'Mac', body: platforms.mac, icon: <Laptop size={26} />, target: 'ios', action: platforms.onAppStore },
+        { name: 'Web', body: platforms.web, icon: <Globe size={26} />, target: 'web', action: platforms.onWeb },
     ] as const;
 
     return (
@@ -101,24 +99,12 @@ function Platforms() {
                             {card.icon}
                             <h3>{card.name}</h3>
                             <p>{card.body}</p>
-                            <a
-                                className="status" href={card.url} target="_blank" rel="noopener noreferrer"
-                                onClick={(e) => {
-                                    if (card.target === 'web') {
-                                        logEvent({ name: 'web_app_click', params: { origin: 'platforms' } });
-                                        return;
-                                    }
-                                    logEvent({ name: 'download_click', params: { platform: card.target, origin: 'platforms' } });
-                                    handleDownload(card.target, card.url, e);
-                                }}
-                            >
-                                {card.action}<ArrowRight size={15} />
-                            </a>
+                            <a className="status" {...linkTo(card.target, 'platforms')}>{card.action}<ArrowRight size={15} /></a>
                         </article>
                     ))}
                 </div>
             </div>
-            {DownloadConfirmationModal}
+            {confirmation}
         </section>
     );
 }
