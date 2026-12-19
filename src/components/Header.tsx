@@ -131,7 +131,7 @@ export function Header({ theme, onThemeChange }: HeaderProps) {
                     ))}
                 </nav>
                 <div className="header-end">
-                    <Menu id="language_menu" label={t('language')} buttonClass="icon-button" button={<><Languages size={18} /><span className="lang-code">{lang.toUpperCase()}</span></>}>
+                    <Menu id="language_menu" label={`${t('language')}: ${lang.toUpperCase()}`} buttonClass="icon-button" button={<><Languages size={18} /><span className="lang-code">{lang.toUpperCase()}</span></>}>
                         {LANGUAGES.map(([code, name]) => (
                             <button key={code} type="button" lang={code} aria-pressed={code === lang} onClick={() => changeLanguage(code)}>{name}</button>
                         ))}

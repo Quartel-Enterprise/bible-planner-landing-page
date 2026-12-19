@@ -9,7 +9,7 @@
     "build:release-notes": "node scripts/build-release-notes.mjs",
     "check:release-notes": "node scripts/build-release-notes.mjs --check",
     "lint": "eslint .",
-    "test": "node --test \"edge/**/*.test.ts\"",
+    "test": "node --test \"edge/**/*.test.ts\" \"scripts/**/*.test.ts\"",
     "preview": "vite preview"
   },
   "dependencies": {

@@ -64,7 +64,7 @@ function Features() {
                     <Tile size="wide" icon={<Image size={20} />} title={features.share.title} body={features.share.body}>
                         <div className="tile-visual">
                             <div className="share-card">
-                                <img src={shareArt} alt="" loading="lazy" />
+                                <img src={shareArt} alt="" width={480} height={268} loading="lazy" />
                                 <blockquote className="scripture">{features.share.verse}<cite>{features.share.ref}</cite></blockquote>
                             </div>
                         </div>

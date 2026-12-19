@@ -11,6 +11,8 @@ const SITE_HOSTS = [APEX_HOST, new URL(SITE_ORIGIN).hostname]
 // The folders whose files something other than a browser asks for by name: see fileOrNotFound.
 const WELL_KNOWN = '/.well-known/'
 const RELEASE_NOTES = '/release-notes/'
+// A file, at the root or not: no page's address has an extension. Not .html: /index.html is the landing.
+const FILE_NAME = /\.(?!html$)[a-z0-9]+$/i
 // Why: the file has no extension to tell its type by, and Apple reads it only as JSON.
 const APPLE_APP_SITE_ASSOCIATION = '/.well-known/apple-app-site-association'
 
@@ -19,18 +21,29 @@ const APPLE_APP_SITE_ASSOCIATION = '/.well-known/apple-app-site-association'
 async function fileOrNotFound(request: Request, assets: Assets, headers: Record<string, string>): Promise<Response> {
   // Why without the asker's conditions: "you already have it" (a 304) doesn't say whether "it" is the file or the
   // landing, which an asker that once kept the landing under this path would then keep for good.
-  const unconditional = new Request(request)
-  unconditional.headers.delete('If-None-Match')
-  unconditional.headers.delete('If-Modified-Since')
-  const file = await assets.fetch(unconditional)
-  const isLanding = (file.headers.get('Content-Type') ?? '').startsWith('text/html')
-  if (isLanding || !file.ok) {
-    return new Response('Not found\n', {
-      status: 404,
-      headers: { ...headers, 'Content-Type': 'text/plain; charset=utf-8' },
-    })
+  const file = await assets.fetch(unconditional(request))
+  if (isLanding(file) || !file.ok) {
+    return notFound(headers)
   }
   return withHeaders(file, headers)
+}
+
+function unconditional(request: Request): Request {
+  const copy = new Request(request)
+  copy.headers.delete('If-None-Match')
+  copy.headers.delete('If-Modified-Since')
+  return copy
+}
+
+function isLanding(response: Response): boolean {
+  return (response.headers.get('Content-Type') ?? '').startsWith('text/html')
+}
+
+function notFound(headers: Record<string, string>): Response {
+  return new Response('Not found\n', {
+    status: 404,
+    headers: { ...headers, 'Content-Type': 'text/plain; charset=utf-8' },
+  })
 }
 
 function withHeaders(response: Response, headers: Record<string, string>): Response {
@@ -65,5 +78,11 @@ async function answer(request: Request, assets: Assets, fetcher: typeof fetch): 
     return fileOrNotFound(request, assets, { 'Content-Type': 'application/json' })
   }
   if (isWellKnown) return fileOrNotFound(request, assets, {})
-  return assets.fetch(request)
+  const file = await assets.fetch(request)
+  if (!FILE_NAME.test(url.pathname)) return file
+  // Why: an agent or a crawler that asks for a file the site doesn't have (/llms-full.txt, /ai.json) must not take the
+  // landing for it. Why a 304 is asked again without conditions: it doesn't say
+  // whether it stands for the file or for the landing, which the site once answered under these paths.
+  const checked = file.status === 304 ? await assets.fetch(unconditional(request)) : file
+  return isLanding(checked) ? notFound({}) : file
 }

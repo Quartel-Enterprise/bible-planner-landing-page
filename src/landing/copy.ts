@@ -1,7 +1,7 @@
 // The landing's words, one object per language of the same shape, so a missing translation fails the build.
 // What they promise is what the stores' listings do (fastlane/metadata in bible-planner-client): change them together.
 import { useTranslation } from 'react-i18next';
-import { DESCRIPTIONS } from './descriptions';
+import { DESCRIPTIONS } from './descriptions.ts';
 
 export type BookCode = '1KI' | '1SA' | '2SA' | 'PSA';
 export type HighlightColor = 'yellow' | 'green' | 'blue' | 'pink';
@@ -577,11 +577,11 @@ const es: LandingCopy = {
     footer: { label: 'Pie de página', tag: 'Toda la Biblia, un día a la vez.', webApp: 'App web' },
 };
 
-const COPY: Record<string, LandingCopy> = { en, pt, es };
+export const COPY = { en, pt, es };
 
 export function useLandingCopy(): LandingCopy {
     const { i18n } = useTranslation();
-    return COPY[i18n.language.split('-')[0]] ?? en;
+    return (COPY as Record<string, LandingCopy>)[i18n.language.split('-')[0]] ?? en;
 }
 
 /** Puts each value in its {placeholder}. */
