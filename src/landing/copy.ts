@@ -98,7 +98,7 @@ const en = {
         },
         study: {
             title: 'A study for what you just read',
-            body: 'An AI-generated overview, the historical context and questions to sit with. And a chat that already knows the passage.',
+            body: 'An AI-generated overview, the historical context and questions to sit with. And a chat that already knows the passage. With a free account.',
             tabs: 'Parts of the study',
             parts: [
                 { tab: 'Overview', text: 'In six days, God brings order, life and light out of the void, and seven times calls what he made good.' },
@@ -109,7 +109,7 @@ const en = {
         },
         listen: {
             title: 'Listen to the chapter',
-            body: 'The chapter is narrated while the app follows each verse on screen, in selected English and Portuguese versions.',
+            body: 'The chapter is narrated while the app follows each verse on screen, in selected English and Portuguese versions. With a free account.',
             play: 'Play the example',
             pause: 'Pause the example',
             note: 'AI voice',
@@ -289,7 +289,7 @@ const pt: LandingCopy = {
         },
         study: {
             title: 'Um estudo do que você acabou de ler',
-            body: 'Visão geral, contexto histórico e perguntas para refletir, gerados com IA. E um chat que já conhece a passagem.',
+            body: 'Visão geral, contexto histórico e perguntas para refletir, gerados com IA. E um chat que já conhece a passagem. Com uma conta grátis.',
             tabs: 'Partes do estudo',
             parts: [
                 { tab: 'Resumo', text: 'Em seis dias, Deus traz ordem, vida e luz ao vazio, e sete vezes chama de bom o que fez.' },
@@ -300,7 +300,7 @@ const pt: LandingCopy = {
         },
         listen: {
             title: 'Ouça o capítulo',
-            body: 'O capítulo é narrado enquanto o app acompanha cada versículo na tela, em versões selecionadas em português e inglês.',
+            body: 'O capítulo é narrado enquanto o app acompanha cada versículo na tela, em versões selecionadas em português e inglês. Com uma conta grátis.',
             play: 'Tocar o exemplo',
             pause: 'Pausar o exemplo',
             note: 'Voz de IA',
@@ -478,7 +478,7 @@ const es: LandingCopy = {
         },
         study: {
             title: 'Un estudio de lo que acabas de leer',
-            body: 'Visión general, contexto histórico y preguntas para reflexionar, generados con IA. Y un chat que ya conoce el pasaje.',
+            body: 'Visión general, contexto histórico y preguntas para reflexionar, generados con IA. Y un chat que ya conoce el pasaje. Con una cuenta gratis.',
             tabs: 'Partes del estudio',
             parts: [
                 { tab: 'Resumen', text: 'En seis días, Dios trae orden, vida y luz al vacío, y siete veces llama bueno a lo que hizo.' },
@@ -489,7 +489,7 @@ const es: LandingCopy = {
         },
         listen: {
             title: 'Escucha el capítulo',
-            body: 'El capítulo se narra mientras la app sigue cada versículo en pantalla, en versiones seleccionadas en inglés y portugués, y pronto en español.',
+            body: 'El capítulo se narra mientras la app sigue cada versículo en pantalla, en versiones seleccionadas en inglés y portugués, y pronto en español. Con una cuenta gratis.',
             play: 'Reproducir el ejemplo',
             pause: 'Pausar el ejemplo',
             note: 'Voz de IA',
