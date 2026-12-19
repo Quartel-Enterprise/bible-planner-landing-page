@@ -377,7 +377,7 @@ const pt: LandingCopy = {
         title: 'Perguntas frequentes',
         items: [
             { q: 'É grátis mesmo?', a: 'Sim. Os planos de leitura, a Bíblia completa, o progresso e os destaques são grátis, assim como o episódio de introdução de 48 livros. O Pro libera todos os episódios, narração, estudos, chat e notas sem limite, e a paleta completa.' },
-            { q: 'Preciso criar uma conta?', a: 'Não. Você segue o plano, lê e marca o progresso sem conta. Entrar com Google ou Apple sincroniza os seus aparelhos e é necessário para a narração dos capítulos, os estudos e o chat com IA e os episódios do Pro.' },
+            { q: 'Preciso criar uma conta?', a: 'Não. Você segue o plano, lê e marca o progresso sem conta. Entrar com Google ou Apple sincroniza os seus aparelhos e é necessário para a narração dos capítulos, os estudos e o chat com IA, e os episódios do Pro.' },
             { q: 'E se eu me atrasar?', a: 'O plano guarda o seu lugar. “Retomar leitura” abre no primeiro capítulo que você ainda não leu, e você pode mudar a data de início do plano quando precisar.' },
             { q: 'Funciona sem internet?', a: 'Sim. Depois de baixar uma versão da Bíblia, ler e marcar o progresso não precisam de conexão. O Pro também baixa os episódios.' },
             { q: 'Quem faz os estudos e os episódios?', a: 'Os estudos e as respostas do chat são gerados por inteligência artificial, e as vozes da narração e dos episódios também. São uma ajuda para ler o texto, nunca um substituto para ele.' },
@@ -566,7 +566,7 @@ const es: LandingCopy = {
         title: 'Preguntas frecuentes',
         items: [
             { q: '¿De verdad es gratis?', a: 'Sí. Los planes de lectura, la Biblia completa, el progreso y los resaltados son gratis, igual que el episodio de introducción de 48 libros. Pro desbloquea todos los episodios, narración, estudios, chat y notas sin límite, y la paleta completa.' },
-            { q: '¿Necesito crear una cuenta?', a: 'No. Puedes seguir el plan, leer y marcar tu progreso sin cuenta. Entrar con Google o Apple sincroniza tus dispositivos y es necesario para la narración de los capítulos, los estudios y el chat con IA y los episodios de Pro.' },
+            { q: '¿Necesito crear una cuenta?', a: 'No. Puedes seguir el plan, leer y marcar tu progreso sin cuenta. Entrar con Google o Apple sincroniza tus dispositivos y es necesario para la narración de los capítulos, los estudios y el chat con IA, y los episodios de Pro.' },
             { q: '¿Y si me atraso?', a: 'El plan guarda tu lugar. “Retomar lectura” abre en el primer capítulo que aún no has leído, y puedes cambiar la fecha de inicio del plan cuando lo necesites.' },
             { q: '¿Funciona sin conexión?', a: 'Sí. Después de descargar una versión de la Biblia, leer y marcar tu progreso no necesitan conexión. Pro también descarga los episodios.' },
             { q: '¿Quién hace los estudios y los episodios?', a: 'Los estudios y las respuestas del chat los genera una inteligencia artificial, y las voces de la narración y de los episodios también. Son una ayuda para leer el texto, nunca un sustituto.' },
