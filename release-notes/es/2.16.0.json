@@ -1,0 +1,1087 @@
+{
+  "date": "2026-12-19",
+  "notes": [
+    {
+      "text": "En tabletas y plegables abiertos, el panel junto al lector ahora alterna entre Estudio y Escuchar: sigue el texto con el reproductor completo al lado, y la app recuerda tu elección.",
+      "platforms": [
+        "android"
+      ]
+    },
+    {
+      "text": "Ahora puedes elegir el tamaño de las tarjetas de la cuadrícula en Libros, entre tres opciones del diseño.",
+      "platforms": [
+        "all"
+      ]
+    },
+    {
+      "text": "Pellizca la cuadrícula de Libros para agrandar o achicar las tarjetas.",
+      "platforms": [
+        "android",
+        "ios"
+      ]
+    },
+    {
+      "text": "Usa ⌘+ o ⌘− para agrandar o achicar las tarjetas de la cuadrícula de Libros.",
+      "platforms": [
+        "mac"
+      ]
+    },
+    {
+      "text": "Dinos qué te pareció un episodio: toca el pulgar hacia arriba o hacia abajo debajo del título. Tócalo de nuevo para quitar tu voto.",
+      "platforms": [
+        "all"
+      ]
+    },
+    {
+      "text": "Al iniciar sesión en un dispositivo nuevo, tu progreso empieza a llegar antes, y un pequeño aviso \"Trayendo tus datos…\" aparece hasta que todo llega, sin impedirte usar la app.",
+      "platforms": [
+        "all"
+      ]
+    },
+    {
+      "text": "Al crear un color de resaltado personalizado, ahora puedes escribir su código hex o RGB. El color guardado es el más cercano que sigue siendo legible detrás del texto del versículo.",
+      "platforms": [
+        "android"
+      ]
+    },
+    {
+      "text": "Los colores de resaltado personalizados (Pro) ahora tienen un cuadro de saturación y brillo, junto a la barra de matiz y el código del color.",
+      "platforms": [
+        "ios",
+        "mac"
+      ]
+    },
+    {
+      "text": "Los colores de resaltado personalizados (Pro) ahora tienen un cuadro de saturación y brillo, junto a la barra de tono y el código del color.",
+      "platforms": [
+        "web"
+      ]
+    },
+    {
+      "text": "Los colores de resaltado personalizados (Pro) ahora tienen un cuadro de saturación y brillo, junto a la barra de matiz y el código del color.",
+      "platforms": [
+        "android"
+      ]
+    },
+    {
+      "text": "El Estado de la Suscripción ahora tiene \"Gestionar suscripción\", que abre tus suscripciones en Google Play, o te dice dónde cambiar o cancelar una suscripción hecha en otro lugar.",
+      "platforms": [
+        "android"
+      ]
+    },
+    {
+      "text": "La pantalla \"Hazte Pro\" ahora tiene un botón \"Intentar de nuevo\" cuando los planes no cargan, y enlaces a los Términos de Servicio y la Política de Privacidad debajo del botón Suscribirse.",
+      "platforms": [
+        "android"
+      ]
+    },
+    {
+      "text": "Un enlace a un episodio ahora lo abre en la app, en el minuto al que apunta el enlace.",
+      "platforms": [
+        "android",
+        "ios",
+        "mac"
+      ]
+    },
+    {
+      "text": "\"Valorar la app\" ahora pregunta si quieres valorarla en Google Play o en el App Store.",
+      "platforms": [
+        "web"
+      ]
+    },
+    {
+      "text": "El lector tiene un menú \"Más opciones\" arriba: abre tus anotaciones, administra las versiones de la Biblia y activa o desactiva la lectura vertical y la regla de lectura sin abrir los ajustes de apariencia.",
+      "platforms": [
+        "android"
+      ]
+    },
+    {
+      "text": "La regla de lectura llegó a la web: actívala en Apariencia de la lectura o en Más opciones. Con el ratón la banda sigue el puntero, las flechas la mueven una línea y Esc la apaga.",
+      "platforms": [
+        "web"
+      ]
+    },
+    {
+      "text": "Nueva pestaña Episodios: escucha conversaciones que te explican cada libro de la Biblia, empezando por Génesis, con el primer episodio gratis y la serie completa en Pro.",
+      "platforms": [
+        "all"
+      ]
+    },
+    {
+      "text": "Si eres Pro, ahora puedes cambiar entre el plan mensual y el anual, o cancelar la suscripción, directamente en la página Suscripción del Perfil.",
+      "platforms": [
+        "all"
+      ]
+    },
+    {
+      "text": "La tarjeta Estudiar este capítulo, al final del capítulo, ahora muestra cuánto cuesta el estudio: cuántos estudios gratis te quedan, PRO, o Generado cuando ya es tuyo.",
+      "platforms": [
+        "android"
+      ]
+    },
+    {
+      "text": "Ahora puedes escribir el color de resaltado personalizado como un código hex o RGB (como #3A7BD5); los controles y el código van juntos. El color que se guarda es el más cercano que sigue siendo legible.",
+      "platforms": [
+        "ios",
+        "mac"
+      ]
+    },
+    {
+      "text": "El lector tiene un menú Más Opciones en la barra superior: abre tus anotaciones, administra las versiones de la Biblia y activa o desactiva la lectura vertical y la regla de lectura sin salir del capítulo.",
+      "platforms": [
+        "ios",
+        "mac"
+      ]
+    },
+    {
+      "text": "En pantallas anchas, el panel junto al lector ahora alterna entre Estudio y Escuchar: escucha el capítulo con el reproductor completo junto al texto, y la app recuerda tu elección.",
+      "platforms": [
+        "ios",
+        "mac"
+      ]
+    },
+    {
+      "text": "Al crear un color de resaltado personalizado, ahora puedes escribir su código hex o RGB. El color guardado es el más cercano que sigue siendo legible detrás del texto del versículo.",
+      "platforms": [
+        "web"
+      ]
+    },
+    {
+      "text": "El Estado de la Suscripción ahora tiene \"Gestionar suscripción\", que abre tus suscripciones en Google Play, o te dice que uses el App Store cuando la suscripción se hizo allí.",
+      "platforms": [
+        "web"
+      ]
+    },
+    {
+      "text": "El lector tiene un nuevo menú Más opciones, con accesos directos a tus anotaciones, las versiones de la Biblia y la lectura vertical.",
+      "platforms": [
+        "web"
+      ]
+    },
+    {
+      "text": "Busca un pasaje en la pestaña Libros: escribe una referencia como \"Juan 3:16\", \"Gn 1 13\" o \"1 Co 13:4-7\" y ve directo a él en el lector.",
+      "platforms": [
+        "all"
+      ]
+    },
+    {
+      "text": "Busca un libro por voz: toca el micrófono en la pestaña Libros y di su nombre.",
+      "platforms": [
+        "all"
+      ]
+    },
+    {
+      "text": "Arrastra hacia abajo el video de un episodio, o desliza para volver, y se reduce al minirreproductor sin dejar de sonar. Toca el minirreproductor para abrirlo de nuevo.",
+      "platforms": [
+        "android",
+        "ios"
+      ]
+    },
+    {
+      "text": "Los episodios ahora muestran \"En este episodio\" debajo de sus botones: las partes del episodio con el momento en que empieza cada una, la que está sonando resaltada, y un toque en cualquiera te lleva hasta ella.",
+      "platforms": [
+        "all"
+      ]
+    },
+    {
+      "text": "Comparte un episodio con su enlace, directamente desde la página del episodio.",
+      "platforms": [
+        "all"
+      ]
+    },
+    {
+      "text": "Haz clic derecho en el video (en la web, el iPad y el Mac) para copiar el enlace del episodio, o el enlace que empieza en el momento que estás viendo.",
+      "platforms": [
+        "ios",
+        "mac",
+        "web"
+      ]
+    },
+    {
+      "text": "Los episodios ahora se reproducen a cualquier velocidad de 0,25× a 2×: ajústala de 0,05× en 0,05× con − y +, arrastra el control o toca una velocidad sugerida.",
+      "platforms": [
+        "all"
+      ]
+    },
+    {
+      "text": "Ahora puedes escuchar el capítulo en la web, leído por una voz natural, con el versículo y la palabra que se leen resaltados en el texto. Un reproductor queda en la parte de abajo de la pantalla mientras navegas, con la velocidad, el temporizador para dormir y la opción de seguir al siguiente capítulo.",
+      "platforms": [
+        "web"
+      ]
+    },
+    {
+      "text": "Un enlace a un episodio ahora lo abre en la web, en el minuto al que apunta el enlace.",
+      "platforms": [
+        "web"
+      ]
+    },
+    {
+      "text": "Detalles de la cuenta ahora muestra tu foto, tu nombre y tu correo en la parte superior.",
+      "platforms": [
+        "android"
+      ]
+    },
+    {
+      "text": "En un plegable medio abierto sobre la mesa, la pestaña Perfil, el Estudio del día y el Estudio con IA del capítulo ahora dejan lo que lees en la mitad vertical y lo que tocas en la mitad apoyada.",
+      "platforms": [
+        "android"
+      ]
+    },
+    {
+      "text": "Versión de la Biblia ahora es una pantalla propia, o una ventana en pantallas más grandes, donde buscas las versiones por nombre o sigla mientras escribes y filtras solo las descargadas o las de un idioma.",
+      "platforms": [
+        "all"
+      ]
+    },
+    {
+      "text": "En las respuestas del Asistente, las palabras citadas de la Biblia ahora aparecen en una fuente con serifa, que las distingue del resto de la respuesta.",
+      "platforms": [
+        "ios",
+        "mac"
+      ]
+    },
+    {
+      "text": "En las respuestas del Asistente, las palabras citadas de la Biblia ahora aparecen en una fuente con serifa, que las distingue del resto de la respuesta.",
+      "platforms": [
+        "web"
+      ]
+    },
+    {
+      "text": "En las respuestas del Asistente, las palabras citadas de la Biblia ahora aparecen en una fuente con serifa, que las distingue del resto de la respuesta.",
+      "platforms": [
+        "android"
+      ]
+    },
+    {
+      "text": "En pantallas anchas, el día del plan ahora se abre en una ventana sobre el plan, con el Estudio del día dentro.",
+      "platforms": [
+        "all"
+      ]
+    },
+    {
+      "text": "Haz clic en cualquier parte de un pasaje del día para empezar a leerlo.",
+      "platforms": [
+        "web"
+      ]
+    },
+    {
+      "text": "Las ventanas que solo había que cerrar, como Tema o Estado de la Suscripción, ahora se cierran con una X arriba, en lugar de un botón.",
+      "platforms": [
+        "ios",
+        "mac",
+        "web"
+      ]
+    },
+    {
+      "text": "La ventana de donación ahora se cierra con una X arriba.",
+      "platforms": [
+        "android"
+      ]
+    },
+    {
+      "text": "El video del episodio ahora tiene botones para el episodio anterior y el siguiente, un toque doble en cualquier lado avanza o retrocede 10 segundos, y la reproducción automática es un interruptor en la parte superior del video que la app recuerda.",
+      "platforms": [
+        "all"
+      ]
+    },
+    {
+      "text": "En pantalla completa, la barra de progreso del episodio ahora solo aparece con los controles, y su punto es más fácil de ver y arrastrar.",
+      "platforms": [
+        "all"
+      ]
+    },
+    {
+      "text": "La búsqueda de Episodios funciona como la de Libros: escribe o di un pasaje como “Génesis 3” para encontrar el episodio sobre él, y un libro mal escrito igual encuentra su serie.",
+      "platforms": [
+        "all"
+      ]
+    },
+    {
+      "text": "La pestaña Episodios y las páginas de las series muestran una vista previa de sus filas mientras cargan, en lugar de un indicador girando.",
+      "platforms": [
+        "all"
+      ]
+    },
+    {
+      "text": "El botón principal de la tarjeta del plan de lectura, como \"Empezar a leer\", ahora abre directamente el capítulo a leer en lugar del día.",
+      "platforms": [
+        "android",
+        "ios",
+        "mac"
+      ]
+    },
+    {
+      "text": "En la lectura desde el teléfono, las barras de arriba y de abajo ahora salen de la pantalla cuando desplazas el texto hacia abajo, dejando toda la pantalla para el capítulo, y vuelven en cuanto desplazas hacia arriba.",
+      "platforms": [
+        "ios",
+        "web"
+      ]
+    },
+    {
+      "text": "Seguir solo con el siguiente capítulo ahora es tu elección también en la lectura de hoy: desactívalo en el reproductor y la escucha se detiene al final de cada capítulo.",
+      "platforms": [
+        "android",
+        "ios",
+        "mac"
+      ]
+    },
+    {
+      "text": "En el Mac, Pro ahora se compra y se restaura en la propia app a través de la Mac App Store, sin pasar por el navegador.",
+      "platforms": [
+        "mac"
+      ]
+    },
+    {
+      "text": "La barra lateral con Planes, Libros y Perfil ahora sigue al lado de un día del plan, de un libro o de la lectura, y al volver quedas donde estabas en la lista.",
+      "platforms": [
+        "mac"
+      ]
+    },
+    {
+      "text": "Una suscripción hecha en el sitio web ahora se puede cambiar o cancelar desde la app: \"Gestionar suscripción\" abre su página en el navegador.",
+      "platforms": [
+        "ios",
+        "mac"
+      ]
+    },
+    {
+      "text": "Una suscripción hecha en el sitio web ahora se puede cambiar o cancelar desde aquí: el estado de la suscripción tiene \"Gestionar suscripción\", que abre su página.",
+      "platforms": [
+        "web"
+      ]
+    },
+    {
+      "text": "Una suscripción hecha en el sitio web ahora se puede cambiar o cancelar desde la app: \"Gestionar suscripción\" abre su página en el navegador.",
+      "platforms": [
+        "android"
+      ]
+    },
+    {
+      "text": "Las opciones de los menús de la app, como el de lectura, ahora tienen íconos para que las encuentres más rápido.",
+      "platforms": [
+        "all"
+      ]
+    },
+    {
+      "text": "El capítulo que estás escuchando sigue sonando cuando sales de la lectura, y su minirreproductor se queda en todas las pantallas.",
+      "platforms": [
+        "android",
+        "ios",
+        "mac"
+      ]
+    },
+    {
+      "text": "Al tocar el minirreproductor, el reproductor completo se abre a pantalla completa, con una X para cerrarlo.",
+      "platforms": [
+        "ios"
+      ]
+    },
+    {
+      "text": "Restaurar una compra ahora lo indica junto al enlace de restauración, en vez de girar el botón Suscribirse.",
+      "platforms": [
+        "android"
+      ]
+    },
+    {
+      "text": "En pantallas anchas, la pestaña Perfil ahora muestra tu cuenta arriba y las secciones en dos columnas.",
+      "platforms": [
+        "all"
+      ]
+    },
+    {
+      "text": "La opción Instagram de la pestaña Perfil ahora muestra el logo de Instagram.",
+      "platforms": [
+        "ios",
+        "mac",
+        "web"
+      ]
+    },
+    {
+      "text": "Cuando inicias sesión, la pestaña Perfil ahora muestra tu foto de perfil en lugar del ícono genérico.",
+      "platforms": [
+        "ios",
+        "mac",
+        "web"
+      ]
+    },
+    {
+      "text": "La regla de lectura se rediseñó para tabletas, plegables y el teléfono en horizontal: solo el texto se atenúa, y una pequeña barra ajusta la altura de la banda y apaga la regla.",
+      "platforms": [
+        "android"
+      ]
+    },
+    {
+      "text": "La regla de lectura se rediseñó para el iPad, el Mac y el iPhone en horizontal: solo el texto se atenúa, una pequeña barra ajusta la altura de la banda y la apaga, y en el Mac la banda sigue el puntero.",
+      "platforms": [
+        "ios",
+        "mac"
+      ]
+    },
+    {
+      "text": "Las notas de la versión ahora se abren al instante, incluso sin conexión, y se mantienen al día con lo que trajo cada versión.",
+      "platforms": [
+        "all"
+      ]
+    },
+    {
+      "text": "Al elegir la versión de la Biblia, una búsqueda con un error de escritura ahora muestra la versión más parecida y ofrece otros nombres igual de parecidos en \"Quizás quisiste decir:\", como ya lo hace la búsqueda de Libros.",
+      "platforms": [
+        "all"
+      ]
+    },
+    {
+      "text": "La búsqueda de libros ahora perdona errores de escritura: \"genezis\" encuentra Génesis y, cuando varios libros se parecen, puedes elegir el que querías.",
+      "platforms": [
+        "all"
+      ]
+    },
+    {
+      "text": "Anotaciones, Notas de la Versión y las opciones para compartir tienen nueva apariencia: los resaltados son los únicos colores fuertes de la lista, y las etiquetas de las Notas de la Versión son más tranquilas.",
+      "platforms": [
+        "android"
+      ]
+    },
+    {
+      "text": "En plegables grandes totalmente abiertos como libro, Anotaciones ahora deja los filtros de un lado de la bisagra y la lista del otro.",
+      "platforms": [
+        "android"
+      ]
+    },
+    {
+      "text": "La lista de versiones de la Biblia tiene un nuevo aspecto: filas redondeadas agrupadas por idioma, iconos de acción más discretos y la sigla de cada versión junto a su estado.",
+      "platforms": [
+        "android"
+      ]
+    },
+    {
+      "text": "La pantalla del libro tiene un nuevo aspecto: tarjeta de progreso más discreta, corazón de favorito y capítulos leídos en el color de la app, y bloques de carga en lugar del indicador circular.",
+      "platforms": [
+        "android"
+      ]
+    },
+    {
+      "text": "En tabletas en horizontal y otras pantallas anchas, tocar un libro ahora lo abre junto a la lista en lugar de cubrirla, para que saltes de un libro a otro.",
+      "platforms": [
+        "android"
+      ]
+    },
+    {
+      "text": "En la pantalla del libro, \"Marcar todos como no leídos\" ahora pide confirmación antes de desmarcar todos los capítulos.",
+      "platforms": [
+        "android"
+      ]
+    },
+    {
+      "text": "En plegables, Libros ahora respeta la bisagra: abierto como un libro, la lista ocupa las dos mitades o queda de un lado con el libro abierto del otro; apoyado como una laptop, el libro muestra el progreso y la sinopsis arriba y los capítulos abajo.",
+      "platforms": [
+        "android"
+      ]
+    },
+    {
+      "text": "Al buscar, filtrar u ordenar en la pestaña Libros, ahora se muestra cuántos libros se encontraron, y un aviso cuando ninguno coincide en lugar de dejar la pantalla en blanco.",
+      "platforms": [
+        "android"
+      ]
+    },
+    {
+      "text": "La pestaña Libros muestra bloques de carga en lugar del indicador circular.",
+      "platforms": [
+        "android"
+      ]
+    },
+    {
+      "text": "En tabletas y otras pantallas anchas, la lista de Libros ahora usa dos columnas, que se leen de arriba abajo a la izquierda y luego a la derecha, en lugar de estirar cada fila por la pantalla.",
+      "platforms": [
+        "android"
+      ]
+    },
+    {
+      "text": "La pestaña Libros tiene un nuevo aspecto: los libros vienen agrupados en bloques ordenados, los libros terminados y los favoritos usan el azul de la app, y los botones de ordenar y filtrar activos son más fáciles de notar.",
+      "platforms": [
+        "android"
+      ]
+    },
+    {
+      "text": "En plegables, el chat del Asistente ahora deja libre la bisagra: conversaciones de un lado y el chat del otro, o la conversación arriba y el campo abajo cuando el teléfono queda medio abierto.",
+      "platforms": [
+        "android"
+      ]
+    },
+    {
+      "text": "En plegables, la pantalla del día ahora sigue la bisagra: abierto como un libro, el día y su estudio ocupan un lado cada uno, y apoyado como una laptop, los pasajes y las fechas quedan arriba del pliegue, con los botones y tus notas debajo.",
+      "platforms": [
+        "android"
+      ]
+    },
+    {
+      "text": "La pantalla del día tiene un nuevo aspecto: el estudio del día es la única acción destacada, cada pasaje tiene su casilla al inicio de la fila, y las fechas y tus notas son más fáciles de leer.",
+      "platforms": [
+        "android"
+      ]
+    },
+    {
+      "text": "En plegables, las hojas y los diálogos ahora se quedan en una mitad de la pantalla en lugar de cruzar la bisagra: la mitad después de la bisagra cuando está abierto con la bisagra vertical, la de abajo cuando está apoyado medio abierto.",
+      "platforms": [
+        "android"
+      ]
+    },
+    {
+      "text": "En un plegable apoyado medio abierto, Anotaciones ahora muestra la lista en la mitad vertical y la búsqueda y los filtros en la mitad apoyada.",
+      "platforms": [
+        "android"
+      ]
+    },
+    {
+      "text": "En tabletas y otras ventanas anchas, Iniciar sesión ahora se abre como una tarjeta en el centro de la pantalla en lugar de una hoja en la parte inferior. En plegables, se queda en una mitad.",
+      "platforms": [
+        "android"
+      ]
+    },
+    {
+      "text": "La pantalla \"Hazte Pro\" tiene nueva apariencia, muestra el contorno de los planes mientras cargan y ahora dice, junto al botón, por cuánto y con qué frecuencia se renueva el plan.",
+      "platforms": [
+        "android"
+      ]
+    },
+    {
+      "text": "En plegables, la pantalla \"Hazte Pro\" ahora deja libre la bisagra: los beneficios de un lado y los planes del otro, o los beneficios arriba y los planes abajo cuando el teléfono queda medio abierto.",
+      "platforms": [
+        "android"
+      ]
+    },
+    {
+      "text": "Las hojas de Pro (suscribirse, desbloquear con un video, Pro desbloqueado), el estado de la suscripción y la hoja de donación tienen nueva apariencia, con botones más grandes y sin naranja ni dorado.",
+      "platforms": [
+        "android"
+      ]
+    },
+    {
+      "text": "Las hojas de actualización de la app, de contacto con soporte y de día de lectura completado ahora muestran su icono en el mismo recuadro neutro de las hojas de Pro.",
+      "platforms": [
+        "android"
+      ]
+    },
+    {
+      "text": "En plegables, la pestaña Planes ahora respeta la bisagra: abierto como un libro, la lectura de hoy queda de un lado y las semanas del otro; apoyado como una laptop, la mitad de arriba muestra lo que lees y la de abajo lo que tocas.",
+      "platforms": [
+        "android"
+      ]
+    },
+    {
+      "text": "La pestaña Planes tiene un nuevo aspecto: el selector de orden de lectura queda arriba mientras te desplazas, la lectura de hoy se destaca con un único botón principal y cada semana es más fácil de seguir.",
+      "platforms": [
+        "android"
+      ]
+    },
+    {
+      "text": "En tabletas y plegables abiertos en vertical, la pestaña Planes ahora mantiene una sola columna cómoda, y solo se divide en dos columnas en pantallas más anchas.",
+      "platforms": [
+        "android"
+      ]
+    },
+    {
+      "text": "En el reproductor, la lectura de hoy ahora muestra su progreso justo debajo del nombre del capítulo, y la versión y el número de versículos pasaron al pie.",
+      "platforms": [
+        "android"
+      ]
+    },
+    {
+      "text": "En tabletas en horizontal y en plegables abiertos como libro, Tema, Idioma de la Aplicación, Sugerencia de estudio y Detalles de la cuenta ahora se abren en un panel junto a la pestaña Perfil, con la fila abierta marcada, en lugar de una hoja encima.",
+      "platforms": [
+        "android"
+      ]
+    },
+    {
+      "text": "En la pestaña Perfil, las tarjetas Pro y Donar ahora se apilan cuando su columna es muy estrecha, como en un plegable abierto, en lugar de apretar su texto una al lado de la otra.",
+      "platforms": [
+        "android"
+      ]
+    },
+    {
+      "text": "La pestaña Perfil tiene nueva apariencia: secciones en filas agrupadas, \"Hazte Pro\" como la única tarjeta destacada, sin dorado en la tarjeta Pro, y el rojo queda solo en los botones que confirman salir o eliminar.",
+      "platforms": [
+        "android"
+      ]
+    },
+    {
+      "text": "En la pestaña Perfil, las dos columnas ahora empiezan en ventanas más anchas, así que las filas ya no se estiran en la tableta en vertical.",
+      "platforms": [
+        "android"
+      ]
+    },
+    {
+      "text": "En plegables, la pestaña Perfil ahora divide sus dos columnas en la bisagra.",
+      "platforms": [
+        "android"
+      ]
+    },
+    {
+      "text": "La hoja de inicio de sesión ahora tiene título y el botón propio de cada proveedor: el de Google con la G de colores y el de Apple en negro o blanco.",
+      "platforms": [
+        "android"
+      ]
+    },
+    {
+      "text": "Detalles de la cuenta, Editar perfil y Foto de perfil tienen nueva apariencia, con filas agrupadas. Salir y eliminar ahora dejan el rojo solo en el botón que confirma.",
+      "platforms": [
+        "android"
+      ]
+    },
+    {
+      "text": "Tema, Idioma de la Aplicación y Sugerencia de estudio tienen nueva apariencia, con filas agrupadas y colores más tranquilos.",
+      "platforms": [
+        "android"
+      ]
+    },
+    {
+      "text": "La apariencia de la lectura es más limpia: los interruptores de cómo se muestra el texto ahora están juntos en un solo grupo.",
+      "platforms": [
+        "android"
+      ]
+    },
+    {
+      "text": "En un plegable apoyado como una laptop, el lector mantiene el texto bíblico en la mitad superior y lleva todos los controles debajo de la bisagra. En plegables abiertos y tabletas pequeñas en vertical, los controles del lector pasan a la barra superior, dejando más espacio para el texto.",
+      "platforms": [
+        "android"
+      ]
+    },
+    {
+      "text": "Escuchar un capítulo tiene un nuevo aspecto: el mini reproductor flota sobre el texto como una tarjeta, y la velocidad, el temporizador y las demás opciones del reproductor están juntas en un solo grupo.",
+      "platforms": [
+        "android"
+      ]
+    },
+    {
+      "text": "El lector tiene un nuevo aspecto: una barra flotante reúne anterior, escuchar y siguiente, con el botón Marcar como Leído al lado, y el final del capítulo nombra el anterior y el siguiente.",
+      "platforms": [
+        "android"
+      ]
+    },
+    {
+      "text": "Mientras un estudio carga, ahora aparece el contorno del texto y de las tarjetas en lugar de un indicador girando.",
+      "platforms": [
+        "android"
+      ]
+    },
+    {
+      "text": "El chat del Asistente tiene nueva apariencia: tus preguntas quedan en una burbuja más suave, el contador de preguntas gratis es discreto y la lista de conversaciones es más fácil de recorrer.",
+      "platforms": [
+        "android"
+      ]
+    },
+    {
+      "text": "El estudio del día y el estudio del capítulo tienen nueva apariencia: colores más tranquilos, texto más grande, sellos PRO y gratis neutros y la estructura del capítulo en una sola tarjeta.",
+      "platforms": [
+        "android"
+      ]
+    },
+    {
+      "text": "Detalles de la cuenta ahora muestra tu foto, tu nombre y tu correo en la parte superior.",
+      "platforms": [
+        "ios",
+        "mac"
+      ]
+    },
+    {
+      "text": "En pantallas anchas, Anotaciones ahora muestra los filtros en una columna junto a la lista, con cuántos pasajes tiene cada tipo, color, período y libro.",
+      "platforms": [
+        "ios",
+        "mac"
+      ]
+    },
+    {
+      "text": "Marcar un libro entero como no leído ahora pide confirmación antes, para que un toque sin querer no borre lo que ya leíste.",
+      "platforms": [
+        "ios",
+        "mac"
+      ]
+    },
+    {
+      "text": "En un iPad en horizontal, un iPhone plegable abierto y el Mac, el libro ahora se abre junto a la lista de Libros, para pasar de un libro a otro sin volver atrás.",
+      "platforms": [
+        "ios",
+        "mac"
+      ]
+    },
+    {
+      "text": "La pestaña Libros y la página de cada libro tienen un nuevo aspecto: en pantallas anchas la lista muestra los libros en dos columnas y, con el iPhone en horizontal, el libro muestra los capítulos junto al progreso y la sinopsis.",
+      "platforms": [
+        "ios"
+      ]
+    },
+    {
+      "text": "La pestaña Libros y la página de cada libro tienen un nuevo aspecto, y la lista muestra los libros en dos columnas.",
+      "platforms": [
+        "mac"
+      ]
+    },
+    {
+      "text": "En un iPad ancho y en el Mac, tus conversaciones con el asistente ahora quedan en una columna junto al chat, así que cambiar de conversación lleva un toque.",
+      "platforms": [
+        "ios",
+        "mac"
+      ]
+    },
+    {
+      "text": "El día de lectura tiene un nuevo aspecto: el estudio del día es la única acción destacada, la fecha de finalización tiene su propio botón Editar y la pantalla muestra la forma de su contenido mientras carga.",
+      "platforms": [
+        "ios",
+        "mac"
+      ]
+    },
+    {
+      "text": "En el día de lectura, Marcar como leído ahora está en la barra de herramientas de la ventana, junto a Pregúntale a la IA.",
+      "platforms": [
+        "mac"
+      ]
+    },
+    {
+      "text": "La pantalla de Pro tiene una nueva apariencia y dice más: cómo se renueva el plan, enlaces a los Términos de Uso y la Política de Privacidad, y una forma de intentar de nuevo cuando los planes no cargan. El estado de la suscripción ahora muestra dónde gestionarla o cancelarla.",
+      "platforms": [
+        "ios",
+        "mac"
+      ]
+    },
+    {
+      "text": "La pestaña Planes tiene un nuevo aspecto: en el iPhone, el orden de lectura está en la barra superior, el atajo para volver a la lectura de hoy flota sobre la barra de pestañas y, con el teléfono en horizontal, la lectura de hoy aparece junto a las semanas.",
+      "platforms": [
+        "ios"
+      ]
+    },
+    {
+      "text": "La pestaña Planes tiene un nuevo aspecto: la lectura de hoy y tu progreso ahora destacan en tarjetas junto a las semanas.",
+      "platforms": [
+        "mac"
+      ]
+    },
+    {
+      "text": "El reproductor es más sencillo: en la lectura de hoy, una línea bajo el título del capítulo dice dónde estás (\"Lectura de hoy · 1 de 2 capítulos\"), y la versión y el número de versículos pasaron al pie.",
+      "platforms": [
+        "ios",
+        "mac"
+      ]
+    },
+    {
+      "text": "En pantallas anchas la pestaña Perfil ahora aprovecha el espacio: las secciones quedan en dos columnas, y el tema, el idioma, la sugerencia de estudio y los detalles de la cuenta se abren junto a la lista, en vez de encima.",
+      "platforms": [
+        "ios",
+        "mac"
+      ]
+    },
+    {
+      "text": "La pestaña Perfil y la hoja de inicio de sesión tienen una nueva apariencia: un solo color en los iconos de las filas y rojo solo en el botón que confirma salir o eliminar.",
+      "platforms": [
+        "ios",
+        "mac"
+      ]
+    },
+    {
+      "text": "En el lector, la tarjeta de estudio del capítulo ahora muestra cuánto cuesta el estudio: tus análisis gratis restantes, PRO o que ya está generado.",
+      "platforms": [
+        "ios",
+        "mac"
+      ]
+    },
+    {
+      "text": "El lector tiene un nuevo aspecto: el botón de leído destaca junto a los controles del capítulo, el final del capítulo muestra el nombre del capítulo anterior y del siguiente, la tarjeta de estudio del capítulo es más fácil de encontrar y el capítulo muestra la forma de su texto mientras carga.",
+      "platforms": [
+        "ios",
+        "mac"
+      ]
+    },
+    {
+      "text": "El estudio del día, el estudio del capítulo y el chat con el asistente tienen una nueva apariencia: colores más tranquilos, texto más grande en el estudio, un esbozo del estudio mientras carga y un campo flotante para escribir tu pregunta.",
+      "platforms": [
+        "ios",
+        "mac"
+      ]
+    },
+    {
+      "text": "Anotaciones, las notas de la versión y la tarjeta de versículo tienen un aspecto más tranquilo: los colores de los destacados son los únicos colores fuertes en tus anotaciones, y cada pantalla tiene un solo botón principal.",
+      "platforms": [
+        "ios",
+        "mac"
+      ]
+    },
+    {
+      "text": "Los colores de la app ahora vienen del azul de su ícono: botones, acentos y fondos tienen un azul más vivo, en los temas claro y oscuro y en las opciones de contraste.",
+      "platforms": [
+        "android"
+      ]
+    },
+    {
+      "text": "La app ahora usa el azul del logo como color de acento: botones, enlaces, días y capítulos leídos, libros completados, favoritos e interruptores usan ese azul en lugar del verde, el naranja y el rosa.",
+      "platforms": [
+        "ios"
+      ]
+    },
+    {
+      "text": "La app ahora usa el azul del logo como color de acento: botones, enlaces, días y capítulos leídos, libros completados y favoritos usan ese azul en lugar del verde, el naranja y el rosa.",
+      "platforms": [
+        "mac"
+      ]
+    },
+    {
+      "text": "Los diálogos ahora llevan el título arriba y el botón para cerrar abajo, y los botones de inicio de sesión siguen el estilo de cada proveedor.",
+      "platforms": [
+        "web"
+      ]
+    },
+    {
+      "text": "Detalles de la cuenta ahora muestra tu foto, tu nombre y tu correo en la parte superior.",
+      "platforms": [
+        "web"
+      ]
+    },
+    {
+      "text": "Anotaciones y Notas de la Versión ahora se abren dentro de la app, con el camino de vuelta al Perfil arriba y el nuevo diseño.",
+      "platforms": [
+        "web"
+      ]
+    },
+    {
+      "text": "La navegación tiene una nueva apariencia: barra lateral en pantallas grandes, barra de íconos en tabletas y una barra inferior más simple en el teléfono, con Planes, Libros y Perfil.",
+      "platforms": [
+        "web"
+      ]
+    },
+    {
+      "text": "Ahora el libro se abre sin salir de la navegación: en pantallas grandes se abre en un panel al lado de los libros, y elegir otro libro lo cambia ahí mismo.",
+      "platforms": [
+        "web"
+      ]
+    },
+    {
+      "text": "La pestaña Libros tiene una nueva apariencia: en pantallas más anchas la lista viene en dos columnas, para que las filas no se estiren por la pantalla, y la página del libro quedó más limpia.",
+      "platforms": [
+        "web"
+      ]
+    },
+    {
+      "text": "El chat del Asistente ahora se abre dentro de la app, con tus conversaciones al lado en pantallas anchas y el nuevo diseño.",
+      "platforms": [
+        "web"
+      ]
+    },
+    {
+      "text": "En el día del plan, la tarjeta del Estudio del día ahora muestra cuántos análisis gratis te quedan, y el botón dice lo que hace: generar el estudio, verlo o desbloquearlo.",
+      "platforms": [
+        "web"
+      ]
+    },
+    {
+      "text": "El día del plan tiene una nueva apariencia y se abre dentro de la app, con las pestañas siempre a la vista: los pasajes, el estudio del día, las fechas y las notas vienen en tarjetas más limpias, y una ruta arriba muestra dónde estás.",
+      "platforms": [
+        "web"
+      ]
+    },
+    {
+      "text": "Mientras el pago espera en otra pestaña del navegador, la pantalla Hazte Pro ahora ofrece \"Abrir de nuevo\", por si esa pestaña se cerró.",
+      "platforms": [
+        "web"
+      ]
+    },
+    {
+      "text": "Hazte Pro ahora avisa que el plan se renueva automáticamente, enlaza los Términos de Servicio y la Política de Privacidad, recuerda completar el pago en la pestaña del navegador y permite intentar de nuevo cuando los planes no cargan.",
+      "platforms": [
+        "web"
+      ]
+    },
+    {
+      "text": "La pantalla Hazte Pro ahora se abre dentro de la app, con los planes en una tarjeta propia y el nuevo diseño.",
+      "platforms": [
+        "web"
+      ]
+    },
+    {
+      "text": "La pestaña Planes ahora te lleva directo a la lectura: el botón principal de la tarjeta de hoy abre el lector en el primer capítulo del día que falta leer.",
+      "platforms": [
+        "web"
+      ]
+    },
+    {
+      "text": "La pestaña Planes tiene una nueva apariencia: la lectura de hoy, tu progreso y cada semana vienen en tarjetas más limpias, con un único botón destacado.",
+      "platforms": [
+        "web"
+      ]
+    },
+    {
+      "text": "Los diálogos de Pro (lo que añade Pro, Pro Desbloqueado, Estado de la Suscripción y las formas de donar) estrenan el nuevo diseño.",
+      "platforms": [
+        "web"
+      ]
+    },
+    {
+      "text": "El Perfil ya no muestra Buscar actualizaciones, que la web nunca necesita.",
+      "platforms": [
+        "web"
+      ]
+    },
+    {
+      "text": "La pestaña Perfil estrena el nuevo diseño: filas más ligeras, el botón Editar perfil en la tarjeta de la cuenta y rojo solo en los botones que confirman una eliminación.",
+      "platforms": [
+        "web"
+      ]
+    },
+    {
+      "text": "En la lectura vertical, la tarjeta de estudio al final de cada capítulo ahora conserva su propia insignia, en lugar de que solo la tenga el capítulo en pantalla.",
+      "platforms": [
+        "web"
+      ]
+    },
+    {
+      "text": "Al final del capítulo, la tarjeta de estudio ahora muestra cuántos análisis gratis te quedan, que el estudio ya fue generado, o PRO cuando los gratis se acabaron.",
+      "platforms": [
+        "web"
+      ]
+    },
+    {
+      "text": "En el lector, el botón Estudio ahora se destaca con un fondo de color, y los números de los versículos son más discretos.",
+      "platforms": [
+        "web"
+      ]
+    },
+    {
+      "text": "El lector tiene una nueva apariencia y se abre dentro de la app: los botones que actúan sobre el capítulo quedan a la vista mientras lees, el estudio del capítulo se destaca al final, y Anterior y Siguiente dicen qué capítulo abren.",
+      "platforms": [
+        "web"
+      ]
+    },
+    {
+      "text": "Compartir un versículo como imagen estrena el nuevo diseño: Compartir destaca como la acción principal, y la fuente y el fondo elegidos se marcan en tonos neutros.",
+      "platforms": [
+        "web"
+      ]
+    },
+    {
+      "text": "El estudio del día y el estudio del capítulo ahora se abren dentro de la app, con la navegación al lado y el nuevo diseño.",
+      "platforms": [
+        "web"
+      ]
+    },
+    {
+      "text": "Marcar Todos como No Leídos ahora pide confirmación antes de limpiar los capítulos de un libro, para que un clic por error no borre lo que ya leíste.",
+      "platforms": [
+        "web"
+      ]
+    },
+    {
+      "text": "Con más de un micrófono, puedes elegir cuál escucha la búsqueda por voz.",
+      "platforms": [
+        "mac",
+        "web"
+      ]
+    },
+    {
+      "text": "El logo de Planner Bíblico ahora aparece en la barra lateral y en la pestaña del navegador.",
+      "platforms": [
+        "web"
+      ]
+    },
+    {
+      "text": "El reproductor de episodios ahora es una página para ver: los controles están sobre el video, y la serie completa y la transcripción, al lado.",
+      "platforms": [
+        "web"
+      ]
+    },
+    {
+      "text": "En \"Eliminar todo el progreso\", cuando no se puede eliminar, la ventana ahora avisa que algo salió mal en vez de solo volver a la confirmación.",
+      "platforms": [
+        "android"
+      ]
+    },
+    {
+      "text": "En \"Eliminar todo el progreso\", cuando no has iniciado sesión en una cuenta, la confirmación ya no habla de la nube ni de una cuenta: dice que el progreso se elimina de este dispositivo.",
+      "platforms": [
+        "all"
+      ]
+    },
+    {
+      "text": "La sinopsis de un libro solo muestra \"Ver Más\" cuando hay más que ver.",
+      "platforms": [
+        "ios",
+        "mac",
+        "web"
+      ]
+    },
+    {
+      "text": "El progreso de la descarga de la Biblia en la pantalla de bloqueo y en la Dynamic Island ahora aparece en el idioma de la app, en vez de siempre en inglés.",
+      "platforms": [
+        "ios"
+      ]
+    },
+    {
+      "text": "Corregimos un problema que, en raras ocasiones, podía cerrar la app sola justo al abrirla, cuando la conexión a internet cambiaba en ese momento (por ejemplo, al cambiar entre Wi-Fi y datos móviles).",
+      "platforms": [
+        "ios"
+      ]
+    },
+    {
+      "text": "Al abrir la app sin internet, las pantallas que dependen de la configuración de la app ya no se quedan cargando sin parar.",
+      "platforms": [
+        "ios"
+      ]
+    },
+    {
+      "text": "Al cerrar sesión, cuando no se puede sincronizar lo que aún falta, el aviso ahora habla de tus últimos cambios en vez de decir que eran solo tus favoritos.",
+      "platforms": [
+        "all"
+      ]
+    },
+    {
+      "text": "Al abrir un día del plan, un libro o la lectura, la barra de la ventana ahora muestra un solo botón de volver y solo el título y los botones de esa pantalla, sin restos de la pantalla anterior.",
+      "platforms": [
+        "mac"
+      ]
+    },
+    {
+      "text": "Corregimos un problema que cerraba la app al volver de la lectura al día del plan.",
+      "platforms": [
+        "mac"
+      ]
+    },
+    {
+      "text": "En la pantalla Libros, los nombres largos de los libros ya no se cortan.",
+      "platforms": [
+        "ios",
+        "mac"
+      ]
+    },
+    {
+      "text": "Con VoiceOver, ahora puedes abrir un libro desde la pantalla Libros.",
+      "platforms": [
+        "mac"
+      ]
+    },
+    {
+      "text": "Corregimos un problema que podía abrir el plan de lectura con la semana equivocada desplegada y tu semana actual contraída.",
+      "platforms": [
+        "all"
+      ]
+    },
+    {
+      "text": "Corregimos el mensaje del plan de lectura, que nunca celebraba tus días seguidos de lectura ni los libros que terminaste.",
+      "platforms": [
+        "all"
+      ]
+    },
+    {
+      "text": "En Contactar soporte, cuando el dispositivo no tiene app de correo, la app ahora avisa en vez de no hacer nada.",
+      "platforms": [
+        "android"
+      ]
+    },
+    {
+      "text": "La tarjeta de versículo ya no muestra un botón Guardar imagen que siempre fallaba.",
+      "platforms": [
+        "mac"
+      ]
+    },
+    {
+      "text": "El puntero del mouse ahora cambia sobre botones, menús y otros elementos en los que puedes hacer clic.",
+      "platforms": [
+        "web"
+      ]
+    }
+  ]
+}
