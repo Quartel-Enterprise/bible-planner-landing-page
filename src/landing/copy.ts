@@ -577,11 +577,11 @@ const es: LandingCopy = {
     footer: { label: 'Pie de página', tag: 'Toda la Biblia, un día a la vez.', webApp: 'App web' },
 };
 
-const COPY: Record<string, LandingCopy> = { en, pt, es };
+export const COPY = { en, pt, es };
 
 export function useLandingCopy(): LandingCopy {
     const { i18n } = useTranslation();
-    return COPY[i18n.language.split('-')[0]] ?? en;
+    return (COPY as Record<string, LandingCopy>)[i18n.language.split('-')[0]] ?? en;
 }
 
 /** Puts each value in its {placeholder}. */

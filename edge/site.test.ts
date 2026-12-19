@@ -142,6 +142,14 @@ test("the asker's conditions don't reach the files of those folders", async () =
   assert.equal((await answer('/robots.txt', headers)).status, 304)
 })
 
+test('a file asked for by name that the site does not have is a 404 anywhere', async () => {
+  for (const path of ['/llms-full.txt', '/pt/llms.txt', '/ai.json', '/fr.md']) {
+    const response = await answer(path)
+    assert.equal(response.status, 404, path)
+    assert.equal(await response.text(), 'Not found\n')
+  }
+})
+
 test('every other path is the site’s own file, or the landing', async () => {
   const robots = await answer('/robots.txt')
   assert.equal(await robots.text(), 'User-agent: *')

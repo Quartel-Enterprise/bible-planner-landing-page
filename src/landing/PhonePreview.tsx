@@ -123,10 +123,9 @@ export function PhonePreview() {
                 {WEEK[order].map((passages, i) => {
                     const day = FIRST_DAY + i;
                     const isDone = done.has(day);
-                    const name = `${fill(phone.day, { n: day })}: ${label(passages)}`;
                     return (
                         <li key={day} className={day === TODAY ? 'is-today' : undefined}>
-                            <button type="button" aria-pressed={isDone} aria-label={name} onClick={() => toggle(day)}>
+                            <button type="button" aria-pressed={isDone} onClick={() => toggle(day)}>
                                 <span className="date"><b>{dateOf(day).getDate()}</b><small>{month.format(dateOf(day))}</small></span>
                                 <span className="t"><b>{fill(phone.day, { n: day })}</b><small>{label(passages)}</small></span>
                                 <span className="box">{isDone && <Check size={12} strokeWidth={3} />}</span>
