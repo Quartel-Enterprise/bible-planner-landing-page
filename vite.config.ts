@@ -7,14 +7,18 @@ import { COPY } from './src/landing/copy.ts'
 // The files programs read instead of the page (scripts/agent-files.ts), written at build and served by `npm run dev`.
 const forAgents = (): Plugin => {
   const files = agentFiles(COPY)
+  const body = noscript(COPY)
+  // As Pages types them, so that `npm run dev` answers what the site does.
+  const types: Record<string, string> = { md: 'text/markdown', xml: 'application/xml' }
   return {
     name: 'agent-files',
-    transformIndexHtml: (html) => html.replace('<div id="root"></div>', (root) => `${root}\n  ${noscript(COPY)}`),
+    transformIndexHtml: (html) => html.replace('<div id="root"></div>', (root) => `${root}\n  ${body}`),
     configureServer(server) {
       server.middlewares.use((request, response, next) => {
-        const file = files[(request.url ?? '').split('?')[0].slice(1)]
+        const name = (request.url ?? '').split('?')[0].slice(1)
+        const file = files[name]
         if (file === undefined) return next()
-        response.setHeader('Content-Type', 'text/plain; charset=utf-8')
+        response.setHeader('Content-Type', `${types[name.split('.').pop() ?? ''] ?? 'text/plain'}; charset=utf-8`)
         response.end(file)
       })
     },

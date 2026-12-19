@@ -21,15 +21,22 @@ const APPLE_APP_SITE_ASSOCIATION = '/.well-known/apple-app-site-association'
 async function fileOrNotFound(request: Request, assets: Assets, headers: Record<string, string>): Promise<Response> {
   // Why without the asker's conditions: "you already have it" (a 304) doesn't say whether "it" is the file or the
   // landing, which an asker that once kept the landing under this path would then keep for good.
-  const unconditional = new Request(request)
-  unconditional.headers.delete('If-None-Match')
-  unconditional.headers.delete('If-Modified-Since')
-  const file = await assets.fetch(unconditional)
-  const isLanding = (file.headers.get('Content-Type') ?? '').startsWith('text/html')
-  if (isLanding || !file.ok) {
+  const file = await assets.fetch(unconditional(request))
+  if (isLanding(file) || !file.ok) {
     return notFound(headers)
   }
   return withHeaders(file, headers)
+}
+
+function unconditional(request: Request): Request {
+  const copy = new Request(request)
+  copy.headers.delete('If-None-Match')
+  copy.headers.delete('If-Modified-Since')
+  return copy
+}
+
+function isLanding(response: Response): boolean {
+  return (response.headers.get('Content-Type') ?? '').startsWith('text/html')
 }
 
 function notFound(headers: Record<string, string>): Response {
@@ -72,9 +79,10 @@ async function answer(request: Request, assets: Assets, fetcher: typeof fetch): 
   }
   if (isWellKnown) return fileOrNotFound(request, assets, {})
   const file = await assets.fetch(request)
+  if (!FILE_NAME.test(url.pathname)) return file
   // Why: an agent or a crawler that asks for a file the site doesn't have (/llms-full.txt, /ai.json) must not take the
-  // landing for it. No page's address has an extension.
-  const isLanding = (file.headers.get('Content-Type') ?? '').startsWith('text/html')
-  if (isLanding && FILE_NAME.test(url.pathname)) return notFound({})
-  return file
+  // landing for it. No page's address has an extension. Why a 304 is asked again without conditions: it doesn't say
+  // whether it stands for the file or for the landing, which the site once answered under these paths.
+  const checked = file.status === 304 ? await assets.fetch(unconditional(request)) : file
+  return isLanding(checked) ? notFound({}) : file
 }
