@@ -113,6 +113,7 @@ button { font: inherit; color: inherit; cursor: pointer; }
 /* The legal and open source pages' entrance. */
 @keyframes slide-up { from { opacity: 0; transform: translateY(20px); } }
 .motion .animate-slide-up { animation: slide-up 0.8s ease-out backwards; }
+.motion .delay-100 { animation-delay: 0.1s; }
 .motion .animate-slide-up-initial { opacity: 0; }
 
 @media (prefers-reduced-motion: reduce) { html { scroll-behavior: auto; } }

@@ -96,8 +96,8 @@ function Platforms() {
             <div className="wrap">
                 <SectionHead kicker={platforms.kicker} title={platforms.title} lead={platforms.lead} />
                 <div className="platforms">
-                    {cards.map((card) => (
-                        <article className="platform" key={card.name} data-reveal>
+                    {cards.map((card, i) => (
+                        <article className="platform" key={i} data-reveal>
                             {card.icon}
                             <h3>{card.name}</h3>
                             <p>{card.body}</p>
@@ -166,7 +166,7 @@ export function Landing() {
                 <div className="wrap">
                     <SectionHead kicker={how.kicker} title={how.title} />
                     <ol className="steps">
-                        {how.steps.map((step) => <li key={step.title} data-reveal><h3>{step.title}</h3><p>{step.body}</p></li>)}
+                        {how.steps.map((step, i) => <li key={i} data-reveal><h3>{step.title}</h3><p>{step.body}</p></li>)}
                     </ol>
                 </div>
             </section>
@@ -180,7 +180,7 @@ export function Landing() {
                         <div>
                             <h2>{privacy.title}</h2>
                             <p>{privacy.lead}</p>
-                            <Link to={`/${i18n.language.split('-')[0]}/privacy`}>{privacy.link}</Link>
+                            <Link to={`/${i18n.language.split('-')[0]}/privacy`} onClick={() => window.scrollTo({ top: 0, behavior: 'instant' })}>{privacy.link}</Link>
                         </div>
                         <ul>{privacy.items.map((item) => <li key={item}><Check size={20} />{item}</li>)}</ul>
                     </div>
@@ -192,7 +192,7 @@ export function Landing() {
                     <SectionHead kicker={faq.kicker} title={faq.title} center />
                     <div className="faq">
                         {faq.items.map((item, i) => (
-                            <details key={item.q} data-reveal onToggle={(e) => { if (e.currentTarget.open) logEvent({ name: 'faq_open', params: { question: i + 1 } }); }}>
+                            <details key={i} data-reveal onToggle={(e) => { if (e.currentTarget.open) logEvent({ name: 'faq_open', params: { question: i + 1 } }); }}>
                                 <summary>{item.q}<ChevronDown size={20} /></summary>
                                 <p>{item.a}</p>
                             </details>

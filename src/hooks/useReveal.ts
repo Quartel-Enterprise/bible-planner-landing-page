@@ -3,7 +3,8 @@ import { useEffect, useRef } from 'react';
 /**
  * Adds .in to each [data-reveal] inside the returned ref as it scrolls into view, the ones that arrive together one
  * after another, and gives the cards the pointer's position for their light. Nothing waits for it without .motion
- * (index.html sets it unless the visitor asked for reduced motion).
+ * (index.html sets it unless the visitor asked for reduced motion). It looks for them once: key them by position, never by
+ * their words, or changing the language would put new ones on the page that stay hidden.
  */
 export function useReveal<T extends HTMLElement>() {
     const ref = useRef<T>(null);

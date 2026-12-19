@@ -93,7 +93,7 @@ export function Header({ theme, onThemeChange }: HeaderProps) {
     const changeLanguage = (language: string) => {
         logEvent({ name: 'language_change', params: { language } });
         i18n.changeLanguage(language);
-        navigate({ pathname: location.pathname.replace(/^\/[^/]+/, `/${language}`), search: location.search, hash: location.hash });
+        navigate({ pathname: location.pathname.replace(/^\/[^/]+/, `/${language}`), search: location.search });
     };
 
     const stores = [
@@ -110,7 +110,7 @@ export function Header({ theme, onThemeChange }: HeaderProps) {
                     className="logo" to={`/${lang}`}
                     onClick={() => {
                         logEvent({ name: 'logo_click', params: { target: 'text' } });
-                        window.scrollTo({ top: 0 });
+                        window.scrollTo({ top: 0, behavior: 'instant' });
                     }}
                 >
                     <img src="/icon.svg" alt="" width={32} height={32} />

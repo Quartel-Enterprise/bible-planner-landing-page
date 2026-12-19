@@ -14,7 +14,7 @@ export function Footer() {
     const { showInstagram } = useRemoteConfig();
     const { playStoreUrl, appStoreUrl, webAppUrl } = useStoreLinks();
     const lang = i18n.language.split('-')[0];
-    const toTop = () => window.scrollTo({ top: 0 });
+    const toTop = () => window.scrollTo({ top: 0, behavior: 'instant' });
     const external = { target: '_blank', rel: 'noopener noreferrer' };
 
     return (
