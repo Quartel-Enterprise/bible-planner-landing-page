@@ -26,7 +26,7 @@ A modern, multilingual landing page for the Bible Planner mobile application. Bu
 - **Vite** - Build tool and dev server
 
 ### Styling
-- **Vanilla CSS** - Pure CSS with CSS Variables
+- **Vanilla CSS** - Pure CSS with CSS Variables: the tokens in `src/index.css`, the landing in `src/styles/landing.css`
 - **CSS Animations** - Smooth fade-in and slide-up effects
 
 ### Internationalization
@@ -88,7 +88,21 @@ The language is automatically detected from the browser settings, but users can 
 The application supports both light and dark themes:
 
 - **Automatic Detection**: Respects user's system preference (`prefers-color-scheme`)
-- **Manual Toggle**: Users can switch themes using the sun/moon icon in the header
+- **Manual Choice**: Light, dark or system, in the header's theme menu, kept for the next visit
+
+## 📄 Landing page
+
+The landing (`src/landing/`) follows Blitz Split's site: a hero with a working phone, a bento of features with small
+demos, the steps, the platforms, Free and Pro, privacy and the FAQ.
+
+- **Words**: `src/landing/copy.ts`, one object per language with the same shape, so a missing translation fails the
+  build. They promise what the stores' listings do (`fastlane/metadata` in bible-planner-client): change them together.
+- **The phone** (`PhonePreview.tsx`) shows week 16 of the app's own plans; marking a day moves every number.
+- **Scripture** is quoted from public domain texts: the World English Bible, the Almeida of 1911 and the Reina-Valera of
+  1909, the last two with today's spelling.
+- **The narration** of the listening example (`src/assets/landing/narration-*.mp3`) was generated with ElevenLabs, with
+  each verse's start in `demos.tsx`. The Spanish copy says the app's own narration is coming: update it when it ships.
+- **Motion** hangs on `.motion`, which `index.html` sets unless the visitor asked for reduced motion.
 
 ## 📊 Analytics
 

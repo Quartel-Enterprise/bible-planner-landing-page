@@ -304,11 +304,9 @@ test("an episode that can't be read answers the landing's tags, never an error",
   await assertLandingTags(await handleEpisodeLink(request('/e/genesis/999', null), failing), portuguese)
 })
 
-test("the landing's description is the one the landing shows", () => {
-  const strings = readFileSync(new URL('../src/i18n.ts', import.meta.url), 'utf8')
-  for (const language of ['pt-BR', 'en', 'es'] as const) {
-    assert.ok(strings.includes(`"app_description": ${JSON.stringify(landingPreview(language).description)}`), language)
-  }
+test("index.html carries the landing's English description", () => {
+  const html = readFileSync(new URL('../index.html', import.meta.url), 'utf8')
+  assert.equal(/<meta name="description"\s+content="([^"]*)"/.exec(html)?.[1], landingPreview('en').description)
 })
 
 test("the landing's tags speak the language of the link", async () => {

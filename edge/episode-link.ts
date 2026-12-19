@@ -3,6 +3,8 @@
 // (media.bibleplanner.app), and a person's browser is redirected to the web app, where the episode plays.
 // The site's Pages Function runs it (edge/site.ts); see docs/episode-links.md.
 
+import { DESCRIPTIONS } from '../src/landing/descriptions.ts'
+
 export const SITE_ORIGIN = 'https://www.bibleplanner.app'
 export const WEB_APP_ORIGIN = 'https://web.bibleplanner.app'
 export const MEDIA_ORIGIN = 'https://media.bibleplanner.app'
@@ -56,12 +58,11 @@ const FALLBACK_CACHE = 'no-store'
 
 const LOCALES: Record<Language, string> = { 'pt-BR': 'pt_BR', en: 'en_US', es: 'es_ES' }
 
-// The landing's own words: index.html's title and src/i18n.ts's app_description (a test keeps them the same).
+// The landing's own words.
 const LANDING_DESCRIPTIONS: Record<Language, string> = {
-  'pt-BR':
-    'Leia a Bíblia inteira em 1 ano. Organize sua leitura, acompanhe seu progresso e mergulhe na Palavra com o companheiro definitivo.',
-  en: 'Read the entire Bible in 1 year. Organize your reading, track your progress, and dive deeper into the Word with the ultimate Bible companion.',
-  es: 'Lee toda la Biblia en 1 año. Organiza tu lectura, sigue tu progreso y profundiza en la Palabra con el compañero definitivo.',
+  'pt-BR': DESCRIPTIONS.pt,
+  en: DESCRIPTIONS.en,
+  es: DESCRIPTIONS.es,
 }
 const OPEN_LABELS: Record<Language, string> = {
   'pt-BR': 'Abrir no Bible Planner',

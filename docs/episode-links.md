@@ -91,7 +91,7 @@ curl -si https://www.bibleplanner.app/.well-known/apple-app-site-association
 [`edge/site.test.ts`](../edge/site.test.ts) (the Pages Function around it) with Node's own test runner. It needs
 Node 24 or newer, which runs TypeScript as is (an older one fails with `ERR_UNKNOWN_FILE_EXTENSION`). It covers who
 is a crawler, the tags built from a fixture of the share JSON, the landing's tags when it can't be read (and that
-their description is still `src/i18n.ts`'s), and which paths and parameters reach the redirect. The `build` workflow
+their description is still `src/landing/descriptions.ts`'s), and which paths and parameters reach the redirect. The `build` workflow
 runs it.
 
 To see what a deployment answers:

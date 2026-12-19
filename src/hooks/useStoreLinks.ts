@@ -2,6 +2,8 @@ import { useTranslation } from 'react-i18next';
 import { useMemo } from 'react';
 import { withInstallReferrer } from '../openaiAds';
 
+const WEB_APP_URL = 'https://web.bibleplanner.app';
+
 export const useStoreLinks = () => {
     const { i18n } = useTranslation();
 
@@ -32,5 +34,5 @@ export const useStoreLinks = () => {
         }
     }, [i18n.language]);
 
-    return { playStoreUrl, appStoreUrl };
+    return { playStoreUrl, appStoreUrl, webAppUrl: WEB_APP_URL };
 };

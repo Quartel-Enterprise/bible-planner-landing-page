@@ -3,32 +3,33 @@
 
 <head>
   <meta charset="UTF-8" />
-  <link rel="icon" type="image/png" href="/logo.png" />
-  <link rel="preconnect" href="https://img.youtube.com" />
+  <link rel="icon" type="image/svg+xml" href="/icon.svg" />
+  <link rel="alternate icon" type="image/png" href="/logo.png" />
   <meta name="viewport" content="width=device-width, initial-scale=1.0" />
-  <meta name="description"
-    content="Read the entire Bible in 1 year. Organize your reading, track your progress, and dive deeper into the Word with the ultimate Bible companion." />
+  <meta name="description" content="Read the whole Bible in one year: the plan, the Bible text, the study and episodes about every book, in one app. Free on Android, iPhone, iPad, Mac and the web." />
   <meta http-equiv="Content-Security-Policy"
-    content="default-src 'self' https:; script-src 'self' 'unsafe-inline' 'unsafe-eval' https://www.youtube.com https://s.ytimg.com https://www.googletagmanager.com https://connect.facebook.net https://bzrcdn.openai.com; style-src 'self' 'unsafe-inline'; font-src 'self' data: https:; img-src 'self' data: https:; frame-src 'self' https://www.youtube.com https://www.youtube-nocookie.com;">
-  <title>Bible Planner</title>
-  <link rel="preload" as="image" href="/thumbnails/u01hLh5iYiI.webp" fetchpriority="high" />
+    content="default-src 'self' https:; script-src 'self' 'unsafe-inline' 'unsafe-eval' https://www.googletagmanager.com https://connect.facebook.net https://bzrcdn.openai.com; style-src 'self' 'unsafe-inline'; font-src 'self' data: https:; img-src 'self' data: https:;">
+  <title>Bible Planner · The whole Bible, one day at a time</title>
+  <meta property="og:title" content="Bible Planner" />
+  <meta property="og:description" content="The whole Bible, one day at a time." />
+  <meta property="og:type" content="website" />
+  <meta property="og:image" content="https://www.bibleplanner.app/logo.png" />
+  <meta name="twitter:card" content="summary" />
+  <script>
+    // Before the first paint: the theme picked (src/hooks/useTheme.ts keeps it), or the system's, and .motion, which
+    // every entrance hangs on, unless the visitor asked for reduced motion.
+    (function (root) {
+      var theme = null;
+      try { theme = localStorage.getItem('theme'); } catch (e) { /* storage blocked: follow the system */ }
+      if (theme !== 'light' && theme !== 'dark') theme = matchMedia('(prefers-color-scheme: dark)').matches ? 'dark' : 'light';
+      root.setAttribute('data-theme', theme);
+      if (!matchMedia('(prefers-reduced-motion: reduce)').matches) root.classList.add('motion');
+    })(document.documentElement);
+  </script>
   <style>
-    /* Critical CSS for immediate visual feedback (Background color) */
-    :root {
-      /* Light Theme Variables */
-      --color-bg: #FAF8FF;
-      --color-primary: #4C5C92;
-    }
-
-    [data-theme='dark'] {
-      --color-bg: #121318;
-      --color-primary: #B6C4FF;
-    }
-
-    body {
-      background-color: var(--color-bg);
-      margin: 0;
-    }
+    /* The page's background before the bundle brings src/index.css. */
+    body { margin: 0; background: #fafafa; }
+    [data-theme='dark'] body { background: #09090b; }
   </style>
   <!-- Meta Pixel Code -->
   <script>

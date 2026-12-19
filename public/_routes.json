@@ -1,5 +1,5 @@
 {
   "version": 1,
   "include": ["/*"],
-  "exclude": ["/assets/*", "/thumbnails/*", "/logo.png", "/vite.svg", "/robots.txt", "/app-ads.txt"]
+  "exclude": ["/assets/*", "/logo.png", "/icon.svg", "/robots.txt", "/app-ads.txt"]
 }
