@@ -17,6 +17,13 @@ export type Copies = Record<(typeof LANGUAGES)[number][0], LandingCopy>
 const bullets = (items: string[]) => items.map((item) => `- ${item}`).join('\n')
 const explained = (items: { title: string; body: string }[]) => bullets(items.map(({ title, body }) => `**${title}**: ${body}`))
 
+const waysIn = ({ platforms }: LandingCopy) => bullets([
+  `[${platforms.onPlay}](${PLAY_STORE}): ${platforms.android}`,
+  `[${platforms.onAppStore}](${APP_STORE}): ${platforms.iosName}. ${platforms.ios}`,
+  `[${platforms.onAppStore} (Mac)](${APP_STORE}): ${platforms.mac}`,
+  `[${platforms.onWeb}](${WEB_APP}): ${platforms.web}`,
+])
+
 /** The landing in one language, as Markdown. */
 export function landingMarkdown(copy: LandingCopy): string {
   const { hero, features, how, platforms, pricing, privacy, faq } = copy
@@ -30,12 +37,7 @@ export function landingMarkdown(copy: LandingCopy): string {
     `## ${how.title}`,
     how.steps.map(({ title, body }, i) => `${i + 1}. **${title}**: ${body}`).join('\n'),
     `## ${platforms.title}`,
-    bullets([
-      `[${platforms.onPlay}](${PLAY_STORE}): ${platforms.android}`,
-      `[${platforms.onAppStore}](${APP_STORE}): ${platforms.iosName}. ${platforms.ios}`,
-      `[${platforms.onAppStore} (Mac)](${APP_STORE}): ${platforms.mac}`,
-      `[${platforms.onWeb}](${WEB_APP}): ${platforms.web}`,
-    ]),
+    waysIn(copy),
     `## ${pricing.title}`,
     pricing.lead,
     `### ${pricing.freeName}`,
@@ -58,11 +60,7 @@ export function llmsTxt({ en }: Copies): string {
     en.hero.lead,
     bullets([...en.pricing.free.map((item) => `Free: ${item}`), ...en.pricing.pro.map((item) => `Pro: ${item}`)]),
     '## Get the app',
-    bullets([
-      `[Web app](${WEB_APP}): ${en.platforms.web}`,
-      `[Google Play](${PLAY_STORE}): ${en.platforms.android}`,
-      `[App Store](${APP_STORE}): For iPhone, iPad and Mac.`,
-    ]),
+    waysIn(en),
     '## About the app',
     bullets(LANGUAGES.map(([code, name]) => `[${name}](${ORIGIN}/${code}.md): features, reading plans, platforms, Free and Pro, privacy and questions`)),
     '## Optional',

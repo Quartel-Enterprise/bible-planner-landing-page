@@ -1,7 +1,7 @@
 // The landing's words, one object per language of the same shape, so a missing translation fails the build.
 // What they promise is what the stores' listings do (fastlane/metadata in bible-planner-client): change them together.
 import { useTranslation } from 'react-i18next';
-import { DESCRIPTIONS } from './descriptions';
+import { DESCRIPTIONS } from './descriptions.ts';
 
 export type BookCode = '1KI' | '1SA' | '2SA' | 'PSA';
 export type HighlightColor = 'yellow' | 'green' | 'blue' | 'pink';

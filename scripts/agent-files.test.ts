@@ -1,20 +1,11 @@
 import assert from 'node:assert/strict'
 import { existsSync, readFileSync } from 'node:fs'
-import { before, test } from 'node:test'
-import { createServer } from 'vite'
-import type { LandingCopy } from '../src/landing/copy.ts'
+import { test } from 'node:test'
+import { COPY, type LandingCopy } from '../src/landing/copy.ts'
 import { agentFiles, noscript, ORIGIN, type Copies } from './agent-files.ts'
 
-let copies: Copies
-let files: Record<string, string>
-
-before(async () => {
-  // Vite reads copy.ts: Node alone doesn't find its imports, which have no extension.
-  const server = await createServer({ configFile: false, server: { middlewareMode: true }, appType: 'custom', logLevel: 'error' })
-  copies = (await server.ssrLoadModule('/src/landing/copy.ts')).COPY as Copies
-  await server.close()
-  files = agentFiles(copies)
-})
+const copies: Copies = COPY
+const files = agentFiles(copies)
 
 test('llms.txt has the shape llmstxt.org asks for', () => {
   const lines = files['llms.txt'].split('\n')
@@ -47,6 +38,11 @@ test('the sitemap has every page in every language, and robots.txt names it', ()
     for (const page of ['', '/privacy', '/terms', '/open-source']) assert.ok(files['sitemap.xml'].includes(`<loc>${ORIGIN}/${code}${page}</loc>`))
   }
   assert.ok(readFileSync('public/robots.txt', 'utf8').includes(`Sitemap: ${ORIGIN}/sitemap.xml`))
+})
+
+test('index.html links to each language’s Markdown', () => {
+  const html = readFileSync('index.html', 'utf8')
+  for (const code of Object.keys(copies)) assert.ok(html.includes(`type="text/markdown" hreflang="${code}" href="/${code}.md"`), code)
 })
 
 test('index.html has the place the <noscript> goes in', () => {

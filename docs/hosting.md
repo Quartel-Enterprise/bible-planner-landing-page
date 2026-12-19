@@ -7,7 +7,7 @@ The site is the Cloudflare Pages project `bible-planner-landing`, in the same Cl
   files (`robots.txt`, `app-ads.txt`, the pictures, `/.well-known/`) and the release-notes feeds.
 - **A Pages Function** ([`functions/_middleware.ts`](../functions/_middleware.ts), whose logic is
   [`edge/site.ts`](../edge/site.ts)) answers every path but the ones that are only ever files: `/assets/*`,
-  `logo.png`, `icon.svg`, `robots.txt`, `app-ads.txt`, `llms.txt` and `sitemap.xml`
+  `logo.png`, `icon.svg`, `robots.txt` and `app-ads.txt`
   ([`public/_routes.json`](../public/_routes.json)). A visit to the landing is then one call of the function.
 - [`wrangler.jsonc`](../wrangler.jsonc) names the project and its folder, for `wrangler pages dev`.
 
@@ -21,7 +21,7 @@ In this order:
 | `/e/<book>/<number>` | An episode's share link: a crawler's preview or a person's redirect ([Episode share links](episode-links.md)) |
 | `/release-notes/*` | The feed, with `Access-Control-Allow-Origin: *`, or a `404` for a language with none ([Release notes](release-notes.md)) |
 | `/.well-known/*` | The file (`apple-app-site-association` as `application/json`), or a `404` |
-| A `.txt`, `.md`, `.xml`, `.json` or `.webmanifest` the site doesn't have | `404`, so that an agent or a crawler doesn't take the landing for it |
+| A file the site doesn't have (a path with any extension but `.html`) | `404`, so that an agent or a crawler doesn't take the landing for it |
 | Any other path | Its file, or the landing for a path with none, which the site's router then reads (Pages does that for a site with no `404.html`) |
 
 The apex answers the feeds itself rather than redirecting them: the apps ask for
@@ -40,7 +40,7 @@ one. The build writes these for them, from the landing's own words (`src/landing
 
 - `/llms.txt`: what the app is and where to go next, as [llmstxt.org](https://llmstxt.org) describes. Lighthouse's
   agentic browsing checks read it.
-- `/en.md`, `/pt.md` and `/es.md`: the landing as Markdown.
+- `/en.md`, `/pt.md` and `/es.md`: the landing as Markdown, which the head of `index.html` links to.
 - `/sitemap.xml`: every page in every language. `robots.txt` names it.
 - The `<noscript>` of `index.html`, with links to all of it.
 

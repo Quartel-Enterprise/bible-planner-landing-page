@@ -11,8 +11,8 @@ const SITE_HOSTS = [APEX_HOST, new URL(SITE_ORIGIN).hostname]
 // The folders whose files something other than a browser asks for by name: see fileOrNotFound.
 const WELL_KNOWN = '/.well-known/'
 const RELEASE_NOTES = '/release-notes/'
-// A file programs ask for by name, at the root or not. Not .html: /index.html is the landing.
-const FILE_NAME = /\.(txt|md|xml|json|webmanifest)$/i
+// A file, at the root or not: no page's address has an extension. Not .html: /index.html is the landing.
+const FILE_NAME = /\.(?!html$)[a-z0-9]+$/i
 // Why: the file has no extension to tell its type by, and Apple reads it only as JSON.
 const APPLE_APP_SITE_ASSOCIATION = '/.well-known/apple-app-site-association'
 
@@ -81,7 +81,7 @@ async function answer(request: Request, assets: Assets, fetcher: typeof fetch): 
   const file = await assets.fetch(request)
   if (!FILE_NAME.test(url.pathname)) return file
   // Why: an agent or a crawler that asks for a file the site doesn't have (/llms-full.txt, /ai.json) must not take the
-  // landing for it. No page's address has an extension. Why a 304 is asked again without conditions: it doesn't say
+  // landing for it. Why a 304 is asked again without conditions: it doesn't say
   // whether it stands for the file or for the landing, which the site once answered under these paths.
   const checked = file.status === 304 ? await assets.fetch(unconditional(request)) : file
   return isLanding(checked) ? notFound({}) : file

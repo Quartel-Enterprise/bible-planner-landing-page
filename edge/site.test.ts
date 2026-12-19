@@ -145,7 +145,7 @@ test("the asker's conditions don't reach the files of those folders", async () =
 })
 
 test('a file asked for by name that the site does not have is a 404 anywhere', async () => {
-  for (const path of ['/llms-full.txt', '/pt/llms.txt', '/ai.json', '/fr.md']) {
+  for (const path of ['/llms-full.txt', '/pt/llms.txt', '/ai.json', '/fr.md', '/openapi.yaml', '/favicon.ico']) {
     const response = await answer(path)
     assert.equal(response.status, 404, path)
     assert.equal(await response.text(), 'Not found\n')
@@ -157,4 +157,5 @@ test('every other path is the site’s own file, or the landing', async () => {
   assert.equal(await robots.text(), 'User-agent: *')
   assert.equal(robots.headers.get('Access-Control-Allow-Origin'), null)
   assert.equal(await (await answer('/pt/terms')).text(), LANDING)
+  assert.equal(await (await answer('/index.html')).text(), LANDING)
 })
