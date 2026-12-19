@@ -39,7 +39,7 @@
       ]
     },
     {
-      "text": "Ao criar uma cor de marcação personalizada, agora dá para digitar o código hex ou RGB. A cor guardada é a mais próxima que continua legível atrás do texto do versículo.",
+      "text": "Ao criar uma cor de destaque personalizada, agora dá para digitar o código hex ou RGB. A cor guardada é a mais próxima que continua legível atrás do texto do versículo.",
       "platforms": [
         "android"
       ]
@@ -47,20 +47,7 @@
     {
       "text": "As cores de destaque personalizadas (Pro) agora têm um quadro de saturação e brilho, junto da barra de matiz e do código da cor.",
       "platforms": [
-        "ios",
-        "mac"
-      ]
-    },
-    {
-      "text": "As cores de destaque personalizadas (Pro) agora têm um quadro de saturação e brilho, junto da barra de matiz e do código da cor.",
-      "platforms": [
-        "web"
-      ]
-    },
-    {
-      "text": "As cores de destaque personalizadas (Pro) agora têm um quadro de saturação e brilho, junto da barra de matiz e do código da cor.",
-      "platforms": [
-        "android"
+        "all"
       ]
     },
     {
@@ -141,7 +128,7 @@
       ]
     },
     {
-      "text": "Ao criar uma cor de marcação personalizada, agora dá para digitar o código hex ou RGB. A cor guardada é a mais próxima que continua legível atrás do texto do versículo.",
+      "text": "Ao criar uma cor de destaque personalizada, agora dá para digitar o código hex ou RGB. A cor guardada é a mais próxima que continua legível atrás do texto do versículo.",
       "platforms": [
         "web"
       ]
@@ -218,7 +205,7 @@
     {
       "text": "Detalhes da conta agora mostra sua foto, seu nome e seu e-mail no topo.",
       "platforms": [
-        "android"
+        "all"
       ]
     },
     {
@@ -236,20 +223,7 @@
     {
       "text": "Nas respostas do Assistente, as palavras citadas da Bíblia agora aparecem em uma fonte com serifa, que as destaca do resto da resposta.",
       "platforms": [
-        "ios",
-        "mac"
-      ]
-    },
-    {
-      "text": "Nas respostas do Assistente, as palavras citadas da Bíblia agora aparecem em uma fonte com serifa, que as destaca do resto da resposta.",
-      "platforms": [
-        "web"
-      ]
-    },
-    {
-      "text": "Nas respostas do Assistente, as palavras citadas da Bíblia agora aparecem em uma fonte com serifa, que as destaca do resto da resposta.",
-      "platforms": [
-        "android"
+        "all"
       ]
     },
     {
@@ -291,7 +265,7 @@
       ]
     },
     {
-      "text": "A busca de Episódios funciona como a de Livros: digite ou fale uma passagem como “Gênesis 3” para achar o episódio sobre ela, e um livro escrito errado ainda encontra a série.",
+      "text": "A busca de Episódios funciona como a de Livros: digite ou fale uma passagem como \"Gênesis 3\" para achar o episódio sobre ela, e um livro escrito errado ainda encontra a série.",
       "platforms": [
         "all"
       ]
@@ -676,13 +650,6 @@
       ]
     },
     {
-      "text": "Detalhes da conta agora mostra sua foto, seu nome e seu e-mail no topo.",
-      "platforms": [
-        "ios",
-        "mac"
-      ]
-    },
-    {
       "text": "Em telas largas, Marcações agora mostra os filtros em uma coluna ao lado da lista, com quantas passagens cada tipo, cor, período e livro tem.",
       "platforms": [
         "ios",
@@ -730,7 +697,7 @@
       ]
     },
     {
-      "text": "No dia de leitura, Marcar como lido agora fica na barra de ferramentas da janela, ao lado de Pergunte à IA.",
+      "text": "No dia de leitura, Marcar como lido e Pergunte à IA agora ficam na barra de ferramentas da janela.",
       "platforms": [
         "mac"
       ]
@@ -823,12 +790,6 @@
     },
     {
       "text": "Os diálogos agora trazem o título em cima e o botão de fechar embaixo, e os botões de login seguem o visual de cada provedor.",
-      "platforms": [
-        "web"
-      ]
-    },
-    {
-      "text": "Detalhes da conta agora mostra sua foto, seu nome e seu e-mail no topo.",
       "platforms": [
         "web"
       ]

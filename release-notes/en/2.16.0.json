@@ -47,20 +47,7 @@
     {
       "text": "Custom highlight colors (Pro) now have a saturation and brightness square, next to the hue bar and the color code.",
       "platforms": [
-        "ios",
-        "mac"
-      ]
-    },
-    {
-      "text": "Custom highlight colors (Pro) now have a saturation and brightness square, next to the hue bar and the color code.",
-      "platforms": [
-        "web"
-      ]
-    },
-    {
-      "text": "Custom highlight colors (Pro) now have a saturation and brightness square, next to the hue bar and the color code.",
-      "platforms": [
-        "android"
+        "all"
       ]
     },
     {
@@ -218,7 +205,7 @@
     {
       "text": "Account details now shows your photo, name and e-mail at the top.",
       "platforms": [
-        "android"
+        "all"
       ]
     },
     {
@@ -236,20 +223,7 @@
     {
       "text": "In the Assistant's answers, the words quoted from the Bible now appear in a serif font that sets them apart from the rest of the answer.",
       "platforms": [
-        "ios",
-        "mac"
-      ]
-    },
-    {
-      "text": "In the Assistant's answers, the words quoted from the Bible now appear in a serif font that sets them apart from the rest of the answer.",
-      "platforms": [
-        "web"
-      ]
-    },
-    {
-      "text": "In the Assistant's answers, the words quoted from the Bible now appear in a serif font that sets them apart from the rest of the answer.",
-      "platforms": [
-        "android"
+        "all"
       ]
     },
     {
@@ -291,7 +265,7 @@
       ]
     },
     {
-      "text": "Episodes search works like the Books search: type or say a passage like “Genesis 3” to find the episode about it, and a misspelled book still finds its series.",
+      "text": "Episodes search works like the Books search: type or say a passage like \"Genesis 3\" to find the episode about it, and a misspelled book still finds its series.",
       "platforms": [
         "all"
       ]
@@ -676,13 +650,6 @@
       ]
     },
     {
-      "text": "Account details now shows your photo, name and e-mail at the top.",
-      "platforms": [
-        "ios",
-        "mac"
-      ]
-    },
-    {
       "text": "On a wide screen, Annotations now shows its filters in a column beside the list, with how many passages each type, color, period and book has.",
       "platforms": [
         "ios",
@@ -823,12 +790,6 @@
     },
     {
       "text": "Dialogs now carry their title on top and Done at the bottom, and the login buttons follow each provider's own look.",
-      "platforms": [
-        "web"
-      ]
-    },
-    {
-      "text": "Account details now shows your photo, name and e-mail at the top.",
       "platforms": [
         "web"
       ]

@@ -47,20 +47,7 @@
     {
       "text": "Los colores de resaltado personalizados (Pro) ahora tienen un cuadro de saturación y brillo, junto a la barra de matiz y el código del color.",
       "platforms": [
-        "ios",
-        "mac"
-      ]
-    },
-    {
-      "text": "Los colores de resaltado personalizados (Pro) ahora tienen un cuadro de saturación y brillo, junto a la barra de tono y el código del color.",
-      "platforms": [
-        "web"
-      ]
-    },
-    {
-      "text": "Los colores de resaltado personalizados (Pro) ahora tienen un cuadro de saturación y brillo, junto a la barra de matiz y el código del color.",
-      "platforms": [
-        "android"
+        "all"
       ]
     },
     {
@@ -96,7 +83,7 @@
       ]
     },
     {
-      "text": "La regla de lectura llegó a la web: actívala en Apariencia de la lectura o en Más opciones. Con el ratón la banda sigue el puntero, las flechas la mueven una línea y Esc la apaga.",
+      "text": "La regla de lectura llegó a la web: actívala en Apariencia de la lectura o en Más opciones. Con el mouse la banda sigue el puntero, las flechas la mueven una línea y Esc la apaga.",
       "platforms": [
         "web"
       ]
@@ -218,7 +205,7 @@
     {
       "text": "Detalles de la cuenta ahora muestra tu foto, tu nombre y tu correo en la parte superior.",
       "platforms": [
-        "android"
+        "all"
       ]
     },
     {
@@ -236,20 +223,7 @@
     {
       "text": "En las respuestas del Asistente, las palabras citadas de la Biblia ahora aparecen en una fuente con serifa, que las distingue del resto de la respuesta.",
       "platforms": [
-        "ios",
-        "mac"
-      ]
-    },
-    {
-      "text": "En las respuestas del Asistente, las palabras citadas de la Biblia ahora aparecen en una fuente con serifa, que las distingue del resto de la respuesta.",
-      "platforms": [
-        "web"
-      ]
-    },
-    {
-      "text": "En las respuestas del Asistente, las palabras citadas de la Biblia ahora aparecen en una fuente con serifa, que las distingue del resto de la respuesta.",
-      "platforms": [
-        "android"
+        "all"
       ]
     },
     {
@@ -291,7 +265,7 @@
       ]
     },
     {
-      "text": "La búsqueda de Episodios funciona como la de Libros: escribe o di un pasaje como “Génesis 3” para encontrar el episodio sobre él, y un libro mal escrito igual encuentra su serie.",
+      "text": "La búsqueda de Episodios funciona como la de Libros: escribe o di un pasaje como \"Génesis 3\" para encontrar el episodio sobre él, y un libro mal escrito igual encuentra su serie.",
       "platforms": [
         "all"
       ]
@@ -318,7 +292,7 @@
       ]
     },
     {
-      "text": "Seguir solo con el siguiente capítulo ahora es tu elección también en la lectura de hoy: desactívalo en el reproductor y la escucha se detiene al final de cada capítulo.",
+      "text": "Pasar automáticamente al siguiente capítulo ahora es tu elección también en la lectura de hoy: desactívalo en el reproductor y la escucha se detiene al final de cada capítulo.",
       "platforms": [
         "android",
         "ios",
@@ -676,13 +650,6 @@
       ]
     },
     {
-      "text": "Detalles de la cuenta ahora muestra tu foto, tu nombre y tu correo en la parte superior.",
-      "platforms": [
-        "ios",
-        "mac"
-      ]
-    },
-    {
       "text": "En pantallas anchas, Anotaciones ahora muestra los filtros en una columna junto a la lista, con cuántos pasajes tiene cada tipo, color, período y libro.",
       "platforms": [
         "ios",
@@ -730,7 +697,7 @@
       ]
     },
     {
-      "text": "En el día de lectura, Marcar como leído ahora está en la barra de herramientas de la ventana, junto a Pregúntale a la IA.",
+      "text": "En el día de lectura, Marcar como leído y Pregúntale a la IA ahora están en la barra de herramientas de la ventana.",
       "platforms": [
         "mac"
       ]
@@ -797,7 +764,7 @@
       ]
     },
     {
-      "text": "Anotaciones, las notas de la versión y la tarjeta de versículo tienen un aspecto más tranquilo: los colores de los destacados son los únicos colores fuertes en tus anotaciones, y cada pantalla tiene un solo botón principal.",
+      "text": "Anotaciones, las notas de la versión y la tarjeta de versículo tienen un aspecto más tranquilo: los colores de los resaltados son los únicos colores fuertes en tus anotaciones, y cada pantalla tiene un solo botón principal.",
       "platforms": [
         "ios",
         "mac"
@@ -823,12 +790,6 @@
     },
     {
       "text": "Los diálogos ahora llevan el título arriba y el botón para cerrar abajo, y los botones de inicio de sesión siguen el estilo de cada proveedor.",
-      "platforms": [
-        "web"
-      ]
-    },
-    {
-      "text": "Detalles de la cuenta ahora muestra tu foto, tu nombre y tu correo en la parte superior.",
       "platforms": [
         "web"
       ]
