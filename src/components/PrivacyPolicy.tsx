@@ -455,7 +455,7 @@ export function PrivacyPolicy() {
             sections: [
                 {
                     title: "1. Introducción",
-                    content: "¡Bienvenido a Bible Planner! Esta Política de Privacidad explica cómo recopilamos, usamos, almacenamos y protegemos su información cuando utiliza nuestra aplicación (disponible en Android, iOS, macOS y Web) y nuestro sitio web. Bible Planner es desarrollado por PI Software LTDA (\"nosotros\"). Al usar la App, usted acepta la recopilación y el uso de información de acuerdo con esta Política."
+                    content: "¡Bienvenido a Bible Planner! Esta Política de Privacidad explica cómo recopilamos, usamos, almacenamos y protegemos tu información cuando utilizas nuestra aplicación (disponible en Android, iOS, macOS y Web) y nuestro sitio web. Bible Planner es desarrollado por PI Software LTDA (\"nosotros\"). Al usar la App, aceptas la recopilación y el uso de información de acuerdo con esta Política."
                 },
                 {
                     title: "2. Información que Recopilamos",

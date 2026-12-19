@@ -837,9 +837,11 @@ export function TermsOfService() {
                                 <h3 style={{ fontSize: '1.2rem', marginBottom: '0.75rem', color: 'var(--color-text)', fontWeight: 600 }}>
                                     {subsection.title}
                                 </h3>
-                                <p style={{ lineHeight: 1.8, color: 'var(--color-text-secondary)', marginBottom: ('list' in subsection && subsection.list) ? '0.75rem' : 0 }}>
-                                    {subsection.content}
-                                </p>
+                                {subsection.content && (
+                                    <p style={{ lineHeight: 1.8, color: 'var(--color-text-secondary)', marginBottom: ('list' in subsection && subsection.list) ? '0.75rem' : 0 }}>
+                                        {subsection.content}
+                                    </p>
+                                )}
                                 {'list' in subsection && subsection.list && (
                                     <ul style={{ lineHeight: 1.8, color: 'var(--color-text-secondary)', paddingLeft: '1.5rem' }}>
                                         {subsection.list.map((item: string, i: number) => (
