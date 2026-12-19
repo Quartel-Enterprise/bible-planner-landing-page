@@ -1,672 +1,175 @@
-import { useState, useRef, useEffect, useCallback } from 'react';
+import { useCallback, useEffect, useRef, useState, type ReactNode } from 'react';
+import { ChevronDown, Globe, Languages, Monitor, Moon, Sun } from 'lucide-react';
 import { useTranslation } from 'react-i18next';
-import { useNavigate, useLocation } from 'react-router-dom';
-import { Moon, Sun, Globe, Menu, X, Download } from 'lucide-react';
-import { InstagramIcon, GooglePlayIcon, AppleIcon, GithubIcon } from './Icons';
-import { useStoreLinks } from '../hooks/useStoreLinks';
+import { Link, useLocation, useNavigate } from 'react-router-dom';
+import { logEvent } from '../analytics';
 import { useDeviceDetection } from '../hooks/useDeviceDetection';
 import { useDownloadConfirmation } from '../hooks/useDownloadConfirmation';
-import { useRemoteConfig } from '../hooks/useRemoteConfig';
-import { logEvent } from '../analytics';
+import { useStoreLinks } from '../hooks/useStoreLinks';
+import type { ThemePreference } from '../hooks/useTheme';
+import { useLandingCopy } from '../landing/copy';
+import { AppleIcon, GooglePlayIcon } from './Icons';
 
 interface HeaderProps {
-    theme: 'light' | 'dark';
-    toggleTheme: () => void;
-    onNavigate: (page: 'home' | 'privacy' | 'open-source') => void;
+    theme: ThemePreference;
+    onThemeChange: (theme: ThemePreference) => void;
 }
 
-const useMenuCloseOnBack = (
-    isOpen: boolean,
-    closeMenu: () => void,
-    menuId: string,
-    dismissMethodRef: React.MutableRefObject<'back_button' | 'toggle_button' | 'click_outside' | 'navigation' | 'close_icon'>
-) => {
-    useEffect(() => {
-        if (isOpen) {
-            window.history.pushState({ [`${menuId}Open`]: true }, '', window.location.href);
+type DismissMethod = 'toggle_button' | 'click_outside' | 'escape' | 'navigation';
 
-            const handlePopState = () => {
-                const method = dismissMethodRef.current || 'back_button';
-                if (method === 'back_button') {
-                    // Only log if it's an actual back button press (implied)
-                }
-                closeMenu();
-                // Reset is up to the closer usually, but for mobile menu specifics:
-                if (menuId === 'mobile_menu') {
-                    logEvent({ name: 'menu_dismiss', params: { menu_id: 'mobile_menu', method } });
-                    dismissMethodRef.current = 'back_button';
-                }
-            };
+const LANGUAGES = [['en', 'English'], ['pt', 'Português'], ['es', 'Español']] as const;
+const THEMES = [['light', Sun], ['dark', Moon], ['system', Monitor]] as const;
 
-            window.addEventListener('popstate', handlePopState);
-            return () => window.removeEventListener('popstate', handlePopState);
-        }
-    }, [isOpen, closeMenu, menuId, dismissMethodRef]);
-};
+/** A button and the list it opens, closed by a click outside, Escape or a choice. */
+function Menu({ id, label, buttonClass, button, children }: { id: string; label: string; buttonClass: string; button: ReactNode; children: ReactNode }) {
+    const [open, setOpen] = useState(false);
+    const ref = useRef<HTMLDivElement>(null);
+    const buttonRef = useRef<HTMLButtonElement>(null);
 
-export function Header({ theme, toggleTheme, onNavigate }: HeaderProps) {
-    const { t, i18n } = useTranslation();
-    const navigate = useNavigate();
-    const location = useLocation();
-
-    const { isApple, isIos, isAndroid } = useDeviceDetection();
-    const isAppleDevice = isApple;
-
-    const { showInstagram } = useRemoteConfig();
-
-    const { handleDownload, DownloadConfirmationModal } = useDownloadConfirmation();
-
-    const [isLanguageMenuOpen, setIsLanguageMenuOpen] = useState(false);
-    const [isMobileMenuOpen, setIsMobileMenuOpen] = useState(false);
-    const [isDownloadMenuOpen, setIsDownloadMenuOpen] = useState(false);
-    const [isDownloadMenuClosing, setIsDownloadMenuClosing] = useState(false);
-    const [isLanguageMenuClosing, setIsLanguageMenuClosing] = useState(false);
-    const menuRef = useRef<HTMLDivElement>(null);
-    const mobileMenuRef = useRef<HTMLDivElement>(null);
-    const mobileTriggerRef = useRef<HTMLButtonElement>(null);
-    const downloadMenuRef = useRef<HTMLDivElement>(null);
-    const dismissMethodRef = useRef<'back_button' | 'toggle_button' | 'click_outside' | 'navigation' | 'close_icon'>('back_button');
-
-    const toggleMobileMenu = () => {
-        if (isMobileMenuOpen) {
-            dismissMethodRef.current = 'close_icon';
-            window.history.back();
-        } else {
-            dismissMethodRef.current = 'back_button'; // Reset default
-            setIsMobileMenuOpen(true);
-        }
-    };
-
-    const closeMobileMenu = useCallback(() => {
-        if (isMobileMenuOpen) {
-            dismissMethodRef.current = 'click_outside';
-            window.history.back();
-        }
-    }, [isMobileMenuOpen]);
-
-    const closeDownloadMenu = useCallback(() => {
-        logEvent({ name: 'menu_dismiss', params: { menu_id: 'download_menu', method: dismissMethodRef.current } });
-        setIsDownloadMenuClosing(true);
-        setTimeout(() => {
-            setIsDownloadMenuOpen(false);
-            setIsDownloadMenuClosing(false);
-            dismissMethodRef.current = 'back_button'; // Reset
-        }, 200); // Match animation duration
-    }, []);
-
-    const closeLanguageMenu = useCallback(() => {
-        logEvent({ name: 'menu_dismiss', params: { menu_id: 'language_menu', method: dismissMethodRef.current } });
-        setIsLanguageMenuClosing(true);
-        setTimeout(() => {
-            setIsLanguageMenuOpen(false);
-            setIsLanguageMenuClosing(false);
-            dismissMethodRef.current = 'back_button'; // Reset
-        }, 200); // Match animation duration
-    }, []);
+    const close = useCallback((method: DismissMethod) => {
+        setOpen(false);
+        logEvent({ name: 'menu_dismiss', params: { menu_id: id, method } });
+    }, [id]);
 
     useEffect(() => {
-        function handleClickOutside(event: MouseEvent) {
-            const target = event.target as Node;
-
-            if (menuRef.current && !menuRef.current.contains(target)) {
-                if (isLanguageMenuOpen && !isLanguageMenuClosing) {
-                    dismissMethodRef.current = 'click_outside';
-                    window.history.back();
-                }
-            }
-
-            if (downloadMenuRef.current && !downloadMenuRef.current.contains(target)) {
-                if (isDownloadMenuOpen && !isDownloadMenuClosing) {
-                    dismissMethodRef.current = 'click_outside';
-                    window.history.back();
-                }
-            }
-
-            if (isMobileMenuOpen &&
-                mobileMenuRef.current &&
-                !mobileMenuRef.current.contains(target) &&
-                mobileTriggerRef.current &&
-                !mobileTriggerRef.current.contains(target)) {
-                closeMobileMenu();
-            }
-        }
-        document.addEventListener("mousedown", handleClickOutside);
-        return () => {
-            document.removeEventListener("mousedown", handleClickOutside);
+        if (!open) return;
+        const onPointerDown = (event: PointerEvent) => {
+            if (!ref.current?.contains(event.target as Node)) close('click_outside');
         };
-    }, [menuRef, isMobileMenuOpen, isDownloadMenuOpen, isDownloadMenuClosing, isLanguageMenuOpen, isLanguageMenuClosing, closeMobileMenu, closeDownloadMenu, closeLanguageMenu]);
-
-    // Removed useEffect that triggered on location change to avoid cascading renders
-
-    // Helper to close all simple menus (not history-bound mobile menu necessarily, but good for cleanup)
-    const closeDropdowns = () => {
-        if (isLanguageMenuOpen && !isLanguageMenuClosing) {
-            closeLanguageMenu();
-        }
-        if (isDownloadMenuOpen && !isDownloadMenuClosing) {
-            closeDownloadMenu();
-        }
-    };
-
-    const handleLogoClick = (target: 'icon' | 'text') => {
-        logEvent({ name: 'logo_click', params: { target } });
-        dismissMethodRef.current = 'navigation';
-        closeDropdowns();
-        if (isMobileMenuOpen) {
-            dismissMethodRef.current = 'navigation';
-            setIsMobileMenuOpen(false); // Direct close for navigation, bypassing history if simpler or handle standard
-        }
-        onNavigate('home');
-    }
-
-    const changeLanguage = (language: string) => {
-        i18n.changeLanguage(language);
-        const isPrivacy = location.pathname.includes('/privacy');
-        const isTerms = location.pathname.includes('/terms');
-
-        let path = `/${language}`;
-        if (isPrivacy) path += '/privacy';
-        if (isTerms) path += '/terms';
-
-        navigate(path);
-        closeDropdowns();
-        if (isMobileMenuOpen) setIsMobileMenuOpen(false);
-    };
-
-    useMenuCloseOnBack(isMobileMenuOpen, () => setIsMobileMenuOpen(false), 'mobile_menu', dismissMethodRef);
-    useMenuCloseOnBack(isDownloadMenuOpen, closeDownloadMenu, 'download_menu', dismissMethodRef);
-    useMenuCloseOnBack(isLanguageMenuOpen, closeLanguageMenu, 'language_menu', dismissMethodRef);
-
-    // Get the base language (e.g., 'pt-BR' -> 'pt') to match our resources keys
-    const currentLang = i18n.language.split('-')[0];
-
-    const getInstagramUrl = () => {
-        const instagramUrl = 'https://www.instagram.com/';
-        const baseInstagramUser = "bible.planner";
-        const baseUrl = instagramUrl + baseInstagramUser;
-        switch (currentLang) {
-            case 'pt': return baseUrl + '.brasil';
-            case 'es': return baseUrl + '.espanol';
-            default: return baseUrl;
-        }
-    };
-
-    const { playStoreUrl, appStoreUrl } = useStoreLinks();
-
-    const languages = [
-        { code: 'en', label: t('language_en') },
-        { code: 'pt', label: t('language_pt') },
-        { code: 'es', label: t('language_es') }
-    ];
+        const onKeyDown = (event: KeyboardEvent) => {
+            if (event.key !== 'Escape') return;
+            close('escape');
+            buttonRef.current?.focus();
+        };
+        document.addEventListener('pointerdown', onPointerDown);
+        document.addEventListener('keydown', onKeyDown);
+        return () => {
+            document.removeEventListener('pointerdown', onPointerDown);
+            document.removeEventListener('keydown', onKeyDown);
+        };
+    }, [open, close]);
 
     return (
-        <header style={{
-            padding: '1rem 0',
-            borderBottom: '1px solid var(--color-border)',
-            position: 'sticky',
-            top: 0,
-            backgroundColor: 'var(--color-bg)',
-            zIndex: 100
-        }}>
-            <div className="container" style={{ display: 'flex', justifyContent: 'space-between', alignItems: 'center', gap: '1rem' }}>
-                <div style={{ display: 'flex', alignItems: 'center', gap: '1rem' }}>
-                    <div
-                        style={{ display: 'flex', alignItems: 'center', gap: '0.5rem', cursor: 'pointer' }}
-                    >
-                        <img
-                            src="/logo.png"
-                            alt="Bible Planner Logo"
-                            width={32}
-                            height={32}
-                            style={{ width: '32px', height: '32px' }}
-                            onClick={() => handleLogoClick('icon')}
-                        />
-                        <h1
-                            className="header-title"
-                            style={{ margin: 0, fontSize: '1.5rem', color: 'var(--color-primary)', fontWeight: 700 }}
-                            onClick={() => handleLogoClick('text')}
-                        >
-                            {t('app_title')}
-                        </h1>
-                    </div>
+        <div className="menu" ref={ref}>
+            <button
+                ref={buttonRef} type="button" className={buttonClass} aria-label={label} aria-expanded={open}
+                onClick={() => {
+                    if (open) {
+                        close('toggle_button');
+                        return;
+                    }
+                    logEvent({ name: 'menu_click', params: { menu_id: id } });
+                    setOpen(true);
+                }}
+            >
+                {button}
+            </button>
+            {open && <div className="menu-pop" onClick={() => close('navigation')}>{children}</div>}
+        </div>
+    );
+}
 
-                    {showInstagram && (
-                        <div className="desktop-only-item" style={{ gap: '1rem' }}>
-                            <div style={{ width: '1px', height: '24px', backgroundColor: 'var(--color-border)' }} />
+export function Header({ theme, onThemeChange }: HeaderProps) {
+    const { t, i18n } = useTranslation();
+    const copy = useLandingCopy();
+    const navigate = useNavigate();
+    const location = useLocation();
+    const { isIos, isAndroid, isApple } = useDeviceDetection();
+    const { playStoreUrl, appStoreUrl, webAppUrl } = useStoreLinks();
+    const { handleDownload, DownloadConfirmationModal } = useDownloadConfirmation();
+    const [scrolled, setScrolled] = useState(false);
 
-                            <a
-                                href={getInstagramUrl()}
-                                target="_blank"
-                                rel="noopener noreferrer"
-                                onClick={() => logEvent({ name: 'social_click', params: { platform: 'instagram', origin: 'header_desktop' } })}
-                                style={{
-                                    display: 'flex',
-                                    alignItems: 'center',
-                                    color: 'var(--color-text-secondary)',
-                                    transition: 'color 0.2s'
-                                }}
-                                onMouseEnter={(e) => e.currentTarget.style.color = 'var(--color-primary)'}
-                                onMouseLeave={(e) => e.currentTarget.style.color = 'var(--color-text-secondary)'}
-                                aria-label="Instagram"
-                            >
-                                <InstagramIcon size={20} />
-                            </a>
-                        </div>
-                    )}
-                </div>
+    useEffect(() => {
+        const onScroll = () => setScrolled(window.scrollY > 8);
+        onScroll();
+        window.addEventListener('scroll', onScroll, { passive: true });
+        return () => window.removeEventListener('scroll', onScroll);
+    }, []);
 
-                <div style={{ display: 'flex', gap: '0.75rem', alignItems: 'center' }}>
-                    <div style={{ position: 'relative' }} ref={downloadMenuRef}>
-                        <button
-                            onClick={() => {
-                                if (isIos) {
-                                    logEvent({ name: 'download_click', params: { platform: 'ios', origin: 'header_main_button' } });
-                                    window.open(appStoreUrl, '_blank');
-                                    return;
-                                }
-                                if (isAndroid) {
-                                    logEvent({ name: 'download_click', params: { platform: 'android', origin: 'header_main_button' } });
-                                    window.open(playStoreUrl, '_blank');
-                                    return;
-                                }
+    const lang = i18n.language.split('-')[0];
+    const ThemeIcon = THEMES.find(([value]) => value === theme)![1];
+    const sections = (['features', 'how', 'platforms', 'pricing', 'faq'] as const);
 
-                                if (!isDownloadMenuOpen) {
-                                    logEvent({ name: 'menu_click', params: { menu_id: 'download_menu' } });
-                                    setIsDownloadMenuOpen(true);
-                                } else {
-                                    dismissMethodRef.current = 'toggle_button';
-                                    window.history.back();
-                                }
-                            }}
-                            className="primary-button animate-pulse download-action-button"
-                        >
-                            <Download size={18} />
-                            <span className="desktop-text text-nowrap">{t('download')}</span>
-                            <span className="mobile-text-short">{t('download_short')}</span>
-                        </button>
+    const changeLanguage = (language: string) => {
+        logEvent({ name: 'language_change', params: { language } });
+        i18n.changeLanguage(language);
+        navigate({ pathname: location.pathname.replace(/^\/[^/]+/, `/${language}`), search: location.search, hash: location.hash });
+    };
 
-                        {isDownloadMenuOpen && (
-                            <div className={isDownloadMenuClosing ? "dropdown-menu-exit" : "dropdown-menu-enter"} style={{
-                                position: 'absolute',
-                                top: '100%',
-                                right: 0,
-                                marginTop: '0.5rem',
-                                backgroundColor: 'var(--color-surface)',
-                                border: '1px solid var(--color-border)',
-                                borderRadius: '8px',
-                                boxShadow: '0 4px 12px var(--color-shadow)',
-                                padding: '0.5rem',
-                                zIndex: 1000,
-                                minWidth: '180px',
-                                display: 'flex',
-                                flexDirection: 'column',
-                                gap: '0.25rem'
-                            }}>
-                                {isAppleDevice ? (
-                                    <>
-                                        <a href={appStoreUrl} target="_blank" rel="noopener noreferrer" className="menu-item" style={{
-                                            display: 'flex',
-                                            alignItems: 'center',
-                                            gap: '0.75rem',
-                                            padding: '0.75rem 1rem',
-                                            borderRadius: '6px',
-                                            color: 'var(--color-text)',
-                                            fontSize: '0.95rem',
-                                            textDecoration: 'none',
-                                            transition: 'background-color 0.2s'
-                                        }}
-                                            onClick={(e) => {
-                                                logEvent({ name: 'download_click', params: { platform: 'ios', origin: 'header_menu' } });
-                                                handleDownload('ios', appStoreUrl, e);
-                                            }}
-                                            onMouseEnter={(e) => e.currentTarget.style.backgroundColor = 'var(--color-surface-hover)'}
-                                            onMouseLeave={(e) => e.currentTarget.style.backgroundColor = 'transparent'}
-                                        >
-                                            <AppleIcon size={20} />
-                                            <span>{t('option_ios')}</span>
-                                        </a>
-                                        <a href={playStoreUrl} target="_blank" rel="noopener noreferrer" className="menu-item" style={{
-                                            display: 'flex',
-                                            alignItems: 'center',
-                                            gap: '0.75rem',
-                                            padding: '0.75rem 1rem',
-                                            borderRadius: '6px',
-                                            color: 'var(--color-text)',
-                                            fontSize: '0.95rem',
-                                            textDecoration: 'none',
-                                            transition: 'background-color 0.2s'
-                                        }}
-                                            onClick={(e) => {
-                                                logEvent({ name: 'download_click', params: { platform: 'android', origin: 'header_menu' } });
-                                                handleDownload('android', playStoreUrl, e);
-                                            }}
-                                            onMouseEnter={(e) => e.currentTarget.style.backgroundColor = 'var(--color-surface-hover)'}
-                                            onMouseLeave={(e) => e.currentTarget.style.backgroundColor = 'transparent'}
-                                        >
-                                            <GooglePlayIcon size={20} />
-                                            <span>{t('option_android')}</span>
-                                        </a>
-                                    </>
-                                ) : (
-                                    <>
-                                        <a href={playStoreUrl} target="_blank" rel="noopener noreferrer" className="menu-item" style={{
-                                            display: 'flex',
-                                            alignItems: 'center',
-                                            gap: '0.75rem',
-                                            padding: '0.75rem 1rem',
-                                            borderRadius: '6px',
-                                            color: 'var(--color-text)',
-                                            fontSize: '0.95rem',
-                                            textDecoration: 'none',
-                                            transition: 'background-color 0.2s'
-                                        }}
-                                            onClick={(e) => {
-                                                logEvent({ name: 'download_click', params: { platform: 'android', origin: 'header_menu' } });
-                                                handleDownload('android', playStoreUrl, e);
-                                            }}
-                                            onMouseEnter={(e) => e.currentTarget.style.backgroundColor = 'var(--color-surface-hover)'}
-                                            onMouseLeave={(e) => e.currentTarget.style.backgroundColor = 'transparent'}
-                                        >
-                                            <GooglePlayIcon size={20} />
-                                            <span>{t('option_android')}</span>
-                                        </a>
-                                        <a href={appStoreUrl} target="_blank" rel="noopener noreferrer" className="menu-item" style={{
-                                            display: 'flex',
-                                            alignItems: 'center',
-                                            gap: '0.75rem',
-                                            padding: '0.75rem 1rem',
-                                            borderRadius: '6px',
-                                            color: 'var(--color-text)',
-                                            fontSize: '0.95rem',
-                                            textDecoration: 'none',
-                                            transition: 'background-color 0.2s'
-                                        }}
-                                            onClick={(e) => {
-                                                logEvent({ name: 'download_click', params: { platform: 'ios', origin: 'header_menu' } });
-                                                handleDownload('ios', appStoreUrl, e);
-                                            }}
-                                            onMouseEnter={(e) => e.currentTarget.style.backgroundColor = 'var(--color-surface-hover)'}
-                                            onMouseLeave={(e) => e.currentTarget.style.backgroundColor = 'transparent'}
-                                        >
-                                            <AppleIcon size={20} />
-                                            <span>{t('option_ios')}</span>
-                                        </a>
-                                    </>
-                                )}
-                            </div>
-                        )}
-                    </div>
+    const stores = [
+        { platform: 'android' as const, url: playStoreUrl, icon: <GooglePlayIcon size={18} />, label: t('option_android') },
+        { platform: 'ios' as const, url: appStoreUrl, icon: <AppleIcon size={18} />, label: t('option_ios') },
+    ];
+    if (isApple) stores.reverse();
+    const phoneStore = isIos || isAndroid ? stores[0] : null;
 
-                    <div className="desktop-actions">
-                        <div style={{ position: 'relative' }} ref={menuRef}>
+    return (
+        <header className={scrolled ? 'site-header scrolled' : 'site-header'}>
+            <div className="wrap">
+                <Link
+                    className="logo" to={`/${lang}`}
+                    onClick={() => {
+                        logEvent({ name: 'logo_click', params: { target: 'text' } });
+                        window.scrollTo({ top: 0 });
+                    }}
+                >
+                    <img src="/icon.svg" alt="" width={32} height={32} />
+                    <span>{t('app_title')}</span>
+                </Link>
+                <nav className="nav" aria-label={copy.nav.label}>
+                    {sections.map((section) => (
+                        <Link key={section} to={`/${lang}#${section}`} onClick={() => logEvent({ name: 'navigation_click', params: { target: section, origin: 'header' } })}>
+                            {copy.nav[section]}
+                        </Link>
+                    ))}
+                </nav>
+                <div className="header-end">
+                    <Menu id="language_menu" label={t('language')} buttonClass="icon-button" button={<><Languages size={18} /><span className="lang-code">{lang.toUpperCase()}</span></>}>
+                        {LANGUAGES.map(([code, name]) => (
+                            <button key={code} type="button" lang={code} aria-pressed={code === lang} onClick={() => changeLanguage(code)}>{name}</button>
+                        ))}
+                    </Menu>
+                    <Menu id="theme_menu" label={copy.header.theme} buttonClass="icon-button" button={<ThemeIcon size={18} />}>
+                        {THEMES.map(([value, Icon]) => (
                             <button
+                                key={value} type="button" aria-pressed={value === theme}
                                 onClick={() => {
-                                    if (!isLanguageMenuOpen) {
-                                        logEvent({ name: 'menu_click', params: { menu_id: 'language_menu' } });
-                                        setIsLanguageMenuOpen(true);
-                                    } else {
-                                        dismissMethodRef.current = 'toggle_button';
-                                        window.history.back();
-                                    }
-                                }}
-                                style={{
-                                    background: 'transparent',
-                                    border: 'none',
-                                    cursor: 'pointer',
-                                    display: 'flex',
-                                    alignItems: 'center',
-                                    gap: '0.5rem',
-                                    padding: '0.5rem',
-                                    color: 'var(--color-text-secondary)'
-                                }}
-                                aria-label="Change language"
-                            >
-                                <Globe size={20} />
-                            </button>
-
-                            {isLanguageMenuOpen && (
-                                <div className={isLanguageMenuClosing ? "dropdown-menu-exit" : "dropdown-menu-enter"} style={{
-                                    position: 'absolute',
-                                    top: '100%',
-                                    right: 0,
-                                    marginTop: '0.5rem',
-                                    backgroundColor: 'var(--color-surface)',
-                                    border: '1px solid var(--color-border)',
-                                    borderRadius: '8px',
-                                    boxShadow: '0 4px 12px var(--color-shadow)',
-                                    padding: '0.5rem',
-                                    zIndex: 1000,
-                                    minWidth: '160px',
-                                    display: 'flex',
-                                    flexDirection: 'column',
-                                    gap: '0.25rem'
-                                }}>
-                                    {languages.map((lang) => (
-                                        <button
-                                            key={lang.code}
-                                            onClick={() => {
-                                                changeLanguage(lang.code);
-                                                logEvent({ name: 'language_change', params: { language: lang.code } });
-                                            }}
-                                            style={{
-                                                textAlign: 'left',
-                                                background: currentLang === lang.code ? 'var(--color-primary)' : 'transparent',
-                                                color: currentLang === lang.code ? 'var(--color-button-text)' : 'var(--color-text)',
-                                                padding: '0.75rem 1rem',
-                                                borderRadius: '6px',
-                                                border: 'none',
-                                                cursor: 'pointer',
-                                                width: '100%',
-                                                fontSize: '0.95rem',
-                                                transition: 'background-color 0.2s'
-                                            }}
-                                        >
-                                            {lang.label}
-                                        </button>
-                                    ))}
-                                </div>
-                            )}
-                        </div>
-
-                        <button
-                            onClick={() => {
-                                logEvent({ name: 'navigation_click', params: { target: 'open_source' } });
-                                onNavigate('open-source');
-                            }}
-                            style={{
-                                background: 'transparent',
-                                border: 'none',
-                                cursor: 'pointer',
-                                display: 'flex',
-                                alignItems: 'center',
-                                gap: '0.5rem',
-                                padding: '0.5rem',
-                                color: 'var(--color-text-secondary)'
-                            }}
-                            aria-label="Open Source"
-                        >
-                            <GithubIcon size={20} />
-                        </button>
-
-                        <button
-                            onClick={() => {
-                                toggleTheme();
-                                logEvent({ name: 'theme_change', params: { theme: theme === 'light' ? 'dark' : 'light' } });
-                            }}
-                            style={{
-                                background: 'transparent',
-                                padding: '0.5rem',
-                                display: 'flex',
-                                border: '1px solid var(--color-border)',
-                                borderRadius: '50%'
-                            }}
-                            aria-label="Toggle theme"
-                        >
-                            {theme === 'light' ? <Moon size={20} /> : <Sun size={20} />}
-                        </button>
-                    </div>
-
-                    <button
-                        ref={mobileTriggerRef}
-                        className={`mobile-menu-trigger ${isMobileMenuOpen ? 'open' : ''}`}
-                        onClick={() => {
-                            if (!isMobileMenuOpen) {
-                                logEvent({ name: 'menu_click', params: { menu_id: 'mobile_menu' } });
-                            } else {
-                                logEvent({ name: 'menu_dismiss', params: { menu_id: 'mobile_menu' } });
-                            }
-                            toggleMobileMenu();
-                        }}
-                        aria-label="Toggle mobile menu"
-                        style={{
-                            background: 'transparent',
-                            border: 'none',
-                            cursor: 'pointer',
-                            padding: '0.5rem',
-                            color: 'var(--color-text)',
-                            outline: 'none'
-                        }}
-                    >
-                        {isMobileMenuOpen ? <X size={24} /> : <Menu size={24} />}
-                    </button>
-                </div>
-            </div>
-
-            <div
-                ref={mobileMenuRef}
-                className={`mobile-menu ${isMobileMenuOpen ? 'open' : ''}`}
-                aria-hidden={!isMobileMenuOpen}
-                style={{
-                    position: 'fixed',
-                    top: '73px',
-                    left: 0,
-                    right: 0,
-                    backgroundColor: 'var(--color-bg)',
-                    borderBottom: '1px solid var(--color-border)',
-                    padding: '1rem',
-                    zIndex: 99,
-                    display: 'flex',
-                    flexDirection: 'column',
-                    gap: '1rem',
-                    boxShadow: '0 4px 12px var(--color-shadow)',
-                    visibility: isMobileMenuOpen ? 'visible' : 'hidden',
-                    opacity: isMobileMenuOpen ? 1 : 0,
-                    transform: isMobileMenuOpen ? 'translateY(0)' : 'translateY(-10px)',
-                    transition: 'opacity 0.3s ease, transform 0.3s ease, visibility 0.3s'
-                }}>
-                {showInstagram && (
-                    <a
-                        href={getInstagramUrl()}
-                        target="_blank"
-                        rel="noopener noreferrer"
-                        onClick={() => logEvent({ name: 'social_click', params: { platform: 'instagram', origin: 'mobile_menu' } })}
-                        style={{
-                            display: 'flex',
-                            alignItems: 'center',
-                            gap: '0.75rem',
-                            color: 'var(--color-text)',
-                            textDecoration: 'none',
-                            padding: '0.75rem',
-                            borderRadius: '8px',
-                            backgroundColor: 'var(--color-surface)'
-                        }}
-                    >
-                        <InstagramIcon size={20} />
-                        <span>Instagram</span>
-                    </a>
-                )}
-
-                <div style={{ display: 'flex', flexDirection: 'column', gap: '0.5rem' }}>
-                    <p style={{ margin: 0, fontSize: '0.9rem', color: 'var(--color-text-secondary)', padding: '0 0.5rem' }}>
-                        {t('language')}
-                    </p>
-                    <div style={{ display: 'grid', gridTemplateColumns: '1fr 1fr 1fr', gap: '0.5rem' }}>
-                        {languages.map((lang) => (
-                            <button
-                                key={lang.code}
-                                onClick={() => {
-                                    changeLanguage(lang.code);
-                                    logEvent({ name: 'language_change', params: { language: lang.code } });
-                                }}
-                                style={{
-                                    textAlign: 'center',
-                                    background: currentLang === lang.code ? 'var(--color-primary)' : 'var(--color-surface)',
-                                    color: currentLang === lang.code ? 'var(--color-button-text)' : 'var(--color-text)',
-                                    padding: '0.75rem',
-                                    borderRadius: '8px',
-                                    border: 'none',
-                                    cursor: 'pointer',
-                                    fontSize: '0.9rem'
+                                    logEvent({ name: 'theme_change', params: { theme: value } });
+                                    onThemeChange(value);
                                 }}
                             >
-                                {lang.label}
+                                <Icon size={17} />{copy.header[value]}
                             </button>
                         ))}
-                    </div>
-                </div>
-
-                <button
-                    onClick={() => {
-                        toggleTheme();
-                        logEvent({ name: 'theme_change', params: { theme: theme === 'light' ? 'dark' : 'light' } });
-                    }}
-                    style={{
-                        display: 'flex',
-                        alignItems: 'center',
-                        justifyContent: 'space-between',
-                        padding: '0.75rem',
-                        borderRadius: '8px',
-                        backgroundColor: 'var(--color-surface)',
-                        border: 'none',
-                        cursor: 'pointer',
-                        color: 'var(--color-text)',
-                        fontSize: '1rem'
-                    }}
-                >
-                    <span>{theme === 'light' ? 'Dark Mode' : 'Light Mode'}</span>
-                    {theme === 'light' ? <Moon size={20} /> : <Sun size={20} />}
-                </button>
-
-                <div style={{ borderTop: '1px solid var(--color-border)', margin: '0.5rem 0' }} />
-
-                <button
-                    onClick={() => {
-                        logEvent({ name: 'navigation_click', params: { target: 'open_source', origin: 'mobile_menu' } });
-                        navigate(`/${currentLang}/open-source`);
-                        setIsMobileMenuOpen(false);
-                    }}
-                    style={{
-                        display: 'flex',
-                        alignItems: 'center',
-                        gap: '0.75rem',
-                        padding: '0.75rem',
-                        borderRadius: '8px',
-                        backgroundColor: 'var(--color-surface)',
-                        border: 'none',
-                        cursor: 'pointer',
-                        color: 'var(--color-text)',
-                        fontSize: '1rem',
-                        textAlign: 'left'
-                    }}
-                >
-                    <GithubIcon size={20} />
-                    <span>{t('open_source')}</span>
-                </button>
-
-                <div style={{ display: 'flex', flexDirection: 'column', gap: '0.5rem' }}>
-                    <button onClick={() => {
-                        logEvent({ name: 'select_content', params: { content_type: 'legal', item_id: 'privacy_policy', origin: 'mobile_menu' } });
-                        navigate(`/${currentLang}/privacy`);
-                        setIsMobileMenuOpen(false);
-                    }} style={{ textAlign: 'left', padding: '0.5rem' }}>{t('privacy_policy')}</button>
-                    <button onClick={() => {
-                        logEvent({ name: 'select_content', params: { content_type: 'legal', item_id: 'terms_of_service', origin: 'mobile_menu' } });
-                        navigate(`/${currentLang}/terms`);
-                        setIsMobileMenuOpen(false);
-                    }} style={{ textAlign: 'left', padding: '0.5rem' }}>{t('terms_of_service')}</button>
+                    </Menu>
+                    {phoneStore ? (
+                        <a
+                            className="btn btn-primary btn-sm header-get" href={phoneStore.url} target="_blank" rel="noopener noreferrer"
+                            onClick={() => logEvent({ name: 'download_click', params: { platform: phoneStore.platform, origin: 'header_main_button' } })}
+                        >
+                            {copy.header.get}
+                        </a>
+                    ) : (
+                        <Menu id="download_menu" label={copy.header.get} buttonClass="btn btn-primary btn-sm header-get" button={<>{copy.header.get}<ChevronDown size={15} /></>}>
+                            {stores.map((store) => (
+                                <a
+                                    key={store.platform} href={store.url} target="_blank" rel="noopener noreferrer"
+                                    onClick={(e) => {
+                                        logEvent({ name: 'download_click', params: { platform: store.platform, origin: 'header_menu' } });
+                                        handleDownload(store.platform, store.url, e);
+                                    }}
+                                >
+                                    {store.icon}{store.label}
+                                </a>
+                            ))}
+                            <a href={webAppUrl} target="_blank" rel="noopener noreferrer" onClick={() => logEvent({ name: 'web_app_click', params: { origin: 'header_menu' } })}>
+                                <Globe size={18} />{copy.header.openWeb}
+                            </a>
+                        </Menu>
+                    )}
                 </div>
             </div>
             {DownloadConfirmationModal}
-        </header >
+        </header>
     );
 }

@@ -56,12 +56,11 @@ const FALLBACK_CACHE = 'no-store'
 
 const LOCALES: Record<Language, string> = { 'pt-BR': 'pt_BR', en: 'en_US', es: 'es_ES' }
 
-// The landing's own words: index.html's title and src/i18n.ts's app_description (a test keeps them the same).
+// The landing's own words: the app's name and src/landing/copy.ts's meta.description (a test keeps them the same).
 const LANDING_DESCRIPTIONS: Record<Language, string> = {
-  'pt-BR':
-    'Leia a Bíblia inteira em 1 ano. Organize sua leitura, acompanhe seu progresso e mergulhe na Palavra com o companheiro definitivo.',
-  en: 'Read the entire Bible in 1 year. Organize your reading, track your progress, and dive deeper into the Word with the ultimate Bible companion.',
-  es: 'Lee toda la Biblia en 1 año. Organiza tu lectura, sigue tu progreso y profundiza en la Palabra con el compañero definitivo.',
+  en: 'Read the whole Bible in one year: the plan, the Bible text, the study and episodes about every book, in one app. Free on Android, iPhone, iPad, Mac and the web.',
+  'pt-BR': 'Leia a Bíblia inteira em 1 ano: o plano, o texto bíblico, o estudo e episódios sobre cada livro, no mesmo app. Grátis no Android, iPhone, iPad, Mac e na web.',
+  es: 'Lee toda la Biblia en 1 año: el plan, el texto bíblico, el estudio y episodios sobre cada libro, en la misma app. Gratis en Android, iPhone, iPad, Mac y la web.',
 }
 const OPEN_LABELS: Record<Language, string> = {
   'pt-BR': 'Abrir no Bible Planner',

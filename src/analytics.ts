@@ -5,15 +5,12 @@ import { trackOpenAiDownloadClick } from "./openaiAds";
 // Define strict types for our events to ensure consistency
 export type AnalyticsEvent =
     | { name: 'select_content', params: { content_type: string; item_id: string; origin?: string; status?: string } }
-    | { name: 'download_suggestion_click', params: { platform: 'ios' | 'android' } }
     | { name: 'download_click', params: { platform: 'ios' | 'android'; origin: string } }
-    | { name: 'video_start', params: { video_id: string } }
-    | { name: 'video_play', params: { video_id: string } }
-    | { name: 'video_pause', params: { video_id: string; video_time: number; video_progress: number } }
-    | { name: 'video_complete', params: { video_id: string } }
-    | { name: 'video_replay', params: { video_id: string } }
+    | { name: 'web_app_click', params: { origin: string } }
+    | { name: 'demo_interaction', params: { demo: string; action: string } }
+    | { name: 'faq_open', params: { question: number } }
     | { name: 'language_change', params: { language: string } }
-    | { name: 'theme_change', params: { theme: 'light' | 'dark' } }
+    | { name: 'theme_change', params: { theme: 'light' | 'dark' | 'system' } }
     | { name: 'social_click', params: { platform: string; origin?: string } }
     | { name: 'logo_click', params: { target: 'icon' | 'text' } }
     | { name: 'navigation_click', params: { target: string; origin?: string } }
@@ -46,7 +43,7 @@ export const logEvent = (event: AnalyticsEvent) => {
             firebaseLogEvent(analytics, event.name as string, event.params as any);
         }
 
-        if (event.name === 'download_click' || event.name === 'download_suggestion_click') {
+        if (event.name === 'download_click') {
             trackOpenAiDownloadClick(event.params.platform);
         }
     } catch (error) {

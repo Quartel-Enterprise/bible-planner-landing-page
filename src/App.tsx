@@ -1,17 +1,13 @@
-import { useState, useEffect, Suspense, lazy } from 'react'
+import { useEffect, Suspense, lazy } from 'react'
 import { BrowserRouter, Routes, Route, useNavigate, useParams, useLocation } from 'react-router-dom'
 import { useTranslation } from 'react-i18next'
 import { Header } from './components/Header'
-import { Hero } from './components/Hero'
-import { AppPreview } from './components/AppPreview'
+import { Footer } from './components/Footer'
+import { useTheme } from './hooks/useTheme'
+import { Landing } from './landing/Landing'
+import { useLandingCopy } from './landing/copy'
 import { logEvent } from './analytics'
 import { trackOpenAiPageView } from './openaiAds'
-
-const Features = lazy(() => import('./components/Features').then(module => ({ default: module.Features })));
-
-const CTASection = lazy(() => import('./components/CTASection').then(module => ({ default: module.CTASection })));
-
-const Footer = lazy(() => import('./components/Footer').then(module => ({ default: module.Footer })));
 
 const PrivacyPolicy = lazy(() => import('./components/PrivacyPolicy').then(module => ({ default: module.PrivacyPolicy })));
 const TermsOfService = lazy(() => import('./components/TermsOfService').then(module => ({ default: module.TermsOfService })));
@@ -43,21 +39,10 @@ function LanguageRedirect({ to }: { to?: string }) {
 
 function AppContent() {
   const { t, i18n } = useTranslation();
-  const navigate = useNavigate();
   const location = useLocation();
   const { lang } = useParams();
-
-  // Initialize theme from system preference or default to light
-  const [theme, setTheme] = useState<'light' | 'dark'>(() => {
-    if (window.matchMedia && window.matchMedia('(prefers-color-scheme: dark)').matches) {
-      return 'dark';
-    }
-    return 'light';
-  });
-
-  useEffect(() => {
-    document.documentElement.setAttribute('data-theme', theme);
-  }, [theme]);
+  const copy = useLandingCopy();
+  const { preference, choose } = useTheme();
 
   // Update language based on route
   useEffect(() => {
@@ -65,6 +50,16 @@ function AppContent() {
       i18n.changeLanguage(lang);
     }
   }, [lang, i18n]);
+
+  useEffect(() => {
+    document.documentElement.lang = copy.locale;
+    document.querySelector('meta[name="description"]')?.setAttribute('content', copy.meta.description);
+  }, [copy]);
+
+  // The router doesn't scroll to a #section by itself.
+  useEffect(() => {
+    if (location.hash) document.getElementById(location.hash.slice(1))?.scrollIntoView();
+  }, [location.hash, location.key]);
 
   // Update page title based on current page and language
   useEffect(() => {
@@ -76,7 +71,7 @@ function AppContent() {
     } else if (path.includes('/open-source')) {
       document.title = `${t('open_source')} - ${t('app_title')}`;
     } else {
-      document.title = t('app_title');
+      document.title = copy.meta.title;
     }
 
     // Log page_view event
@@ -88,7 +83,7 @@ function AppContent() {
       }
     });
     trackOpenAiPageView(path, document.title);
-  }, [t, i18n.language, location.pathname]); // Added pathname dependency to re-run on route change
+  }, [t, copy, i18n.language, location.pathname]); // Added pathname dependency to re-run on route change
 
   // Log UTM parameters
   useEffect(() => {
@@ -109,30 +104,13 @@ function AppContent() {
     }
   }, [location.search]);
 
-  const toggleTheme = () => {
-    setTheme(prev => prev === 'light' ? 'dark' : 'light');
-  };
-
-  const handleNavigate = (page: 'home' | 'privacy' | 'terms' | 'open-source') => {
-    const currentLang = i18n.language.split('-')[0];
-    if (page === 'home') {
-      navigate(`/${currentLang}`);
-    } else if (page === 'privacy') {
-      navigate(`/${currentLang}/privacy`);
-    } else if (page === 'open-source') {
-      navigate(`/${currentLang}/open-source`);
-    } else {
-      navigate(`/${currentLang}/terms`);
-    }
-    window.scrollTo({ top: 0, behavior: 'smooth' });
-  };
-
   return (
-    <div className="app" style={{ display: 'flex', flexDirection: 'column', minHeight: '100vh' }}>
-      <Header theme={theme} toggleTheme={toggleTheme} onNavigate={handleNavigate} />
-      <main style={{ flex: 1 }}>
+    <div className="app">
+      <a className="skip" href="#main">{copy.skip}</a>
+      <Header theme={preference} onThemeChange={choose} />
+      <main id="main">
         <Routes>
-          <Route path="" element={<><div className="hero-preview-container"><Hero /><AppPreview /></div><Suspense fallback={null}><Features /></Suspense><Suspense fallback={null}><CTASection /></Suspense></>} />
+          <Route path="" element={<Landing />} />
           <Route path="privacy" element={<Suspense fallback={<div>Loading...</div>}><PrivacyPolicy /></Suspense>} />
           <Route path="terms" element={<Suspense fallback={<div>Loading...</div>}><TermsOfService /></Suspense>} />
           <Route path="open-source" element={<Suspense fallback={<div>Loading...</div>}><OpenSource /></Suspense>} />
@@ -140,7 +118,7 @@ function AppContent() {
           <Route path="download/android" element={<Suspense fallback={<div>Redirecting...</div>}><StoreRedirectStub platform="android" /></Suspense>} />
         </Routes>
       </main>
-      <Suspense fallback={null}><Footer onNavigate={handleNavigate} /></Suspense>
+      <Footer />
     </div>
   )
 }

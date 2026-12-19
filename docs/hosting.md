@@ -7,7 +7,7 @@ The site is the Cloudflare Pages project `bible-planner-landing`, in the same Cl
   files (`robots.txt`, `app-ads.txt`, the pictures, `/.well-known/`) and the release-notes feeds.
 - **A Pages Function** ([`functions/_middleware.ts`](../functions/_middleware.ts), whose logic is
   [`edge/site.ts`](../edge/site.ts)) answers every path but the ones that are only ever files: `/assets/*`,
-  `/thumbnails/*`, `logo.png`, `vite.svg`, `robots.txt` and `app-ads.txt`
+  `logo.png`, `icon.svg`, `robots.txt` and `app-ads.txt`
   ([`public/_routes.json`](../public/_routes.json)). A visit to the landing is then one call of the function.
 - [`wrangler.jsonc`](../wrangler.jsonc) names the project and its folder, for `wrangler pages dev`.
 

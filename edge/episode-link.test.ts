@@ -305,9 +305,9 @@ test("an episode that can't be read answers the landing's tags, never an error",
 })
 
 test("the landing's description is the one the landing shows", () => {
-  const strings = readFileSync(new URL('../src/i18n.ts', import.meta.url), 'utf8')
+  const strings = readFileSync(new URL('../src/landing/copy.ts', import.meta.url), 'utf8')
   for (const language of ['pt-BR', 'en', 'es'] as const) {
-    assert.ok(strings.includes(`"app_description": ${JSON.stringify(landingPreview(language).description)}`), language)
+    assert.ok(strings.includes(`description: '${landingPreview(language).description}'`), language)
   }
 })
 
