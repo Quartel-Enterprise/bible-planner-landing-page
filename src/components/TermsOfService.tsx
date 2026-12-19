@@ -7,7 +7,7 @@ export function TermsOfService() {
     const content = {
         en: {
             title: "Terms of Service",
-            lastUpdate: "Last Updated: July 29, 2026",
+            lastUpdate: "Last Updated: December 18, 2026",
             sections: [
                 {
                     title: "1. Acceptance of Terms",
@@ -15,18 +15,21 @@ export function TermsOfService() {
                 },
                 {
                     title: "2. Description of Service",
-                    content: "Bible Planner is a mobile, desktop, and web application designed to help you plan and track your Bible reading progress. The App provides:",
+                    content: "Bible Planner is an application for mobile, Mac, and web designed to help you plan and track your Bible reading progress. The App provides:",
                     list: [
                         "Reading Plans: multiple reading plan types, including books order and chronological order",
                         "Progress Tracking: track reading progress at the book, chapter, and verse level",
                         "Weekly Organization: 52-week reading plans with weekly breakdowns",
-                        "Personal Notes: create notes on reading plan days (free plan includes a limited number of notes; Pro removes this limit)",
+                        "Personal Notes: create notes on reading plan days and verses (free plan includes a limited number of notes; Pro removes this limit)",
                         "Bible Version Downloads: download and manage multiple Bible translations for offline reading",
-                        "AI Daily Study (Pro Feature): AI-generated devotional content for the day's reading, with a limited number of free uses",
+                        "Highlights and Saved Verses: mark verses with colors and save the ones you want to find again",
+                        "AI Studies and Chat: studies of the day's reading and of each chapter, and a chat about the Bible, with a limited number of free uses",
+                        "Chapter Listening: Bible chapters narrated by AI-generated voices, with a daily limit on the free plan",
+                        "Episodes: audio and video series about the books of the Bible; each book's introduction, when available, is free, and the other episodes require Pro",
                         "Account and Sync (Optional): sign in with Google or Apple to sync your progress and preferences across devices, and manage connected devices",
                         "Profile Customization: edit your display name and profile photo",
                         "Theme Customization: light and dark themes, Material You dynamic colors support, and custom theme selection",
-                        "Multi-platform Support: available on Android, iOS, Web, and Desktop",
+                        "Multi-platform Support: available on Android, iOS, macOS, and Web",
                         "App Store Review Prompts: the App may ask you to rate it on the Google Play Store or Apple App Store, using the platform's native review prompt, at certain reading milestones"
                     ]
                 },
@@ -35,7 +38,7 @@ export function TermsOfService() {
                     subsections: [
                         {
                             title: "3.1 Optional Sign-In",
-                            content: "Signing in with Google or Apple is optional. Without an account, the App works fully with data stored locally on your device. Signing in enables syncing your reading progress, notes, and favorites across your devices, and unlocks the AI Daily Study feature."
+                            content: "Signing in with Google or Apple is optional. Without an account, you can follow reading plans, read the Bible, and track your progress with data stored locally on your device. Signing in enables syncing your data across your devices and is required for AI studies, the chat, chapter listening, and Pro episodes."
                         },
                         {
                             title: "3.2 Account Responsibility",
@@ -47,7 +50,7 @@ export function TermsOfService() {
                         },
                         {
                             title: "3.3 Account Deletion",
-                            content: "You may request deletion of your account and associated cloud data at any time by contacting us as described in our Privacy Policy. We do not currently offer automatic in-app account deletion."
+                            content: "You can delete your account at any time in the App, with the \"Delete account\" option in your Profile, or by contacting us as described in our Privacy Policy. Deletion is permanent, cannot be undone, and erases the data linked to your account from our servers. It does not cancel your Pro subscription, which must be canceled separately, as described in Section 4.3."
                         }
                     ]
                 },
@@ -56,15 +59,24 @@ export function TermsOfService() {
                     subsections: [
                         {
                             title: "4.1 Pro Subscription",
-                            content: "Bible Planner offers an optional 'Pro' subscription with additional features. Subscriptions are available on a monthly or annual basis."
+                            content: "Bible Planner offers an optional 'Pro' subscription with additional features, such as studies, chat, and chapter listening without the limits of the free plan, and all episodes. Subscriptions are available on a monthly or annual basis and renew automatically at the end of each period until you cancel. The price and the features included are shown in the App before you subscribe."
                         },
                         {
                             title: "4.2 Payment Processing",
-                            content: "On Android and iOS, all payments are processed through the Google Play Store or Apple App Store. On Desktop, payments are processed through a web checkout page hosted by RevenueCat and opened in your system browser, rather than through an app store. We use RevenueCat to manage and validate your subscription status on all platforms."
+                            content: "Payments are processed by the Google Play Store on Android, by the Apple App Store on iOS and macOS, and by a checkout page operated by RevenueCat in the Web version. We use RevenueCat to manage and validate your subscription status on all platforms. A subscription linked to your account unlocks Pro on every platform where you sign in with it."
                         },
                         {
-                            title: "4.3 Management and Cancellation",
-                            content: "You can manage or cancel your subscription at any time through your device's store settings (Apple ID or Google Account)."
+                            title: "4.3 Management, Plan Changes, and Cancellation",
+                            list: [
+                                "You can manage or cancel your subscription at any time where you subscribed: in Google Play, in the App Store, or, for subscriptions made on the website, in the subscriber portal. The App shows you the way",
+                                "When you cancel, you keep Pro until the end of the period already paid for",
+                                "You can switch between the monthly and annual plans. When the change takes effect and how it is charged depend on the store and are shown before you confirm",
+                                "Refunds follow the policies of the store where you subscribed and applicable consumer protection law"
+                            ]
+                        },
+                        {
+                            title: "4.4 Free Plan and Rewarded Videos",
+                            content: "The free plan has usage limits, which may change over time. On Android and iOS, the App may offer the option of watching an ad video to unlock certain content. Watching is optional and depends on videos being available. Unlocked content has no cash value."
                         }
                     ]
                 },
@@ -80,14 +92,14 @@ export function TermsOfService() {
                             list: [
                                 "You own all data you create using the App, including your reading progress, notes, and preferences",
                                 "Data is stored locally on your device and, if you sign in, also synced to our cloud database so it is available across your devices",
-                                "You have the right to request deletion of your account and cloud-synced data at any time; locally stored progress can be cleared directly through the App"
+                                "You can delete your account and cloud-synced data at any time, as described in Section 3.3; locally stored progress can be cleared directly through the App"
                             ]
                         },
                         {
                             title: "5.3 Privacy",
                             list: [
                                 "The App's core reading and progress-tracking features work offline and do not require an internet connection",
-                                "Signing in, syncing, downloading Bible versions, AI Daily Study, and update checks require an internet connection",
+                                "Signing in, syncing, downloading Bible versions, AI studies and chat, streaming chapters and episodes, and update checks require an internet connection",
                                 "Please review our Privacy Policy for details on what information we collect and how we use it"
                             ]
                         }
@@ -104,7 +116,9 @@ export function TermsOfService() {
                                 "Attempt to reverse engineer, decompile, or disassemble the App",
                                 "Remove or alter any copyright, trademark, or other proprietary notices",
                                 "Interfere with or disrupt the App's functionality",
-                                "Use the App to violate any applicable laws or regulations"
+                                "Use the App to violate any applicable laws or regulations",
+                                "Use the AI chat to generate unlawful or abusive content, or attempt to bypass usage limits or access restrictions on paid content",
+                                "Copy, redistribute, or publish the App's episodes and chapter audio without permission, except through the App's own sharing features"
                             ]
                         },
                         {
@@ -126,9 +140,10 @@ export function TermsOfService() {
                 },
                 {
                     title: "7. AI-Generated Content",
-                    content: "The AI Daily Study feature uses a third-party AI service to automatically generate devotional content based on the Bible passage you are reading. This content:",
+                    content: "The App's studies and chat answers are generated automatically by third-party artificial intelligence services. Chapter narration voices are AI-generated, and the episodes are produced with AI tools, including their scripts, voices, and images. This content:",
                     list: [
-                        "Is generated automatically and may contain inaccuracies, omissions, or content that does not reflect any particular theological tradition",
+                        "May contain inaccuracies, omissions, or content that does not reflect any particular theological tradition",
+                        "May quote Bible passages with differences from the published text; check them against the Bible itself",
                         "Does not constitute religious, theological, or professional guidance",
                         "Should be used as a supplementary study aid, at your own discretion",
                         "May be subject to usage limits based on your subscription plan"
@@ -203,7 +218,7 @@ export function TermsOfService() {
                         },
                         {
                             title: "10.4 Third-Party Services",
-                            content: "The App integrates third-party services to provide its features, including Firebase (Google), Supabase, RevenueCat, Sentry (Desktop crash reporting), Google Sign-In, Sign in with Apple, and a third-party AI content provider. We are not responsible for the availability, functionality, security, or content of these third-party services, which are governed by their own terms and privacy policies."
+                            content: "The App integrates third-party services to provide its features, including Firebase (Google), Supabase, RevenueCat, Google AdMob, Google Gemini, Microsoft Azure, Cloudflare, Google Sign-In, and Sign in with Apple. We are not responsible for the availability, functionality, security, or content of these third-party services, which are governed by their own terms and privacy policies."
                         }
                     ]
                 },
@@ -217,11 +232,11 @@ export function TermsOfService() {
                 },
                 {
                     title: "13. Termination",
-                    content: "You may stop using the App at any time by uninstalling it or, if you have an account, by requesting account deletion as described in Section 3.3. We reserve the right to terminate or suspend your access to the App or account at any time, with or without cause or notice."
+                    content: "You may stop using the App at any time by uninstalling it or, if you have an account, by deleting your account as described in Section 3.3. We reserve the right to terminate or suspend your access to the App or account at any time, with or without cause or notice."
                 },
                 {
                     title: "14. Data Backup and Recovery",
-                    content: "Locally stored data that has not been synced through sign-in is not backed up automatically. If you sign in, your progress, notes, and favorites are synced to our cloud database, providing a degree of backup as long as your account remains active. You are responsible for backing up any data you wish to preserve that is not synced to your account."
+                    content: "Locally stored data that has not been synced through sign-in is not backed up automatically. If you sign in, your progress, annotations, notes, and favorites are synced to our cloud database, providing a degree of backup as long as your account remains active. You are responsible for backing up any data you wish to preserve that is not synced to your account."
                 },
                 {
                     title: "15. Indemnification",
@@ -252,7 +267,7 @@ export function TermsOfService() {
         },
         pt: {
             title: "Termos de Serviço",
-            lastUpdate: "Última Atualização: 29 de julho de 2026",
+            lastUpdate: "Última Atualização: 18 de dezembro de 2026",
             sections: [
                 {
                     title: "1. Aceitação dos Termos",
@@ -260,18 +275,21 @@ export function TermsOfService() {
                 },
                 {
                     title: "2. Descrição do Serviço",
-                    content: "O Bible Planner é um aplicativo móvel, desktop e web projetado para ajudá-lo a planejar e acompanhar seu progresso de leitura da Bíblia. O App oferece:",
+                    content: "O Bible Planner é um aplicativo para celular, Mac e web projetado para ajudá-lo a planejar e acompanhar seu progresso de leitura da Bíblia. O App oferece:",
                     list: [
                         "Planos de Leitura: múltiplos tipos de planos, incluindo ordem dos livros e ordem cronológica",
                         "Acompanhamento de Progresso: acompanhe o progresso da leitura no nível de livro, capítulo e versículo",
                         "Organização Semanal: planos de leitura de 52 semanas com divisões semanais",
-                        "Notas Pessoais: crie notas nos dias do plano de leitura (o plano gratuito inclui um número limitado de notas; o Pro remove esse limite)",
+                        "Notas Pessoais: crie notas nos dias do plano de leitura e nos versículos (o plano gratuito inclui um número limitado de notas; o Pro remove esse limite)",
                         "Download de Versões da Bíblia: baixe e gerencie múltiplas traduções para leitura offline",
-                        "Estudo Diário com IA (Recurso Pro): conteúdo devocional gerado por IA para a leitura do dia, com um número limitado de usos gratuitos",
+                        "Destaques e Versículos Salvos: marque versículos com cores e salve os que quiser reencontrar",
+                        "Estudos e Chat com IA: estudos da leitura do dia e de cada capítulo e um chat sobre a Bíblia, com um número limitado de usos gratuitos",
+                        "Ouvir Capítulos: capítulos da Bíblia narrados por vozes geradas por IA, com limite diário no plano gratuito",
+                        "Episódios: séries em áudio e vídeo sobre os livros da Bíblia; a introdução de cada livro, quando disponível, é gratuita, e os demais episódios exigem o Pro",
                         "Conta e Sincronização (Opcional): faça login com Google ou Apple para sincronizar seu progresso e preferências entre dispositivos, e gerencie os dispositivos conectados",
                         "Personalização de Perfil: edite seu nome de exibição e foto de perfil",
                         "Personalização de Tema: temas claro e escuro, suporte a cores dinâmicas do Material You e seleção de tema personalizado",
-                        "Suporte Multiplataforma: disponível no Android, iOS, Web e Desktop",
+                        "Suporte Multiplataforma: disponível no Android, iOS, macOS e Web",
                         "Solicitações de Avaliação: o App pode solicitar que você o avalie na Google Play Store ou na Apple App Store, usando o recurso nativo de avaliação da plataforma, em determinados marcos de leitura"
                     ]
                 },
@@ -280,7 +298,7 @@ export function TermsOfService() {
                     subsections: [
                         {
                             title: "3.1 Login Opcional",
-                            content: "Fazer login com Google ou Apple é opcional. Sem uma conta, o App funciona integralmente com os dados armazenados localmente no seu dispositivo. Fazer login permite sincronizar seu progresso de leitura, notas e favoritos entre dispositivos, além de desbloquear o recurso de Estudo Diário com IA."
+                            content: "Fazer login com Google ou Apple é opcional. Sem uma conta, você pode seguir os planos de leitura, ler a Bíblia e acompanhar seu progresso com os dados armazenados localmente no seu dispositivo. Fazer login permite sincronizar seus dados entre dispositivos e é necessário para usar os estudos com IA, o chat, a narração dos capítulos e os episódios do Pro."
                         },
                         {
                             title: "3.2 Responsabilidade pela Conta",
@@ -292,7 +310,7 @@ export function TermsOfService() {
                         },
                         {
                             title: "3.3 Exclusão de Conta",
-                            content: "Você pode solicitar a exclusão da sua conta e dos dados associados na nuvem a qualquer momento, entrando em contato conforme descrito em nossa Política de Privacidade. Atualmente não oferecemos exclusão automática de conta pelo App."
+                            content: "Você pode excluir sua conta a qualquer momento pelo App, na opção \"Excluir conta\" do Perfil, ou entrando em contato conforme descrito em nossa Política de Privacidade. A exclusão é permanente, não pode ser desfeita e apaga dos nossos servidores os dados vinculados à sua conta. Ela não cancela a assinatura Pro, que deve ser cancelada separadamente, conforme a Seção 4.3."
                         }
                     ]
                 },
@@ -301,15 +319,24 @@ export function TermsOfService() {
                     subsections: [
                         {
                             title: "4.1 Assinatura Pro",
-                            content: "O Bible Planner oferece uma assinatura opcional 'Pro' com recursos adicionais. As assinaturas estão disponíveis mensalmente ou anualmente."
+                            content: "O Bible Planner oferece uma assinatura opcional 'Pro' com recursos adicionais, como estudos, chat e narração de capítulos sem os limites do plano gratuito, e todos os episódios. As assinaturas são mensais ou anuais e se renovam automaticamente ao fim de cada período até que você cancele. O preço e os recursos incluídos são exibidos no App antes da assinatura."
                         },
                         {
                             title: "4.2 Processamento de Pagamento",
-                            content: "No Android e iOS, todos os pagamentos são processados através da Google Play Store ou Apple App Store. No Desktop, os pagamentos são processados através de uma página de checkout na web, operada pela RevenueCat e aberta no navegador do seu sistema, em vez de uma loja de aplicativos. Utilizamos o RevenueCat para gerenciar e validar o status da sua assinatura em todas as plataformas."
+                            content: "Os pagamentos são processados pela Google Play Store no Android, pela Apple App Store no iOS e no macOS e por uma página de checkout operada pela RevenueCat na versão Web. Utilizamos a RevenueCat para gerenciar e validar o status da sua assinatura em todas as plataformas. Uma assinatura vinculada à sua conta libera o Pro em todas as plataformas em que você entrar com ela."
                         },
                         {
-                            title: "4.3 Gerenciamento e Cancelamento",
-                            content: "Você pode gerenciar ou cancelar sua assinatura a qualquer momento através das configurações da loja do seu dispositivo (Apple ID ou conta do Google)."
+                            title: "4.3 Gerenciamento, Troca de Plano e Cancelamento",
+                            list: [
+                                "Você pode gerenciar ou cancelar sua assinatura a qualquer momento onde a contratou: na Google Play, na App Store ou, para assinaturas feitas no site, no portal do assinante. O App mostra o caminho",
+                                "Ao cancelar, você mantém o Pro até o fim do período já pago",
+                                "Você pode trocar entre os planos mensal e anual. Quando a troca começa a valer e como ela é cobrada dependem da loja e são informados antes da confirmação",
+                                "Reembolsos seguem as políticas da loja em que você assinou e a legislação de proteção ao consumidor aplicável"
+                            ]
+                        },
+                        {
+                            title: "4.4 Plano Gratuito e Vídeos com Recompensa",
+                            content: "O plano gratuito tem limites de uso, que podem mudar com o tempo. No Android e no iOS, o App pode oferecer a opção de assistir a um vídeo publicitário para desbloquear determinados conteúdos. Assistir é opcional e depende da disponibilidade de vídeos. O conteúdo desbloqueado não tem valor em dinheiro."
                         }
                     ]
                 },
@@ -325,14 +352,14 @@ export function TermsOfService() {
                             list: [
                                 "Você possui todos os dados que cria usando o App, incluindo seu progresso de leitura, notas e preferências",
                                 "Os dados são armazenados localmente no seu dispositivo e, se você fizer login, também são sincronizados com nosso banco de dados na nuvem para ficarem disponíveis em todos os seus dispositivos",
-                                "Você tem o direito de solicitar a exclusão da sua conta e dos dados sincronizados na nuvem a qualquer momento; o progresso armazenado localmente pode ser apagado diretamente pelo App"
+                                "Você pode excluir sua conta e os dados sincronizados na nuvem a qualquer momento, conforme a Seção 3.3; o progresso armazenado localmente pode ser apagado diretamente pelo App"
                             ]
                         },
                         {
                             title: "5.3 Privacidade",
                             list: [
                                 "Os recursos principais de leitura e acompanhamento de progresso funcionam offline e não exigem conexão com a internet",
-                                "Fazer login, sincronizar, baixar versões da Bíblia, usar o Estudo Diário com IA e verificar atualizações exigem conexão com a internet",
+                                "Fazer login, sincronizar, baixar versões da Bíblia, usar os estudos e o chat com IA, ouvir capítulos e episódios por streaming e verificar atualizações exigem conexão com a internet",
                                 "Consulte nossa Política de Privacidade para detalhes sobre quais informações coletamos e como as utilizamos"
                             ]
                         }
@@ -349,7 +376,9 @@ export function TermsOfService() {
                                 "Tentar fazer engenharia reversa, descompilar ou desmontar o App",
                                 "Remover ou alterar quaisquer avisos de direitos autorais, marcas registradas ou outros avisos de propriedade",
                                 "Interferir ou interromper a funcionalidade do App",
-                                "Usar o App para violar quaisquer leis ou regulamentos aplicáveis"
+                                "Usar o App para violar quaisquer leis ou regulamentos aplicáveis",
+                                "Usar o chat com IA para gerar conteúdo ilegal ou abusivo, ou tentar burlar limites de uso ou restrições de acesso a conteúdo pago",
+                                "Copiar, redistribuir ou publicar os episódios e os áudios dos capítulos do App sem autorização, exceto pelos recursos de compartilhamento do próprio App"
                             ]
                         },
                         {
@@ -371,12 +400,13 @@ export function TermsOfService() {
                 },
                 {
                     title: "7. Conteúdo Gerado por IA",
-                    content: "O recurso de Estudo Diário com IA utiliza um serviço de inteligência artificial de terceiros para gerar automaticamente conteúdo devocional com base na passagem bíblica que você está lendo. Esse conteúdo:",
+                    content: "Os estudos e as respostas do chat do App são gerados automaticamente por serviços de inteligência artificial de terceiros. As vozes que narram os capítulos são geradas por IA, e os episódios são produzidos com ferramentas de IA, incluindo roteiros, vozes e imagens. Esse conteúdo:",
                     list: [
-                        "É gerado automaticamente e pode conter imprecisões, omissões ou conteúdo que não reflete uma tradição teológica específica",
+                        "Pode conter imprecisões, omissões ou conteúdo que não reflita uma tradição teológica específica",
+                        "Pode citar passagens bíblicas com diferenças em relação ao texto publicado; confira-as na própria Bíblia",
                         "Não constitui orientação religiosa, teológica ou profissional",
-                        "Deve ser utilizado como material de apoio ao estudo, a seu critério",
-                        "Pode estar sujeito a limites de uso de acordo com seu plano de assinatura"
+                        "Deve ser usado como apoio complementar ao estudo, a seu critério",
+                        "Pode estar sujeito a limites de uso conforme o seu plano de assinatura"
                     ]
                 },
                 {
@@ -448,7 +478,7 @@ export function TermsOfService() {
                         },
                         {
                             title: "10.4 Serviços de Terceiros",
-                            content: "O App integra serviços de terceiros para fornecer seus recursos, incluindo Firebase (Google), Supabase, RevenueCat, Sentry (relatório de falhas no Desktop), Google Sign-In, Sign in with Apple e um provedor de IA de terceiros. Não somos responsáveis pela disponibilidade, funcionalidade, segurança ou conteúdo desses serviços de terceiros, que são regidos por seus próprios termos e políticas de privacidade."
+                            content: "O App integra serviços de terceiros para fornecer seus recursos, incluindo Firebase (Google), Supabase, RevenueCat, Google AdMob, Google Gemini, Microsoft Azure, Cloudflare, Google Sign-In e Sign in with Apple. Não somos responsáveis pela disponibilidade, funcionalidade, segurança ou conteúdo desses serviços de terceiros, que são regidos por seus próprios termos e políticas de privacidade."
                         }
                     ]
                 },
@@ -462,11 +492,11 @@ export function TermsOfService() {
                 },
                 {
                     title: "13. Rescisão",
-                    content: "Você pode parar de usar o App a qualquer momento desinstalando-o ou, se tiver uma conta, solicitando a exclusão da conta conforme descrito na Seção 3.3. Nós nos reservamos o direito de rescindir ou suspender seu acesso ao App ou à sua conta a qualquer momento, com ou sem justa causa ou aviso prévio."
+                    content: "Você pode parar de usar o App a qualquer momento desinstalando-o ou, se tiver uma conta, excluindo a conta conforme descrito na Seção 3.3. Nós nos reservamos o direito de rescindir ou suspender seu acesso ao App ou à sua conta a qualquer momento, com ou sem justa causa ou aviso prévio."
                 },
                 {
                     title: "14. Backup e Recuperação de Dados",
-                    content: "Dados armazenados apenas localmente, que não foram sincronizados através do login, não possuem backup automático. Se você fizer login, seu progresso, notas e favoritos são sincronizados com nosso banco de dados na nuvem, oferecendo um nível de backup enquanto sua conta estiver ativa. Você é responsável por fazer backup de quaisquer dados que deseje preservar e que não estejam sincronizados com sua conta."
+                    content: "Dados armazenados apenas localmente, que não foram sincronizados através do login, não possuem backup automático. Se você fizer login, seu progresso, marcações, notas e favoritos são sincronizados com nosso banco de dados na nuvem, oferecendo um nível de backup enquanto sua conta estiver ativa. Você é responsável por fazer backup de quaisquer dados que deseje preservar e que não estejam sincronizados com sua conta."
                 },
                 {
                     title: "15. Indenização",
@@ -497,7 +527,7 @@ export function TermsOfService() {
         },
         es: {
             title: "Términos de Servicio",
-            lastUpdate: "Última Actualización: 29 de julio de 2026",
+            lastUpdate: "Última Actualización: 18 de diciembre de 2026",
             sections: [
                 {
                     title: "1. Aceptación de los Términos",
@@ -505,18 +535,21 @@ export function TermsOfService() {
                 },
                 {
                     title: "2. Descripción del Servicio",
-                    content: "Bible Planner es una aplicación móvil, de escritorio y web diseñada para ayudarte a planificar y realizar un seguimiento de tu progreso de lectura de la Biblia. La App proporciona:",
+                    content: "Bible Planner es una aplicación para móviles, Mac y web diseñada para ayudarte a planificar y realizar un seguimiento de tu progreso de lectura de la Biblia. La App proporciona:",
                     list: [
                         "Planes de Lectura: múltiples tipos de planes, incluyendo orden de libros y orden cronológico",
                         "Seguimiento de Progreso: rastrea el progreso de la lectura a nivel de libro, capítulo y versículo",
                         "Organización Semanal: planes de lectura de 52 semanas con desgloses semanales",
-                        "Notas Personales: crea notas en los días del plan de lectura (el plan gratuito incluye un número limitado de notas; el Pro elimina ese límite)",
+                        "Notas Personales: crea notas en los días del plan de lectura y en los versículos (el plan gratuito incluye un número limitado de notas; el Pro elimina ese límite)",
                         "Descarga de Versiones de la Biblia: descarga y gestiona múltiples traducciones para lectura sin conexión",
-                        "Estudio Diario con IA (Función Pro): contenido devocional generado por IA para la lectura del día, con un número limitado de usos gratuitos",
+                        "Destacados y Versículos Guardados: marca versículos con colores y guarda los que quieras volver a encontrar",
+                        "Estudios y Chat con IA: estudios de la lectura del día y de cada capítulo y un chat sobre la Biblia, con un número limitado de usos gratuitos",
+                        "Escuchar Capítulos: capítulos de la Biblia narrados por voces generadas por IA, con un límite diario en el plan gratuito",
+                        "Episodios: series en audio y video sobre los libros de la Biblia; la introducción de cada libro, cuando está disponible, es gratuita, y los demás episodios requieren Pro",
                         "Cuenta y Sincronización (Opcional): inicia sesión con Google o Apple para sincronizar tu progreso y preferencias entre dispositivos, y gestiona los dispositivos conectados",
                         "Personalización de Perfil: edita tu nombre de usuario y foto de perfil",
                         "Personalización de Tema: temas claro y oscuro, soporte para colores dinámicos de Material You y selección de tema personalizado",
-                        "Soporte Multiplataforma: disponible en Android, iOS, Web y Escritorio",
+                        "Soporte Multiplataforma: disponible en Android, iOS, macOS y Web",
                         "Solicitudes de Reseña: la App puede pedirte que la califiques en la Google Play Store o la Apple App Store, usando el aviso nativo de reseñas de la plataforma, en ciertos hitos de lectura"
                     ]
                 },
@@ -525,7 +558,7 @@ export function TermsOfService() {
                     subsections: [
                         {
                             title: "3.1 Inicio de Sesión Opcional",
-                            content: "Iniciar sesión con Google o Apple es opcional. Sin una cuenta, la App funciona completamente con los datos almacenados localmente en tu dispositivo. Iniciar sesión permite sincronizar tu progreso de lectura, notas y favoritos entre dispositivos, y desbloquea la función de Estudio Diario con IA."
+                            content: "Iniciar sesión con Google o Apple es opcional. Sin una cuenta, puedes seguir los planes de lectura, leer la Biblia y registrar tu progreso con los datos almacenados localmente en tu dispositivo. Iniciar sesión permite sincronizar tus datos entre dispositivos y es necesario para usar los estudios con IA, el chat, la narración de los capítulos y los episodios de Pro."
                         },
                         {
                             title: "3.2 Responsabilidad de la Cuenta",
@@ -537,7 +570,7 @@ export function TermsOfService() {
                         },
                         {
                             title: "3.3 Eliminación de Cuenta",
-                            content: "Puedes solicitar la eliminación de tu cuenta y de los datos asociados en la nube en cualquier momento, contactándonos según se describe en nuestra Política de Privacidad. Actualmente no ofrecemos eliminación automática de cuenta desde la App."
+                            content: "Puedes eliminar tu cuenta en cualquier momento desde la App, con la opción \"Eliminar cuenta\" del Perfil, o contactándonos según se describe en nuestra Política de Privacidad. La eliminación es permanente, no se puede deshacer y borra de nuestros servidores los datos vinculados a tu cuenta. No cancela la suscripción Pro, que debe cancelarse por separado, según la Sección 4.3."
                         }
                     ]
                 },
@@ -546,15 +579,24 @@ export function TermsOfService() {
                     subsections: [
                         {
                             title: "4.1 Suscripción Pro",
-                            content: "Bible Planner ofrece una suscripción opcional 'Pro' con funciones adicionales. Las suscripciones están disponibles de forma mensual o anual."
+                            content: "Bible Planner ofrece una suscripción opcional 'Pro' con funciones adicionales, como estudios, chat y narración de capítulos sin los límites del plan gratuito, y todos los episodios. Las suscripciones son mensuales o anuales y se renuevan automáticamente al final de cada período hasta que las canceles. El precio y las funciones incluidas se muestran en la App antes de suscribirte."
                         },
                         {
                             title: "4.2 Procesamiento de Pagos",
-                            content: "En Android e iOS, todos los pagos se procesan a través de Google Play Store o Apple App Store. En Escritorio, los pagos se procesan mediante una página de checkout en la web, operada por RevenueCat y abierta en el navegador de tu sistema, en lugar de una tienda de aplicaciones. Utilizamos RevenueCat para gestionar y validar el estado de tu suscripción en todas las plataformas."
+                            content: "Los pagos se procesan a través de Google Play Store en Android, de Apple App Store en iOS y macOS y de una página de pago operada por RevenueCat en la versión Web. Utilizamos RevenueCat para gestionar y validar el estado de tu suscripción en todas las plataformas. Una suscripción vinculada a tu cuenta activa Pro en todas las plataformas en las que inicies sesión con ella."
                         },
                         {
-                            title: "4.3 Gestión y Cancelación",
-                            content: "Puedes gestionar o cancelar tu suscripción en cualquier momento a través de los ajustes de la tienda de tu dispositivo (Apple ID o cuenta de Google)."
+                            title: "4.3 Gestión, Cambio de Plan y Cancelación",
+                            list: [
+                                "Puedes gestionar o cancelar tu suscripción en cualquier momento donde la contrataste: en Google Play, en la App Store o, para suscripciones hechas en el sitio web, en el portal del suscriptor. La App te indica el camino",
+                                "Al cancelar, conservas Pro hasta el final del período ya pagado",
+                                "Puedes cambiar entre los planes mensual y anual. Cuándo entra en vigor el cambio y cómo se cobra dependen de la tienda y se informan antes de confirmar",
+                                "Los reembolsos siguen las políticas de la tienda donde te suscribiste y la legislación de protección al consumidor aplicable"
+                            ]
+                        },
+                        {
+                            title: "4.4 Plan Gratuito y Videos con Recompensa",
+                            content: "El plan gratuito tiene límites de uso, que pueden cambiar con el tiempo. En Android e iOS, la App puede ofrecer la opción de ver un video publicitario para desbloquear determinados contenidos. Verlo es opcional y depende de la disponibilidad de videos. El contenido desbloqueado no tiene valor en efectivo."
                         }
                     ]
                 },
@@ -570,14 +612,14 @@ export function TermsOfService() {
                             list: [
                                 "Eres dueño de todos los datos que creas utilizando la App, incluyendo tu progreso de lectura, notas y preferencias",
                                 "Los datos se almacenan localmente en tu dispositivo y, si inicias sesión, también se sincronizan con nuestra base de datos en la nube para que estén disponibles en todos tus dispositivos",
-                                "Tienes derecho a solicitar la eliminación de tu cuenta y de los datos sincronizados en la nube en cualquier momento; el progreso almacenado localmente se puede borrar directamente desde la App"
+                                "Puedes eliminar tu cuenta y los datos sincronizados en la nube en cualquier momento, según la Sección 3.3; el progreso almacenado localmente se puede borrar directamente desde la App"
                             ]
                         },
                         {
                             title: "5.3 Privacidad",
                             list: [
                                 "Las funciones principales de lectura y seguimiento de progreso funcionan sin conexión y no requieren conexión a internet",
-                                "Iniciar sesión, sincronizar, descargar versiones de la Biblia, usar el Estudio Diario con IA y verificar actualizaciones requieren conexión a internet",
+                                "Iniciar sesión, sincronizar, descargar versiones de la Biblia, usar los estudios y el chat con IA, escuchar capítulos y episodios por streaming y verificar actualizaciones requieren conexión a internet",
                                 "Consulta nuestra Política de Privacidad para más detalles sobre qué información recopilamos y cómo la utilizamos"
                             ]
                         }
@@ -594,7 +636,9 @@ export function TermsOfService() {
                                 "Intentar realizar ingeniería inversa, descompilar o desensamblar la App",
                                 "Eliminar o alterar cualquier aviso de derechos de autor, marca registrada u otros avisos de propiedad",
                                 "Interferir o interrumpir la funcionalidad de la App",
-                                "Utilizar la App para violar cualquier ley o regulación aplicable"
+                                "Utilizar la App para violar cualquier ley o regulación aplicable",
+                                "Usar el chat con IA para generar contenido ilegal o abusivo, o intentar eludir límites de uso o restricciones de acceso a contenido de pago",
+                                "Copiar, redistribuir o publicar los episodios y los audios de los capítulos de la App sin autorización, excepto mediante las funciones para compartir de la propia App"
                             ]
                         },
                         {
@@ -616,11 +660,12 @@ export function TermsOfService() {
                 },
                 {
                     title: "7. Contenido Generado por IA",
-                    content: "La función de Estudio Diario con IA utiliza un servicio de inteligencia artificial de terceros para generar automáticamente contenido devocional basado en el pasaje bíblico que estás leyendo. Este contenido:",
+                    content: "Los estudios y las respuestas del chat de la App son generados automáticamente por servicios de inteligencia artificial de terceros. Las voces que narran los capítulos son generadas por IA, y los episodios se producen con herramientas de IA, incluidos guiones, voces e imágenes. Este contenido:",
                     list: [
-                        "Se genera automáticamente y puede contener imprecisiones, omisiones o contenido que no refleje una tradición teológica específica",
-                        "No constituye orientación religiosa, teológica o profesional",
-                        "Debe utilizarse como material de apoyo al estudio, a tu propio criterio",
+                        "Puede contener imprecisiones, omisiones o contenido que no refleje una tradición teológica específica",
+                        "Puede citar pasajes bíblicos con diferencias respecto al texto publicado; compruébalos en la propia Biblia",
+                        "No constituye orientación religiosa, teológica ni profesional",
+                        "Debe usarse como apoyo complementario al estudio, a tu criterio",
                         "Puede estar sujeto a límites de uso según tu plan de suscripción"
                     ]
                 },
@@ -693,7 +738,7 @@ export function TermsOfService() {
                         },
                         {
                             title: "10.4 Servicios de Terceros",
-                            content: "La App integra servicios de terceros para proporcionar sus funciones, incluyendo Firebase (Google), Supabase, RevenueCat, Sentry (informe de fallos en Escritorio), Google Sign-In, Sign in with Apple y un proveedor de IA de terceros. No somos responsables de la disponibilidad, funcionalidad, seguridad o contenido de estos servicios de terceros, que se rigen por sus propios términos y políticas de privacidad."
+                            content: "La App integra servicios de terceros para proporcionar sus funciones, incluyendo Firebase (Google), Supabase, RevenueCat, Google AdMob, Google Gemini, Microsoft Azure, Cloudflare, Google Sign-In y Sign in with Apple. No somos responsables de la disponibilidad, funcionalidad, seguridad o contenido de estos servicios de terceros, que se rigen por sus propios términos y políticas de privacidad."
                         }
                     ]
                 },
@@ -707,11 +752,11 @@ export function TermsOfService() {
                 },
                 {
                     title: "13. Terminación",
-                    content: "Puedes dejar de usar la App en cualquier momento desinstalándola o, si tienes una cuenta, solicitando la eliminación de la cuenta según lo descrito en la Sección 3.3. Nos reservamos el derecho de terminar o suspender tu acceso a la App o a tu cuenta en cualquier momento, con o sin causa o aviso previo."
+                    content: "Puedes dejar de usar la App en cualquier momento desinstalándola o, si tienes una cuenta, eliminando la cuenta según lo descrito en la Sección 3.3. Nos reservamos el derecho de terminar o suspender tu acceso a la App o a tu cuenta en cualquier momento, con o sin causa o aviso previo."
                 },
                 {
                     title: "14. Respaldo y Recuperación de Datos",
-                    content: "Los datos almacenados solo localmente, que no se han sincronizado mediante el inicio de sesión, no tienen respaldo automático. Si inicias sesión, tu progreso, notas y favoritos se sincronizan con nuestra base de datos en la nube, lo que ofrece cierto nivel de respaldo mientras tu cuenta esté activa. Eres responsable de hacer una copia de seguridad de cualquier dato que desees conservar y que no esté sincronizado con tu cuenta."
+                    content: "Los datos almacenados solo localmente, que no se han sincronizado mediante el inicio de sesión, no tienen respaldo automático. Si inicias sesión, tu progreso, anotaciones, notas y favoritos se sincronizan con nuestra base de datos en la nube, lo que ofrece cierto nivel de respaldo mientras tu cuenta esté activa. Eres responsable de hacer una copia de seguridad de cualquier dato que desees conservar y que no esté sincronizado con tu cuenta."
                 },
                 {
                     title: "15. Indemnización",
