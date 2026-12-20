@@ -790,7 +790,7 @@ export function TermsOfService() {
     const lang = content[currentLang as keyof typeof content] || content.en;
 
     return (
-        <div style={{ padding: '4rem 0', minHeight: '100vh' }}>
+        <div className="legal-page" style={{ padding: '4rem 0', minHeight: '100vh' }}>
             <div className="container" style={{ maxWidth: '800px' }}>
                 <h1 className="animate-slide-up" style={{ fontSize: '2.5rem', marginBottom: '0.5rem', color: 'var(--color-text)' }}>
                     {lang.title}
