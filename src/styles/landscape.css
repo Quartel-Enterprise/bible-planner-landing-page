@@ -1,6 +1,7 @@
-/* Phones in landscape: plenty of width, very little height (320px to 430px). The max-height keeps tablets and desktop
-   windows on their own layout. Loaded last, from main.tsx; !important only beats values the components set inline. */
-@media (orientation: landscape) and (max-height: 500px) {
+/* Phones in landscape: plenty of width, very little height (320px to 430px). The max-height keeps tablets, and the
+   coarse pointer short desktop windows, on their own layout. Loaded last, from main.tsx; !important only beats values
+   the components set inline. */
+@media (orientation: landscape) and (max-height: 500px) and (pointer: coarse) {
   :root { --rail: 72px; --gutter: 24px; }
   html { scroll-padding-top: 16px; }
 
@@ -8,12 +9,13 @@
   .app { padding-left: var(--rail); }
   .site-header, .site-header.scrolled { position: fixed; inset: 0 auto 0 0; width: var(--rail); border: 0; border-right: 1px solid var(--border); }
   .site-header .wrap { flex-direction: column; gap: 8px; height: 100%; padding: 12px 0; }
-  .site-header .logo span { position: absolute; width: 1px; height: 1px; overflow: hidden; clip-path: inset(50%); }
+  .site-header .logo span { position: absolute; width: 1px; height: 1px; overflow: hidden; clip-path: inset(50%); white-space: nowrap; }
   .site-header .nav { display: none; }
   .header-end { margin: auto 0 0; flex-direction: column; gap: 4px; }
   .header-get { display: inline-flex; width: 60px; min-height: 44px; padding: 0 4px; border-radius: 14px; font-size: 11px; line-height: 1.15; white-space: normal; }
   .header-get svg { display: none; }
-  .site-header .menu-pop { inset: auto auto 0 calc(100% + 12px); }
+  /* From the rail's edge, whatever the button's width: the menu is centered in the rail. */
+  .site-header .menu-pop { inset: auto auto 0 calc(50% + var(--rail) / 2 + 8px); }
 
   /* Hero: the words and the phone side by side, within the first screen. */
   .hero { padding: 16px 0; }
@@ -49,13 +51,16 @@
 }
 
 /* The smallest phones, 568px to 700px wide. */
-@media (orientation: landscape) and (max-height: 500px) and (max-width: 700px) {
+@media (orientation: landscape) and (max-height: 500px) and (pointer: coarse) and (max-width: 700px) {
   :root { --gutter: 16px; }
   .hero-grid { gap: 16px; }
   .hero .lead { font-size: 14px; }
   .hero-note { display: none; }
-  .hero .store-row { display: grid; grid-template-columns: 1fr 1fr; }
+  /* The visitor's own badge on a row of its own, the other two below, at any width, and narrow enough to fit at 568px. */
+  .hero .store-row { display: grid; grid-template-columns: repeat(2, minmax(0, 1fr)); }
+  .hero .store.is-primary { grid-column: 1 / -1; }
   .hero .store, .hero .store.is-primary { min-height: 40px; justify-content: center; }
+  .hero .store strong { white-space: normal; }
   .hero .store small { display: none; }
   .hero .store svg { width: 20px; height: 20px; }
   .phone { width: 270px; }
