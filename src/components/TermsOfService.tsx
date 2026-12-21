@@ -7,7 +7,7 @@ export function TermsOfService() {
     const content = {
         en: {
             title: "Terms of Service",
-            lastUpdate: "Last Updated: December 18, 2026",
+            lastUpdate: "Last Updated: December 21, 2026",
             sections: [
                 {
                     title: "1. Acceptance of Terms",
@@ -154,7 +154,7 @@ export function TermsOfService() {
                     subsections: [
                         {
                             title: "8.1 App Content",
-                            content: "The App, including its design, code, features, and user interface, is the property of the App developers and is protected by copyright and other intellectual property laws. The App's source code is publicly available under a custom license that permits certain uses, such as personal use and modification, but prohibits commercial sale, rental, or redistribution of the Software without prior written permission from the copyright holder. See the LICENSE file in the App's public repository for the full terms."
+                            content: "The App, including its design, code, features, and user interface, is the property of the App developers and is protected by copyright and other intellectual property laws. The App is not open source. Its source code is publicly available under the PolyForm Strict License 1.0.0, which permits noncommercial use only and does not permit distributing the code or making changes to it. The Bible Planner name and icon are not licensed. See the LICENSE file in the App's public repository for the full terms."
                         },
                         {
                             title: "8.2 Bible Content",
@@ -267,7 +267,7 @@ export function TermsOfService() {
         },
         pt: {
             title: "Termos de Serviço",
-            lastUpdate: "Última Atualização: 18 de dezembro de 2026",
+            lastUpdate: "Última Atualização: 21 de dezembro de 2026",
             sections: [
                 {
                     title: "1. Aceitação dos Termos",
@@ -414,7 +414,7 @@ export function TermsOfService() {
                     subsections: [
                         {
                             title: "8.1 Conteúdo do App",
-                            content: "O App, incluindo seu design, código, recursos e interface do usuário, é propriedade dos desenvolvedores do App e é protegido por direitos autorais e outras leis de propriedade intelectual. O código-fonte do App está disponível publicamente sob uma licença personalizada, que permite determinados usos, como uso pessoal e modificação, mas proíbe a venda, locação ou redistribuição comercial do Software sem permissão prévia por escrito do titular dos direitos autorais. Consulte o arquivo LICENSE no repositório público do App para os termos completos."
+                            content: "O App, incluindo seu design, código, recursos e interface do usuário, é propriedade dos desenvolvedores do App e é protegido por direitos autorais e outras leis de propriedade intelectual. O App não é de código aberto. O código-fonte do App está disponível publicamente sob a licença PolyForm Strict 1.0.0, que permite apenas uso não comercial e não permite distribuir o código nem alterá-lo. O nome e o ícone do Bible Planner não são licenciados. Consulte o arquivo LICENSE no repositório público do App para os termos completos."
                         },
                         {
                             title: "8.2 Conteúdo da Bíblia",
@@ -527,7 +527,7 @@ export function TermsOfService() {
         },
         es: {
             title: "Términos de Servicio",
-            lastUpdate: "Última Actualización: 18 de diciembre de 2026",
+            lastUpdate: "Última Actualización: 21 de diciembre de 2026",
             sections: [
                 {
                     title: "1. Aceptación de los Términos",
@@ -674,7 +674,7 @@ export function TermsOfService() {
                     subsections: [
                         {
                             title: "8.1 Contenido de la App",
-                            content: "La App, incluyendo su diseño, código, características e interfaz de usuario, es propiedad de los desarrolladores de la App y está protegida por derechos de autor y otras leyes de propiedad intelectual. El código fuente de la App está disponible públicamente bajo una licencia personalizada, que permite ciertos usos, como el uso personal y la modificación, pero prohíbe la venta, alquiler o redistribución comercial del Software sin permiso previo por escrito del titular de los derechos de autor. Consulta el archivo LICENSE en el repositorio público de la App para conocer los términos completos."
+                            content: "La App, incluyendo su diseño, código, características e interfaz de usuario, es propiedad de los desarrolladores de la App y está protegida por derechos de autor y otras leyes de propiedad intelectual. La App no es de código abierto. El código fuente de la App está disponible públicamente bajo la licencia PolyForm Strict 1.0.0, que solo permite el uso no comercial y no permite distribuir el código ni modificarlo. El nombre y el icono de Bible Planner no se licencian. Consulta el archivo LICENSE en el repositorio público de la App para conocer los términos completos."
                         },
                         {
                             title: "8.2 Contenido de la Biblia",
