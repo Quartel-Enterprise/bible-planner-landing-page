@@ -1,6 +1,5 @@
 /* Phones in landscape: plenty of width, very little height (320px to 430px). The max-height keeps tablets, and the
-   coarse pointer short desktop windows, on their own layout. Loaded last, from main.tsx; !important only beats values
-   the components set inline. */
+   coarse pointer short desktop windows, on their own layout. Loaded last, from main.tsx. */
 @media (orientation: landscape) and (max-height: 500px) and (pointer: coarse) {
   :root { --rail: 72px; --gutter: 24px; }
   html { scroll-padding-top: 16px; }
@@ -12,7 +11,7 @@
   .site-header .logo span { position: absolute; width: 1px; height: 1px; overflow: hidden; clip-path: inset(50%); white-space: nowrap; }
   .site-header .nav { display: none; }
   .header-end { margin: auto 0 0; flex-direction: column; gap: 4px; }
-  .header-get { display: inline-flex; width: 60px; min-height: 44px; padding: 0 4px; border-radius: 14px; font-size: 11px; line-height: 1.15; white-space: normal; }
+  .header-get { display: inline-flex; width: 64px; min-height: 44px; padding: 0 2px; border-radius: 14px; font-size: 11px; line-height: 1.15; white-space: normal; overflow-wrap: anywhere; }
   .header-get svg { display: none; }
   /* From the rail's edge, whatever the button's width: the menu is centered in the rail. */
   .site-header .menu-pop { inset: auto auto 0 calc(50% + var(--rail) / 2 + 8px); }
@@ -27,17 +26,17 @@
   .hero .store, .hero .store.is-primary { min-height: 44px; padding: 6px 12px; gap: 8px; }
   .hero .store strong { font-size: 14px; }
   .hero-note { margin-top: 6px; font-size: 14px; }
-  .showcase { padding: 0; }
   /* Smaller and shorter, not only smaller: the screen scrolls, so its controls stay big enough to tap. */
-  .phone { zoom: 0.75; width: 300px; height: calc((100vh - 32px) / 0.75); height: calc((100svh - 32px) / 0.75); border-radius: 36px; }
+  .showcase { width: 225px; height: calc(100vh - 32px); height: calc(100svh - 32px); padding: 0; }
+  .phone { position: absolute; top: 0; left: 0; place-self: start; width: calc(100% / 0.75); height: calc(100% / 0.75); scale: 0.75; transform-origin: 0 0; border-radius: 36px; }
   .screen { border-radius: 27px; }
   .float { display: none; }
 
   .section { padding: 40px 0; }
   .section-head { margin-bottom: 24px; }
 
-  .legal-page { padding: 24px 0 !important; }
-  .legal-page h1 { margin-top: 0; font-size: 28px !important; }
+  .legal-page { padding: 24px 0; }
+  .legal-page h1 { margin-top: 0; font-size: 28px; }
 
   .open-source-section { padding: 24px 0 32px; min-height: auto; }
   .open-source-title { margin: 0 0 12px; font-size: 28px; }
@@ -46,8 +45,8 @@
   .open-source-grid { grid-template-columns: repeat(2, minmax(0, 1fr)); gap: 16px; }
   .open-source-card { padding: 16px; }
 
-  .download-modal { padding: 20px !important; }
-  .download-modal p { margin: 0 0 16px !important; }
+  .download-modal { padding: 20px; }
+  .download-modal p { margin: 0 0 16px; }
 }
 
 /* The smallest phones, 568px to 700px wide. */
@@ -63,5 +62,5 @@
   .hero .store strong { white-space: normal; }
   .hero .store small { display: none; }
   .hero .store svg { width: 20px; height: 20px; }
-  .phone { width: 270px; }
+  .showcase { width: 203px; }
 }

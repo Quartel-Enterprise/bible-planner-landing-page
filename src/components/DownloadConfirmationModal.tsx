@@ -80,7 +80,6 @@ export const DownloadConfirmationModal: React.FC<DownloadConfirmationModalProps>
                     backgroundColor: 'var(--color-surface)',
                     color: 'var(--color-text)',
                     borderRadius: '16px',
-                    padding: '2rem',
                     maxWidth: '480px',
                     width: '100%',
                     maxHeight: '100%',
@@ -101,7 +100,7 @@ export const DownloadConfirmationModal: React.FC<DownloadConfirmationModalProps>
                     </button>
                 </div>
 
-                <p style={{ color: 'var(--color-text-secondary)', marginBottom: '2rem', lineHeight: 1.6 }}>
+                <p style={{ color: 'var(--color-text-secondary)', lineHeight: 1.6 }}>
                     {message}
                 </p>
 
