@@ -75,14 +75,15 @@ export const DownloadConfirmationModal: React.FC<DownloadConfirmationModalProps>
             onClick={onClose}
         >
             <div
-                className={contentAnimationClass}
+                className={`download-modal ${contentAnimationClass}`}
                 style={{
                     backgroundColor: 'var(--color-surface)',
                     color: 'var(--color-text)',
                     borderRadius: '16px',
-                    padding: '2rem',
                     maxWidth: '480px',
                     width: '100%',
+                    maxHeight: '100%',
+                    overflowY: 'auto',
                     boxShadow: '0 20px 25px -5px rgba(0, 0, 0, 0.1), 0 10px 10px -5px rgba(0, 0, 0, 0.04)',
                     border: '1px solid var(--color-border)',
                     position: 'relative'
@@ -99,7 +100,7 @@ export const DownloadConfirmationModal: React.FC<DownloadConfirmationModalProps>
                     </button>
                 </div>
 
-                <p style={{ color: 'var(--color-text-secondary)', marginBottom: '2rem', lineHeight: 1.6 }}>
+                <p style={{ color: 'var(--color-text-secondary)', lineHeight: 1.6 }}>
                     {message}
                 </p>
 
