@@ -21,8 +21,8 @@ const resources = {
       "modal_cancel": "Continue to {{clickedStore}}",
       "open_source": "Source Code",
       "open_source_title": "Public Source Code",
-      "open_source_message": "The Bible Planner code is public on GitHub for anyone to read. Feedback is welcome!",
-      "open_source_warning": "The app is not open source. Its code is under the PolyForm Strict License 1.0.0: noncommercial use only, with no distribution or changes. The Bible Planner name and icon are not licensed.",
+      "open_source_message": "The Bible Planner code is public on GitHub for anyone to read. Feedback is welcome through GitHub issues!",
+      "open_source_warning": "This is not open source. The Client repository is under the PolyForm Strict License 1.0.0: noncommercial use only, with no distribution or changes, unless authorized in writing. The Web Client repository is all rights reserved. The Bible Planner name and icon are not licensed.",
       "client": "Client",
       "web_client": "Web Client",
       "view_on_github": "View on GitHub"
@@ -46,8 +46,8 @@ const resources = {
       "modal_cancel": "Continuar para {{clickedStore}}",
       "open_source": "Código-fonte",
       "open_source_title": "Código-fonte Público",
-      "open_source_message": "O código do Bible Planner é público no GitHub para quem quiser ler. Opiniões são bem-vindas!",
-      "open_source_warning": "O app não é de código aberto. O código está sob a licença PolyForm Strict 1.0.0: apenas uso não comercial, sem distribuição nem alterações. O nome e o ícone do Bible Planner não são licenciados.",
+      "open_source_message": "O código do Bible Planner é público no GitHub para quem quiser ler. Opiniões são bem-vindas pelas issues do GitHub!",
+      "open_source_warning": "Este não é um projeto de código aberto. O repositório Cliente está sob a licença PolyForm Strict 1.0.0: apenas uso não comercial, sem distribuição nem alterações, salvo autorização por escrito. O repositório Cliente Web tem todos os direitos reservados. O nome e o ícone do Bible Planner não são licenciados.",
       "client": "Cliente",
       "web_client": "Cliente Web",
       "view_on_github": "Ver no GitHub"
@@ -71,8 +71,8 @@ const resources = {
       "modal_cancel": "Continuar a {{clickedStore}}",
       "open_source": "Código fuente",
       "open_source_title": "Código Fuente Público",
-      "open_source_message": "El código de Bible Planner es público en GitHub para quien quiera leerlo. ¡Las opiniones son bienvenidas!",
-      "open_source_warning": "La app no es de código abierto. Su código está bajo la licencia PolyForm Strict 1.0.0: solo uso no comercial, sin distribución ni cambios. El nombre y el icono de Bible Planner no se licencian.",
+      "open_source_message": "El código de Bible Planner es público en GitHub para quien quiera leerlo. ¡Las opiniones son bienvenidas en las issues de GitHub!",
+      "open_source_warning": "Este no es un proyecto de código abierto. El repositorio Cliente está bajo la licencia PolyForm Strict 1.0.0: solo uso no comercial, sin distribución ni cambios, salvo autorización por escrito. El repositorio Cliente Web tiene todos los derechos reservados. El nombre y el icono de Bible Planner no se licencian.",
       "client": "Cliente",
       "web_client": "Cliente Web",
       "view_on_github": "Ver en GitHub"
