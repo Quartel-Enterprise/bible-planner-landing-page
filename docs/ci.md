@@ -4,7 +4,7 @@ Every pull request into `main` runs these workflows (`.github/workflows/`):
 
 | Workflow | What it does |
 | --- | --- |
-| `build` | `npm ci`, `npm test` (the unit tests of the [episode share links](episode-links.md)) and `npm run build` (the release-notes feeds, the TypeScript check, then Vite) on Node 24. Also runs on every push to `main`. |
+| `build` | `npm ci`, `npm test` (the unit tests, the check of the [legal texts](legal.md) among them) and `npm run build` (the release-notes feeds, the TypeScript check, then Vite) on Node 24. Also runs on every push to `main`. |
 | `release-notes` | `node scripts/build-release-notes.mjs --check`: fails on a version's file the apps couldn't read (see [Release notes](release-notes.md)). Runs only when `release-notes/`, the script or the workflow changes. |
 | `ai-review` | The Claude review, when the pull request opens (see [AI review](#ai-review)). |
 | `ai-review-on-request` | The Claude review again, when the `ai-review` label is added. |

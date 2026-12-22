@@ -116,6 +116,10 @@ The application uses Firebase Remote Config for real-time feature management. Fo
 
 The site serves the feed the Bible Planner apps read their release notes from, `/release-notes/<language>.json`, built from one file per version and language in `release-notes/`. See [Release notes](docs/release-notes.md).
 
+## ⚖️ Legal pages
+
+The privacy policy and the terms of service are written once, in Markdown (`public/legal/<page>.<language>.md`), which both the site's pages and the apps draw. See [Legal pages](docs/legal.md).
+
 ## 🔗 Episode share links
 
 `https://www.bibleplanner.app/e/<book>/<number>` is an episode's share link: link-preview crawlers get the episode's meta tags, a browser is redirected to the web app, and the installed apps open it themselves (`/.well-known/`). See [Episode share links](docs/episode-links.md).

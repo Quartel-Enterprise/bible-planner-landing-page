@@ -4,7 +4,7 @@ The site is the Cloudflare Pages project `bible-planner-landing`, in the same Cl
 (`web.bibleplanner.app`, the Pages project `bible-planner-web`) and the media Workers (`media.bibleplanner.app`).
 
 - **The files** are what `npm run build` writes to `dist/`: the landing (`index.html` and its bundles), `public/`'s
-  files (`robots.txt`, `app-ads.txt`, the pictures, `/.well-known/`) and the release-notes feeds.
+  files (`robots.txt`, `app-ads.txt`, the pictures, `/.well-known/`, the [legal texts](legal.md)) and the release-notes feeds.
 - **A Pages Function** ([`functions/_middleware.ts`](../functions/_middleware.ts), whose logic is
   [`edge/site.ts`](../edge/site.ts)) answers every path but the ones that are only ever files: `/assets/*`,
   `logo.png`, `icon.svg`, `robots.txt` and `app-ads.txt`
