@@ -13,6 +13,7 @@ const FILES: Record<string, [body: string, type: string]> = {
   '/.well-known/assetlinks.json': ['[]', 'application/json'],
   '/.well-known/apple-app-site-association': ['{"applinks":{}}', 'application/octet-stream'],
   '/release-notes/en.json': ['{"releases":[]}', 'application/json'],
+  '/legal/privacy.en.md': ['---\ntitle: Privacy Policy', 'text/markdown; charset=utf-8'],
   '/robots.txt': ['User-agent: *', 'text/plain; charset=utf-8'],
 }
 const site = () => {
@@ -150,6 +151,21 @@ test('a file asked for by name that the site does not have is a 404 anywhere', a
     assert.equal(response.status, 404, path)
     assert.equal(await response.text(), 'Not found\n')
   }
+})
+
+test('a legal text is its file, a 304 for whoever has it, and a 404 in a language it is not in', async () => {
+  const same = { 'User-Agent': SAFARI, 'If-None-Match': '"same"' }
+  const text = await answer('/legal/privacy.en.md')
+  assert.equal(text.status, 200)
+  assert.equal(text.headers.get('ETag'), '"same"')
+  assert.equal(text.headers.get('Access-Control-Allow-Origin'), '*')
+  const kept = await answer('/legal/privacy.en.md', same)
+  assert.equal(kept.status, 304)
+  assert.equal(kept.headers.get('Access-Control-Allow-Origin'), '*')
+  const missing = await answer('/legal/privacy.fr.md')
+  assert.equal(missing.status, 404)
+  assert.equal(missing.headers.get('Access-Control-Allow-Origin'), '*')
+  assert.equal((await answer('/legal/privacy.fr.md', same)).status, 404)
 })
 
 test('every other path is the site’s own file, or the landing', async () => {

@@ -11,6 +11,8 @@ const SITE_HOSTS = [APEX_HOST, new URL(SITE_ORIGIN).hostname]
 // The folders whose files something other than a browser asks for by name: see fileOrNotFound.
 const WELL_KNOWN = '/.well-known/'
 const RELEASE_NOTES = '/release-notes/'
+// The legal texts the apps draw (docs/legal.md): a file, or a 404 for a language with none, as any other file.
+const LEGAL = '/legal/'
 // A file, at the root or not: no page's address has an extension. Not .html: /index.html is the landing.
 const FILE_NAME = /\.(?!html$)[a-z0-9]+$/i
 // Why: the file has no extension to tell its type by, and Apple reads it only as JSON.
@@ -84,5 +86,9 @@ async function answer(request: Request, assets: Assets, fetcher: typeof fetch): 
   // landing for it. Why a 304 is asked again without conditions: it doesn't say
   // whether it stands for the file or for the landing, which the site once answered under these paths.
   const checked = file.status === 304 ? await assets.fetch(unconditional(request)) : file
-  return isLanding(checked) ? notFound({}) : file
+  // Why any origin may read a legal text, and its 404: the web app reads it from web.bibleplanner.app.
+  const isLegal = url.pathname.startsWith(LEGAL)
+  const headers: Record<string, string> = isLegal ? { 'Access-Control-Allow-Origin': '*' } : {}
+  if (isLanding(checked)) return notFound(headers)
+  return isLegal ? withHeaders(file, headers) : file
 }
