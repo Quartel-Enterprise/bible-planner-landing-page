@@ -48,9 +48,22 @@ for (const page of PAGES) {
     }
   })
 
-  test(`${page}: sections are numbered in order, each with an anchor of its own`, () => {
-    const sections = read(page, 'en').blocks.filter((block) => block.kind === 'section')
-    assert.deepEqual(sections.map(({ title }) => number(title)), sections.map((_, index) => `${index + 1}.`))
+  // Why: the texts refer to one another by these numbers ("Section 4.3").
+  test(`${page}: sections and headings are numbered in order, each section with an anchor of its own`, () => {
+    const { blocks } = read(page, 'en')
+    const sections = blocks.filter((block) => block.kind === 'section')
+    let section = 0
+    let heading = 0
+    for (const block of blocks) {
+      if (block.kind === 'section' || (block.kind === 'callout' && number(block.title))) {
+        section += 1
+        heading = 0
+        assert.equal(number(block.title), `${section}.`, block.title)
+      } else if (block.kind === 'heading') {
+        heading += 1
+        assert.equal(number(block.text), `${section}.${heading}`, block.text)
+      }
+    }
     assert.equal(new Set(sections.map(({ anchor }) => anchor)).size, sections.length)
   })
 

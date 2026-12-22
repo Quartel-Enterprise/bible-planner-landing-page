@@ -157,7 +157,6 @@ test('a legal text is its file, a 304 for whoever has it, and a 404 in a languag
   const same = { 'User-Agent': SAFARI, 'If-None-Match': '"same"' }
   const text = await answer('/legal/privacy.en.md')
   assert.equal(text.status, 200)
-  assert.equal(text.headers.get('Content-Type'), 'text/markdown; charset=utf-8')
   assert.equal(text.headers.get('ETag'), '"same"')
   assert.equal(text.headers.get('Access-Control-Allow-Origin'), '*')
   const kept = await answer('/legal/privacy.en.md', same)

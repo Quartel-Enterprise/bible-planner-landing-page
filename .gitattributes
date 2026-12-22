@@ -1,0 +1,2 @@
+# The site and the apps read these byte by byte: the same line ends on every checkout.
+public/legal/*.md text eol=lf
