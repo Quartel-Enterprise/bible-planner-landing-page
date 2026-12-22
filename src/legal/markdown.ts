@@ -32,6 +32,10 @@ const isDate = (value: string) => {
   return !Number.isNaN(date.getTime()) && date.toISOString().startsWith(value)
 }
 
+// What a reader would take for the start of another block (a heading, a quote, a list, a rule, an attribute), in a
+// paragraph or in a list item.
+const BLOCK_START = /^(#|>|\d+[.)]( |$)|[*+] |-|\{|(_ *){3,}$)/
+
 function parseBlock(source: string, inCallout: boolean): LegalBlock {
   const lines = source.split('\n')
   const fail = (message: string): never => {
@@ -40,7 +44,9 @@ function parseBlock(source: string, inCallout: boolean): LegalBlock {
   if (lines.some((line) => line !== line.trim())) fail('a line has a space at its start or end')
   if (lines[0].startsWith('- ')) {
     if (!lines.every((line) => line.startsWith('- '))) fail("every line of a list is `- ` and an item's text")
-    return { kind: 'list', items: lines.map((line) => checked(line.slice(2))) }
+    const items = lines.map((line) => line.slice(2))
+    if (items.some((item) => BLOCK_START.test(item))) fail('a list item is text, not another block')
+    return { kind: 'list', items: items.map(checked) }
   }
   if (inCallout && /^[#|>]/.test(lines[0])) fail('a callout holds its title and one paragraph or list')
   if (lines[0].startsWith('> ')) {
@@ -67,7 +73,7 @@ function parseBlock(source: string, inCallout: boolean): LegalBlock {
     return { kind: 'section', title: checked(section[1]), anchor: section[2] }
   }
   if (line.startsWith('### ')) return { kind: 'heading', text: checked(line.slice(4)) }
-  if (/^(#|>|\d+\. |[*+] |-|\{)/.test(line)) fail('not a construct the legal texts take')
+  if (BLOCK_START.test(line)) fail('not a construct the legal texts take')
   return { kind: 'paragraph', text: checked(line) }
 }
 
@@ -78,6 +84,8 @@ function checked(text: string): string {
 
 /** A text's plain, **bold** and [linked](address) parts. */
 export function parseInline(text: string): LegalSpan[] {
+  // Why: a reader takes ~~ for a strikethrough and &name; for the character it names, where the site shows them as is.
+  if (/~~|&#?\w+;/.test(text)) throw new Error(`Markdown the legal texts don't take: "${text}"`)
   const spans: LegalSpan[] = []
   const plain = (part: string) => {
     if (/[*[\]<`\\|]/.test(part)) throw new Error(`Markdown the legal texts don't take: "${part.trim()}"`)

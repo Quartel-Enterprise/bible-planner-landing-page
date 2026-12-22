@@ -21,6 +21,7 @@ In this order:
 | `/e/<book>/<number>` | An episode's share link: a crawler's preview or a person's redirect ([Episode share links](episode-links.md)) |
 | `/release-notes/*` | The feed, with `Access-Control-Allow-Origin: *`, or a `404` for a language with none ([Release notes](release-notes.md)) |
 | `/.well-known/*` | The file (`apple-app-site-association` as `application/json`), or a `404` |
+| `/legal/*` | The text, with `Access-Control-Allow-Origin: *` (the web app reads it), or a `404` for a language with none ([Legal pages](legal.md)) |
 | A file the site doesn't have (a path with any extension but `.html`) | `404`, so that an agent or a crawler doesn't take the landing for it |
 | Any other path | Its file, or the landing for a path with none, which the site's router then reads (Pages does that for a site with no `404.html`) |
 

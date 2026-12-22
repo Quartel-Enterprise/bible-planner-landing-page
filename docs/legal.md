@@ -56,7 +56,7 @@ A paragraph, on one line, with **bold** and a [link](/terms#anchor).
   links to it exist.
 - **Inline**: `**bold**` and `[text](address)`, one never inside the other. An address is `/privacy` or `/terms`, with
   or without a section's anchor (`/privacy#security`; the page adds the language), `https://…` or `mailto:…`. Nothing
-  else: no italics, code, images, numbered or nested lists, line breaks or HTML.
+  else: no italics, strikethrough, code, images, numbered or nested lists, line breaks, HTML or its `&entities;`.
 - **`>` and `_` inside a line** are the characters themselves (`Profile > Privacy options`, `__oppref`): a reader must
   not take them for a quote or for emphasis.
 

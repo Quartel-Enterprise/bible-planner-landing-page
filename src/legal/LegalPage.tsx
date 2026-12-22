@@ -1,6 +1,7 @@
 import { useEffect, useMemo, type CSSProperties } from 'react';
 import { useTranslation } from 'react-i18next';
 import { Link } from 'react-router-dom';
+import { COPY } from '../landing/copy';
 import { parseInline, parseLegalDocument, type LegalBlock } from './markdown.ts';
 
 export type LegalLanguage = 'en' | 'pt' | 'es';
@@ -15,8 +16,6 @@ type Props = {
 /** A section and what is under it, or a callout, which stands as a section of its own with its text in a box. */
 type Section = { title: string; anchor?: string; isCallout: boolean; blocks: LegalBlock[]; headings: Heading[] };
 type Heading = { title: string; blocks: LegalBlock[] };
-
-const LOCALES: Record<LegalLanguage, string> = { en: 'en-US', pt: 'pt-BR', es: 'es' };
 
 const textStyle: CSSProperties = { lineHeight: 1.8, color: 'var(--color-text-secondary)' };
 const boxStyle: CSSProperties = {
@@ -61,7 +60,7 @@ function Blocks({ blocks, gap, language, style }: { blocks: LegalBlock[]; gap: s
         switch (block.kind) {
             case 'list':
                 return (
-                    <ul key={index} style={{ ...textStyle, paddingLeft: '1.5rem' }}>
+                    <ul key={index} style={{ ...textStyle, paddingLeft: '1.5rem', ...style }}>
                         {block.items.map((item, i) => (
                             <li key={i} style={{ marginBottom: '0.5rem' }}><Inline text={item} language={language} /></li>
                         ))}
@@ -93,13 +92,14 @@ function Blocks({ blocks, gap, language, style }: { blocks: LegalBlock[]; gap: s
 export function LegalPage({ sources, updated }: Props) {
     const { i18n } = useTranslation();
     const current = i18n.language.split('-')[0];
-    const language: LegalLanguage = current in sources ? current as LegalLanguage : 'en';
+    // Why hasOwn: `in` takes `constructor` (`?lng=constructor`) for a language.
+    const language: LegalLanguage = Object.hasOwn(sources, current) ? current as LegalLanguage : 'en';
     const { title, date, sections } = useMemo(() => {
         const document = parseLegalDocument(sources[language]);
         return {
             title: document.title,
             // Why UTC: the date has no time, and its midnight is still the day before west of Greenwich.
-            date: new Intl.DateTimeFormat(LOCALES[language], { dateStyle: 'long', timeZone: 'UTC' }).format(new Date(document.updated)),
+            date: new Intl.DateTimeFormat(COPY[language].locale, { dateStyle: 'long', timeZone: 'UTC' }).format(new Date(document.updated)),
             sections: toSections(document.blocks),
         };
     }, [sources, language]);
