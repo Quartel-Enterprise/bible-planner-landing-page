@@ -1,0 +1,342 @@
+{
+  "date": "2026-12-23",
+  "notes": [
+    {
+      "text": "Resalta con el lápiz óptico: pásalo por encima de las palabras del texto bíblico y toman el último color que usaste, con Deshacer a mano.",
+      "platforms": [
+        "android"
+      ]
+    },
+    {
+      "text": "El reproductor de episodios ahora tiene más atajos de teclado, como las flechas para saltar 5 segundos y F para la pantalla completa. Presiona ? para verlos todos.",
+      "platforms": [
+        "mac",
+        "web"
+      ]
+    },
+    {
+      "text": "Con un teclado conectado, ahora puedes controlar el reproductor de episodios con las teclas: espacio para reproducir o pausar, flechas para saltar 5 segundos y mucho más. Presiona ? para verlas todas.",
+      "platforms": [
+        "android",
+        "ios"
+      ]
+    },
+    {
+      "text": "Ahora puedes elegir las teclas del reproductor de episodios. Abre sus ajustes, luego Atajos de teclado, y elige la tecla que quieres cambiar. Si otro atajo ya la usa, la app te avisa.",
+      "platforms": [
+        "all"
+      ]
+    },
+    {
+      "text": "Ahora puedes leer la Política de Privacidad y los Términos de Servicio dentro de la app, desde tu Perfil, la pantalla de suscripción o antes de iniciar sesión, incluso sin conexión.",
+      "platforms": [
+        "android",
+        "ios",
+        "mac"
+      ]
+    },
+    {
+      "text": "Ahora puedes escribir a mano en las notas de los versículos: elige “A mano” y usa el dedo o el Apple Pencil, con bolígrafo, marcador y borrador.",
+      "platforms": [
+        "ios"
+      ]
+    },
+    {
+      "text": "En el iPad, escribe junto a los versículos con el Apple Pencil: cierra el panel de estudio y el margen al lado del texto recibe tus notas. En el iPhone Duo abierto, tienen una página propia.",
+      "platforms": [
+        "ios"
+      ]
+    },
+    {
+      "text": "Resalta con el Apple Pencil en el iPad: pásalo por encima de las palabras del texto bíblico y toman el último color que usaste, con Deshacer a mano.",
+      "platforms": [
+        "ios"
+      ]
+    },
+    {
+      "text": "Resalta solo un fragmento del versículo: mantén pulsada una palabra, arrastra hasta donde llega y toca un color. Anotar, compartir y copiar también funcionan solo con el fragmento.",
+      "platforms": [
+        "ios"
+      ]
+    },
+    {
+      "text": "Las notas que escribes a mano en otro dispositivo ahora también aparecen en el Mac: junto a los versículos en una ventana ancha, en la propia nota y en tus anotaciones.",
+      "platforms": [
+        "mac"
+      ]
+    },
+    {
+      "text": "Arrastra sobre las palabras de un versículo para resaltar solo un fragmento, anotarlo, compartirlo o copiarlo, también con ⌘C.",
+      "platforms": [
+        "mac"
+      ]
+    },
+    {
+      "text": "Ahora puedes llevar la app a tu teléfono desde la barra lateral o desde Perfil: apunta la cámara al código QR y se abre la tienda de tu teléfono.",
+      "platforms": [
+        "mac",
+        "web"
+      ]
+    },
+    {
+      "text": "En una tableta en horizontal, el reproductor de episodios ahora tiene el modo cine: el video ocupa todo el ancho de la pantalla y la lista de episodios queda debajo.",
+      "platforms": [
+        "android"
+      ]
+    },
+    {
+      "text": "En un iPad en horizontal, el reproductor de episodios ahora tiene el modo cine: el video ocupa todo el ancho de la pantalla y la lista de episodios queda debajo.",
+      "platforms": [
+        "ios"
+      ]
+    },
+    {
+      "text": "El reproductor de episodios ahora tiene el modo cine: el video ocupa todo el ancho de la ventana y la lista de episodios queda debajo. Presiona T para activarlo o desactivarlo.",
+      "platforms": [
+        "mac"
+      ]
+    },
+    {
+      "text": "Resalta solo un fragmento del versículo: mantén pulsada una palabra, elige hasta dónde llega y toca un color. Anotar, compartir y copiar también funcionan solo con el fragmento.",
+      "platforms": [
+        "android"
+      ]
+    },
+    {
+      "text": "El plan de lectura ahora tiene un menú para cambiar la fecha de inicio del plan o eliminar tu progreso.",
+      "platforms": [
+        "web"
+      ]
+    },
+    {
+      "text": "En iPad, un botón en el lector abre y cierra el panel lateral con el estudio del capítulo, para que leas solo con el texto en pantalla.",
+      "platforms": [
+        "ios"
+      ]
+    },
+    {
+      "text": "Un botón en el lector abre y cierra el panel lateral con el estudio del capítulo, para que leas solo con el texto en la ventana.",
+      "platforms": [
+        "mac"
+      ]
+    },
+    {
+      "text": "En tablets y teléfonos plegables abiertos, un botón en el lector abre y cierra el panel lateral con el estudio del capítulo, para que leas solo con el texto en pantalla.",
+      "platforms": [
+        "android"
+      ]
+    },
+    {
+      "text": "Ahora puedes escribir a mano en las notas de los versículos: elige “A mano” y usa el dedo o el lápiz, con bolígrafo, marcador y borrador.",
+      "platforms": [
+        "android"
+      ]
+    },
+    {
+      "text": "En tablets y plegables, escribe con el lápiz junto a cada versículo: con el panel lateral cerrado, el espacio al lado del texto se convierte en un margen para tus notas.",
+      "platforms": [
+        "android"
+      ]
+    },
+    {
+      "text": "En la computadora, en navegadores como Chrome, un episodio puede seguir en una ventana pequeña cuando cambias de pestaña.",
+      "platforms": [
+        "web"
+      ]
+    },
+    {
+      "text": "Los episodios ahora tienen el modo cine: un video más ancho, con los detalles y la lista de episodios debajo.",
+      "platforms": [
+        "web"
+      ]
+    },
+    {
+      "text": "Ahora puedes cambiar el volumen de un episodio o silenciarlo, y la elección se guarda para la próxima vez.",
+      "platforms": [
+        "web"
+      ]
+    },
+    {
+      "text": "Las notas que escribes a mano en otro dispositivo ahora también aparecen en la web: junto a los versículos en una ventana ancha, en la propia nota y en tus anotaciones.",
+      "platforms": [
+        "web"
+      ]
+    },
+    {
+      "text": "Resalta solo un fragmento del versículo: arrastra sobre las palabras, o mantén pulsada una en la pantalla táctil, y elige un color. Anotar, compartir y copiar también funcionan solo con el fragmento.",
+      "platforms": [
+        "web"
+      ]
+    },
+    {
+      "text": "En iPhone, Contactar soporte ahora se abre en su propia pantalla, y es más fácil leer todo lo que muestra.",
+      "platforms": [
+        "ios"
+      ]
+    },
+    {
+      "text": "En Contactar soporte, \"Para\" ahora está fuera del recuadro con la dirección de correo, y queda claro que solo se copia la dirección.",
+      "platforms": [
+        "all"
+      ]
+    },
+    {
+      "text": "Desplazarse por el capítulo en la pantalla de lectura ahora es más fluido.",
+      "platforms": [
+        "ios"
+      ]
+    },
+    {
+      "text": "La ventana de inicio de sesión ahora se ajusta a su contenido y tiene un botón para cerrar.",
+      "platforms": [
+        "mac"
+      ]
+    },
+    {
+      "text": "La opción del menú del plan para cambiar la fecha de inicio ahora muestra un calendario con lápiz, como en la pantalla Perfil.",
+      "platforms": [
+        "android"
+      ]
+    },
+    {
+      "text": "La fecha de inicio del plan en la pantalla Perfil ahora muestra un calendario con lápiz, como en el menú del plan.",
+      "platforms": [
+        "ios",
+        "mac",
+        "web"
+      ]
+    },
+    {
+      "text": "En el menú del plan de lectura, “Día de inicio del plan” ahora tiene un icono de calendario con lápiz, que indica que puedes cambiar el día.",
+      "platforms": [
+        "ios",
+        "mac"
+      ]
+    },
+    {
+      "text": "Con el teléfono en vertical, la Apariencia de la lectura ahora está en el menú Más opciones de la pantalla de lectura, y deja más espacio en la barra.",
+      "platforms": [
+        "android",
+        "ios",
+        "web"
+      ]
+    },
+    {
+      "text": "Los controles del reproductor de episodios ahora están en una barra debajo del progreso del video, y los ajustes se abren sobre el video, también en pantalla completa.",
+      "platforms": [
+        "web"
+      ]
+    },
+    {
+      "text": "Corregimos un problema que podía hacer que tu suscripción Pro pareciera inactiva por un rato al abrir la app o cuando se perdía la conexión a internet.",
+      "platforms": [
+        "all"
+      ]
+    },
+    {
+      "text": "Corregimos paneles difíciles de leer porque se veía la pantalla de atrás a través de ellos. En iPhone, los más largos que abres desde Perfil, como Tema e Idioma, ahora se abren por completo.",
+      "platforms": [
+        "ios"
+      ]
+    },
+    {
+      "text": "Corregimos el gesto de deslizar desde el borde izquierdo de la pantalla para volver, que no hacía nada.",
+      "platforms": [
+        "ios"
+      ]
+    },
+    {
+      "text": "Corregimos un problema por el que la hora que definías para una lectura completada se guardaba con una hora de diferencia en los días en que empieza o termina el horario de verano.",
+      "platforms": [
+        "all"
+      ]
+    },
+    {
+      "text": "La página de un libro ahora muestra su serie de episodios al instante, y los capítulos ya no saltan hacia abajo cuando se carga.",
+      "platforms": [
+        "all"
+      ]
+    },
+    {
+      "text": "Corregimos el ícono de reproducir que no aparecía en el botón para continuar una serie de episodios.",
+      "platforms": [
+        "ios"
+      ]
+    },
+    {
+      "text": "Corregimos un problema que podía hacer que el navegador olvidara todas tus configuraciones cuando había muchas.",
+      "platforms": [
+        "web"
+      ]
+    },
+    {
+      "text": "Al escuchar un capítulo, volver al versículo actual hace que el texto siga la narración de nuevo.",
+      "platforms": [
+        "ios",
+        "mac"
+      ]
+    },
+    {
+      "text": "En horizontal, las opciones que abres desde la pantalla Perfil, como donar o hablar con soporte, ahora aparecen en una ventana en el centro, en lugar de un panel en la parte inferior.",
+      "platforms": [
+        "android"
+      ]
+    },
+    {
+      "text": "Estrechar la ventana con un libro o una serie abierta junto a la lista ya no cierra la app.",
+      "platforms": [
+        "mac"
+      ]
+    },
+    {
+      "text": "Ampliar o cambiar el tamaño de la ventana ya no cierra la app en las pestañas Perfil y Planes.",
+      "platforms": [
+        "mac"
+      ]
+    },
+    {
+      "text": "Ventanas como Tema y Contactar soporte ahora siempre muestran su nombre en la parte superior, en lugar de mostrar a veces “Sin título”.",
+      "platforms": [
+        "mac"
+      ]
+    },
+    {
+      "text": "La ventana Nota ahora muestra el versículo y un espacio amplio para escribir, en lugar de un cuadro pequeño con el texto cortado.",
+      "platforms": [
+        "mac"
+      ]
+    },
+    {
+      "text": "El historial de conversaciones, el período personalizado en Anotaciones y la eliminación de la cuenta ahora abren ventanas que muestran todo su contenido.",
+      "platforms": [
+        "mac"
+      ]
+    },
+    {
+      "text": "Corregimos un problema por el que las fechas de tu suscripción seguían en la zona horaria anterior si la zona cambiaba con la página de la suscripción abierta.",
+      "platforms": [
+        "android",
+        "ios",
+        "mac"
+      ]
+    },
+    {
+      "text": "¿Escribiste mal el libro? La búsqueda igual te lleva al capítulo o versículo que pusiste: “Gnesis 2” ahora encuentra Génesis 2, en Libros y en Episodios.",
+      "platforms": [
+        "all"
+      ]
+    },
+    {
+      "text": "Corregimos un problema que impedía cargar las opciones de suscripción de Pro en la web.",
+      "platforms": [
+        "web"
+      ]
+    },
+    {
+      "text": "Corregimos un problema que podía dejar una pantalla cargando sin parar en la web. Cuando la conexión falla, ahora aparece un aviso y puedes volver a intentarlo.",
+      "platforms": [
+        "web"
+      ]
+    }
+  ]
+}
