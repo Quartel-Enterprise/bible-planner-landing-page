@@ -1,0 +1,342 @@
+{
+  "date": "2026-12-23",
+  "notes": [
+    {
+      "text": "Destaque com a caneta: passe por cima das palavras no texto bíblico e elas ganham a última cor que você usou, com Desfazer logo ali.",
+      "platforms": [
+        "android"
+      ]
+    },
+    {
+      "text": "O player de episódios agora tem mais atalhos de teclado, como as setas para pular 5 segundos e F para a tela cheia. Aperte ? para ver todos.",
+      "platforms": [
+        "mac",
+        "web"
+      ]
+    },
+    {
+      "text": "Com um teclado conectado, agora você controla o player de episódios pelas teclas: espaço para reproduzir ou pausar, setas para pular 5 segundos e muito mais. Aperte ? para ver todas.",
+      "platforms": [
+        "android",
+        "ios"
+      ]
+    },
+    {
+      "text": "Agora você pode escolher as teclas do player de episódios. Abra as configurações dele, depois Atalhos de teclado, e escolha a tecla que quer trocar. Se outro atalho já usar a mesma tecla, o app avisa.",
+      "platforms": [
+        "all"
+      ]
+    },
+    {
+      "text": "Agora dá para ler a Política de Privacidade e os Termos de Serviço dentro do app, pelo Perfil, pela tela de assinatura ou antes de entrar na conta, até sem internet.",
+      "platforms": [
+        "android",
+        "ios",
+        "mac"
+      ]
+    },
+    {
+      "text": "Agora dá para escrever à mão nas anotações dos versículos: escolha “À mão” e use o dedo ou o Apple Pencil, com caneta, marca-texto e borracha.",
+      "platforms": [
+        "ios"
+      ]
+    },
+    {
+      "text": "No iPad, escreva ao lado dos versículos com o Apple Pencil: feche o painel de estudo e a margem ao lado do texto recebe suas anotações. No iPhone Duo aberto, elas ganham uma página só delas.",
+      "platforms": [
+        "ios"
+      ]
+    },
+    {
+      "text": "Destaque com o Apple Pencil no iPad: passe por cima das palavras no texto bíblico e elas ganham a última cor que você usou, com Desfazer logo ali.",
+      "platforms": [
+        "ios"
+      ]
+    },
+    {
+      "text": "Destaque só um trecho do versículo: segure uma palavra, arraste até onde ele vai e toque em uma cor. Anotar, compartilhar e copiar também funcionam só com o trecho.",
+      "platforms": [
+        "ios"
+      ]
+    },
+    {
+      "text": "As anotações que você escreve à mão em outro aparelho agora aparecem também no Mac: ao lado dos versículos em uma janela larga, na própria anotação e em Marcações.",
+      "platforms": [
+        "mac"
+      ]
+    },
+    {
+      "text": "Arraste sobre as palavras de um versículo para destacar só um trecho, anotar, compartilhar ou copiar, também com ⌘C.",
+      "platforms": [
+        "mac"
+      ]
+    },
+    {
+      "text": "Agora dá para levar o app para o celular pela barra lateral ou pelo Perfil: aponte a câmera para o QR Code e ele abre a loja do seu celular.",
+      "platforms": [
+        "mac",
+        "web"
+      ]
+    },
+    {
+      "text": "No tablet na horizontal, o player de episódios agora tem o modo teatro: o vídeo ocupa toda a largura da tela e a lista de episódios fica embaixo dele.",
+      "platforms": [
+        "android"
+      ]
+    },
+    {
+      "text": "No iPad na horizontal, o player de episódios agora tem o modo teatro: o vídeo ocupa toda a largura da tela e a lista de episódios fica embaixo dele.",
+      "platforms": [
+        "ios"
+      ]
+    },
+    {
+      "text": "O player de episódios agora tem o modo teatro: o vídeo ocupa toda a largura da janela e a lista de episódios fica embaixo dele. Aperte T para ligar ou desligar.",
+      "platforms": [
+        "mac"
+      ]
+    },
+    {
+      "text": "Destaque só um trecho do versículo: segure uma palavra, escolha até onde ele vai e toque em uma cor. Anotar, compartilhar e copiar também funcionam só com o trecho.",
+      "platforms": [
+        "android"
+      ]
+    },
+    {
+      "text": "O plano de leitura agora tem um menu para mudar a data de início do plano ou deletar o seu progresso.",
+      "platforms": [
+        "web"
+      ]
+    },
+    {
+      "text": "No iPad, um botão no leitor abre e fecha o painel lateral com o estudo do capítulo, para você ler só com o texto na tela.",
+      "platforms": [
+        "ios"
+      ]
+    },
+    {
+      "text": "Um botão no leitor abre e fecha o painel lateral com o estudo do capítulo, para você ler só com o texto na janela.",
+      "platforms": [
+        "mac"
+      ]
+    },
+    {
+      "text": "Em tablets e celulares dobráveis abertos, um botão no leitor abre e fecha o painel lateral com o estudo do capítulo, para você ler só com o texto na tela.",
+      "platforms": [
+        "android"
+      ]
+    },
+    {
+      "text": "Agora dá para escrever à mão nas anotações dos versículos: escolha “À mão” e use o dedo ou a caneta, com caneta, marca-texto e borracha.",
+      "platforms": [
+        "android"
+      ]
+    },
+    {
+      "text": "Em tablets e dobráveis, escreva com a caneta ao lado de cada versículo: com o painel lateral fechado, o espaço ao lado do texto vira uma margem para suas anotações.",
+      "platforms": [
+        "android"
+      ]
+    },
+    {
+      "text": "No computador, em navegadores como o Chrome, um episódio pode continuar em uma janelinha quando você muda de aba.",
+      "platforms": [
+        "web"
+      ]
+    },
+    {
+      "text": "Os episódios agora têm o modo teatro: um vídeo mais largo, com os detalhes e a lista de episódios logo abaixo.",
+      "platforms": [
+        "web"
+      ]
+    },
+    {
+      "text": "Agora você pode mudar o volume de um episódio ou desativar o som, e a escolha fica salva para a próxima vez.",
+      "platforms": [
+        "web"
+      ]
+    },
+    {
+      "text": "As anotações que você escreve à mão em outro aparelho agora aparecem também na web: ao lado dos versículos em uma janela larga, na própria anotação e em Marcações.",
+      "platforms": [
+        "web"
+      ]
+    },
+    {
+      "text": "Destaque só um trecho do versículo: arraste sobre as palavras, ou segure uma delas na tela sensível ao toque, e escolha uma cor. Anotar, compartilhar e copiar também funcionam só com o trecho.",
+      "platforms": [
+        "web"
+      ]
+    },
+    {
+      "text": "No iPhone, Contatar suporte agora abre em uma tela própria, e fica mais fácil ler tudo o que ela mostra.",
+      "platforms": [
+        "ios"
+      ]
+    },
+    {
+      "text": "Em Contatar suporte, o \"Para\" agora fica fora do quadro com o endereço de e-mail, e fica claro que só o endereço é copiado.",
+      "platforms": [
+        "all"
+      ]
+    },
+    {
+      "text": "Rolar o capítulo na tela de leitura ficou mais fluido.",
+      "platforms": [
+        "ios"
+      ]
+    },
+    {
+      "text": "A janela de login agora se ajusta ao conteúdo e tem um botão de fechar.",
+      "platforms": [
+        "mac"
+      ]
+    },
+    {
+      "text": "A opção do menu do plano para mudar a data de início agora mostra um calendário com lápis, como na tela Perfil.",
+      "platforms": [
+        "android"
+      ]
+    },
+    {
+      "text": "A data de início do plano na tela Perfil agora mostra um calendário com lápis, como no menu do plano.",
+      "platforms": [
+        "ios",
+        "mac",
+        "web"
+      ]
+    },
+    {
+      "text": "No menu do plano de leitura, “Data de início do plano” agora tem um ícone de calendário com lápis, mostrando que você pode mudar a data.",
+      "platforms": [
+        "ios",
+        "mac"
+      ]
+    },
+    {
+      "text": "Com o celular na vertical, a Aparência da leitura agora fica no menu Mais opções da tela de leitura, deixando mais espaço na barra.",
+      "platforms": [
+        "android",
+        "ios",
+        "web"
+      ]
+    },
+    {
+      "text": "Os controles do player de episódios agora ficam em uma barra abaixo do progresso do vídeo, e as configurações abrem sobre o vídeo, também em tela cheia.",
+      "platforms": [
+        "web"
+      ]
+    },
+    {
+      "text": "Corrigimos um problema que podia fazer sua assinatura Pro parecer inativa por um tempo ao abrir o app ou quando a internet caía.",
+      "platforms": [
+        "all"
+      ]
+    },
+    {
+      "text": "Corrigimos painéis difíceis de ler porque a tela de trás aparecia através deles. No iPhone, os mais longos que você abre pelo Perfil, como Tema e Idioma, agora abrem por completo.",
+      "platforms": [
+        "ios"
+      ]
+    },
+    {
+      "text": "Corrigimos o gesto de deslizar a partir da borda esquerda da tela para voltar, que não fazia nada.",
+      "platforms": [
+        "ios"
+      ]
+    },
+    {
+      "text": "Corrigimos um problema em que a hora que você definia para uma leitura concluída era salva com uma hora de diferença nos dias em que o horário de verão começa ou termina.",
+      "platforms": [
+        "all"
+      ]
+    },
+    {
+      "text": "A página de um livro agora mostra a série de episódios na hora, e os capítulos não pulam mais para baixo quando ela carrega.",
+      "platforms": [
+        "all"
+      ]
+    },
+    {
+      "text": "Corrigimos o ícone de reproduzir que não aparecia no botão de continuar uma série de episódios.",
+      "platforms": [
+        "ios"
+      ]
+    },
+    {
+      "text": "Corrigimos um problema que podia fazer o navegador esquecer todas as suas configurações quando havia muitas delas.",
+      "platforms": [
+        "web"
+      ]
+    },
+    {
+      "text": "Ao ouvir um capítulo, voltar ao versículo atual faz o texto acompanhar a narração de novo.",
+      "platforms": [
+        "ios",
+        "mac"
+      ]
+    },
+    {
+      "text": "Com o aparelho na horizontal, as opções abertas pela tela Perfil, como doar ou falar com o suporte, agora aparecem em uma janela no centro, e não em um painel na parte de baixo.",
+      "platforms": [
+        "android"
+      ]
+    },
+    {
+      "text": "Estreitar a janela com um livro ou uma série aberta ao lado da lista não fecha mais o app.",
+      "platforms": [
+        "mac"
+      ]
+    },
+    {
+      "text": "Ampliar ou redimensionar a janela não fecha mais o app nas abas Perfil e Planos.",
+      "platforms": [
+        "mac"
+      ]
+    },
+    {
+      "text": "Janelas como Tema e Contatar suporte agora sempre mostram o nome no topo, em vez de às vezes mostrar “Sem título”.",
+      "platforms": [
+        "mac"
+      ]
+    },
+    {
+      "text": "A janela Anotação agora mostra o versículo e um espaço largo para escrever, em vez de uma caixa pequena com o texto cortado.",
+      "platforms": [
+        "mac"
+      ]
+    },
+    {
+      "text": "O histórico de conversas, o período personalizado em Marcações e a exclusão da conta agora abrem janelas que mostram todo o conteúdo.",
+      "platforms": [
+        "mac"
+      ]
+    },
+    {
+      "text": "Corrigimos um problema em que as datas da sua assinatura continuavam no fuso horário antigo se o fuso mudasse com a página da assinatura aberta.",
+      "platforms": [
+        "android",
+        "ios",
+        "mac"
+      ]
+    },
+    {
+      "text": "Errou o nome do livro? A busca ainda leva ao capítulo ou versículo digitado: “Gnesis 2” agora encontra Gênesis 2, em Livros e em Episódios.",
+      "platforms": [
+        "all"
+      ]
+    },
+    {
+      "text": "Corrigimos um problema que impedia as opções de assinatura do Pro de carregar na web.",
+      "platforms": [
+        "web"
+      ]
+    },
+    {
+      "text": "Corrigimos um problema que podia deixar uma tela carregando sem parar na web. Quando a conexão falha, agora aparece um aviso e você pode tentar de novo.",
+      "platforms": [
+        "web"
+      ]
+    }
+  ]
+}

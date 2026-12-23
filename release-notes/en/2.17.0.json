@@ -1,0 +1,342 @@
+{
+  "date": "2026-12-23",
+  "notes": [
+    {
+      "text": "Highlight with a stylus: draw it over the words in the Bible text and they get the last color you used, with Undo right there.",
+      "platforms": [
+        "android"
+      ]
+    },
+    {
+      "text": "The episode player now has more keyboard shortcuts, such as the arrows to skip 5 seconds and F for full screen. Press ? to see them all.",
+      "platforms": [
+        "mac",
+        "web"
+      ]
+    },
+    {
+      "text": "With a keyboard connected, you can now control the episode player with its keys: space to play or pause, the arrows to skip 5 seconds, and more. Press ? to see them all.",
+      "platforms": [
+        "android",
+        "ios"
+      ]
+    },
+    {
+      "text": "You can now choose the keys of the episode player. Open its settings, then Keyboard shortcuts, and pick the key to change. If another shortcut already uses it, the app tells you.",
+      "platforms": [
+        "all"
+      ]
+    },
+    {
+      "text": "You can now read the Privacy Policy and the Terms of Service inside the app, from your Profile, the subscription screen or before you log in, even offline.",
+      "platforms": [
+        "android",
+        "ios",
+        "mac"
+      ]
+    },
+    {
+      "text": "Verse notes can now be handwritten: choose “By hand” and write with your finger or Apple Pencil, with a pen, a marker and an eraser.",
+      "platforms": [
+        "ios"
+      ]
+    },
+    {
+      "text": "On an iPad, write beside the verses with the Apple Pencil: close the study panel and the margin next to the text takes your notes. On an open iPhone Duo, your notes get a page of their own.",
+      "platforms": [
+        "ios"
+      ]
+    },
+    {
+      "text": "Highlight with Apple Pencil on iPad: draw it over the words in the Bible text and they get the last color you used, with Undo right there.",
+      "platforms": [
+        "ios"
+      ]
+    },
+    {
+      "text": "Highlight just a phrase of a verse: hold a word, drag to choose how far it goes, and pick a color. Notes, sharing and copying work on the phrase too.",
+      "platforms": [
+        "ios"
+      ]
+    },
+    {
+      "text": "Notes you write by hand on another device now show on the Mac too: beside the verses in a wide window, in the note itself and in your annotations.",
+      "platforms": [
+        "mac"
+      ]
+    },
+    {
+      "text": "Drag over the words of a verse to highlight just a phrase, add a note to it, share it or copy it, also with ⌘C.",
+      "platforms": [
+        "mac"
+      ]
+    },
+    {
+      "text": "You can now get the app on your phone from the sidebar or from Profile: point its camera at the QR code and it opens your phone's store.",
+      "platforms": [
+        "mac",
+        "web"
+      ]
+    },
+    {
+      "text": "On a tablet in landscape, the episode player now has a theater mode: the video takes the full width of the screen and the episode list goes below it.",
+      "platforms": [
+        "android"
+      ]
+    },
+    {
+      "text": "On an iPad in landscape, the episode player now has a theater mode: the video takes the full width of the screen and the episode list goes below it.",
+      "platforms": [
+        "ios"
+      ]
+    },
+    {
+      "text": "The episode player now has a theater mode: the video takes the full width of the window and the episode list goes below it. Press T to turn it on or off.",
+      "platforms": [
+        "mac"
+      ]
+    },
+    {
+      "text": "Highlight just a phrase of a verse: hold a word, choose how far it goes, and pick a color. Notes, sharing and copying work on the phrase too.",
+      "platforms": [
+        "android"
+      ]
+    },
+    {
+      "text": "The reading plan now has a menu to change the plan's start date or delete your progress.",
+      "platforms": [
+        "web"
+      ]
+    },
+    {
+      "text": "On iPad, a button in the reader opens and closes the side panel with the chapter study, so you can read with only the text on screen.",
+      "platforms": [
+        "ios"
+      ]
+    },
+    {
+      "text": "A button in the reader opens and closes the side panel with the chapter study, so you can read with only the text in the window.",
+      "platforms": [
+        "mac"
+      ]
+    },
+    {
+      "text": "On tablets and unfolded phones, a button in the reader opens and closes the side panel with the chapter study, so you can read with only the text on screen.",
+      "platforms": [
+        "android"
+      ]
+    },
+    {
+      "text": "Verse notes can now be handwritten: choose “By hand” and write with your finger or a stylus, with a pen, a marker and an eraser.",
+      "platforms": [
+        "android"
+      ]
+    },
+    {
+      "text": "On tablets and foldables, write with a stylus right beside each verse: with the side panel closed, the space next to the text becomes a margin for your notes.",
+      "platforms": [
+        "android"
+      ]
+    },
+    {
+      "text": "On a computer, in browsers such as Chrome, an episode can keep playing in a small window when you switch to another tab.",
+      "platforms": [
+        "web"
+      ]
+    },
+    {
+      "text": "Episodes now have a theater mode: a wider video, with the details and the episode list below it.",
+      "platforms": [
+        "web"
+      ]
+    },
+    {
+      "text": "You can now change the volume of an episode or mute it, and the choice is kept for next time.",
+      "platforms": [
+        "web"
+      ]
+    },
+    {
+      "text": "Notes you write by hand on another device now show on the web too: beside the verses on a wide window, in the note itself and in your annotations.",
+      "platforms": [
+        "web"
+      ]
+    },
+    {
+      "text": "Highlight just a phrase of a verse: drag over the words, or hold one on a touch screen, and pick a color. Notes, sharing and copying work on the phrase too.",
+      "platforms": [
+        "web"
+      ]
+    },
+    {
+      "text": "On iPhone, Contact support now opens on a screen of its own, so everything it shows is easier to read.",
+      "platforms": [
+        "ios"
+      ]
+    },
+    {
+      "text": "In Contact support, the \"To\" label is now outside the box with the email address, so it's clear that only the address is copied.",
+      "platforms": [
+        "all"
+      ]
+    },
+    {
+      "text": "Scrolling through a chapter on the reading screen is smoother.",
+      "platforms": [
+        "ios"
+      ]
+    },
+    {
+      "text": "The login window now fits its content and has a close button.",
+      "platforms": [
+        "mac"
+      ]
+    },
+    {
+      "text": "The plan menu's option to change the start date now shows a calendar with a pencil, as on the Profile screen.",
+      "platforms": [
+        "android"
+      ]
+    },
+    {
+      "text": "The plan start date on the Profile screen now shows a calendar with a pencil, as in the plan menu.",
+      "platforms": [
+        "ios",
+        "mac",
+        "web"
+      ]
+    },
+    {
+      "text": "In the reading plan menu, “Plan Start Day” now has an icon of a calendar with a pencil, showing that you can change the day.",
+      "platforms": [
+        "ios",
+        "mac"
+      ]
+    },
+    {
+      "text": "With the phone held upright, Reading appearance is now in the More options menu of the reading screen, leaving more room in the bar.",
+      "platforms": [
+        "android",
+        "ios",
+        "web"
+      ]
+    },
+    {
+      "text": "The episode player's controls are now in one bar under the video's progress, and its settings open over the video, also in full screen.",
+      "platforms": [
+        "web"
+      ]
+    },
+    {
+      "text": "Fixed a problem that could make your Pro subscription seem inactive for a while when the app opened or the internet connection dropped.",
+      "platforms": [
+        "all"
+      ]
+    },
+    {
+      "text": "Fixed panels that were hard to read because the screen behind them showed through. On iPhone, the longer ones you open from Profile, such as Theme and Language, now open at full height.",
+      "platforms": [
+        "ios"
+      ]
+    },
+    {
+      "text": "Fixed swiping from the left edge of the screen to go back, which did nothing.",
+      "platforms": [
+        "ios"
+      ]
+    },
+    {
+      "text": "Fixed a problem where the time you set for a completed reading was saved an hour off on days when the clocks change for daylight saving time.",
+      "platforms": [
+        "all"
+      ]
+    },
+    {
+      "text": "A book's page now shows its series of episodes right away, and the chapters no longer jump down when it loads.",
+      "platforms": [
+        "all"
+      ]
+    },
+    {
+      "text": "Fixed the missing play icon on the button that continues a series of episodes.",
+      "platforms": [
+        "ios"
+      ]
+    },
+    {
+      "text": "Fixed a problem that could make the browser forget all your settings once you had many of them.",
+      "platforms": [
+        "web"
+      ]
+    },
+    {
+      "text": "While listening to a chapter, going back to the current verse makes the text follow the narration again.",
+      "platforms": [
+        "ios",
+        "mac"
+      ]
+    },
+    {
+      "text": "In landscape, the options you open from the Profile screen, such as donating or talking to support, now appear in a centered window instead of a panel at the bottom.",
+      "platforms": [
+        "android"
+      ]
+    },
+    {
+      "text": "Narrowing the window with a book or a series open beside its list no longer closes the app.",
+      "platforms": [
+        "mac"
+      ]
+    },
+    {
+      "text": "Zooming or resizing the window no longer closes the app on the Profile and Plans tabs.",
+      "platforms": [
+        "mac"
+      ]
+    },
+    {
+      "text": "Windows such as Theme and Contact support now always show their name at the top, instead of sometimes showing “Untitled”.",
+      "platforms": [
+        "mac"
+      ]
+    },
+    {
+      "text": "The Note window now shows the verse and a full-width space to write, instead of a small box with cut-off text.",
+      "platforms": [
+        "mac"
+      ]
+    },
+    {
+      "text": "The conversation history, the custom period in Annotations and account deletion now open windows that show everything they hold.",
+      "platforms": [
+        "mac"
+      ]
+    },
+    {
+      "text": "Fixed a problem where the dates of your subscription kept showing in the old time zone if the time zone changed while the subscription page was open.",
+      "platforms": [
+        "android",
+        "ios",
+        "mac"
+      ]
+    },
+    {
+      "text": "Misspell a book and the search still takes you to the chapter or verse you typed: “Gnesis 2” now finds Genesis 2, in Books and in Episodes.",
+      "platforms": [
+        "all"
+      ]
+    },
+    {
+      "text": "Fixed a problem that kept the Pro subscription options from loading on the web.",
+      "platforms": [
+        "web"
+      ]
+    },
+    {
+      "text": "Fixed a problem that could leave a screen loading forever on the web. When the connection fails, you now see a message and can try again.",
+      "platforms": [
+        "web"
+      ]
+    }
+  ]
+}
