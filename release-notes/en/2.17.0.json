@@ -169,6 +169,12 @@
       ]
     },
     {
+      "text": "Misspell a book and the search still takes you to the chapter or verse you typed: “Gnesis 2” now finds Genesis 2, in Books and in Episodes.",
+      "platforms": [
+        "all"
+      ]
+    },
+    {
       "text": "On iPhone, Contact support now opens on a screen of its own, so everything it shows is easier to read.",
       "platforms": [
         "ios"
@@ -228,6 +234,12 @@
       ]
     },
     {
+      "text": "In landscape, the options you open from the Profile screen, such as donating or talking to support, now appear in a centered window instead of a panel at the bottom.",
+      "platforms": [
+        "android"
+      ]
+    },
+    {
       "text": "Fixed a problem that could make your Pro subscription seem inactive for a while when the app opened or the internet connection dropped.",
       "platforms": [
         "all"
@@ -277,12 +289,6 @@
       ]
     },
     {
-      "text": "In landscape, the options you open from the Profile screen, such as donating or talking to support, now appear in a centered window instead of a panel at the bottom.",
-      "platforms": [
-        "android"
-      ]
-    },
-    {
       "text": "Narrowing the window with a book or a series open beside its list no longer closes the app.",
       "platforms": [
         "mac"
@@ -318,12 +324,6 @@
         "android",
         "ios",
         "mac"
-      ]
-    },
-    {
-      "text": "Misspell a book and the search still takes you to the chapter or verse you typed: “Gnesis 2” now finds Genesis 2, in Books and in Episodes.",
-      "platforms": [
-        "all"
       ]
     },
     {

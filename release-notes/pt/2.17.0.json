@@ -103,7 +103,7 @@
       ]
     },
     {
-      "text": "O plano de leitura agora tem um menu para mudar a data de início do plano ou deletar o seu progresso.",
+      "text": "O plano de leitura agora tem um menu para mudar a data de início do plano ou apagar o seu progresso.",
       "platforms": [
         "web"
       ]
@@ -127,7 +127,7 @@
       ]
     },
     {
-      "text": "Agora dá para escrever à mão nas anotações dos versículos: escolha “À mão” e use o dedo ou a caneta, com caneta, marca-texto e borracha.",
+      "text": "Agora dá para escrever à mão nas anotações dos versículos: escolha “À mão” e use o dedo ou a caneta stylus, com caneta, marca-texto e borracha.",
       "platforms": [
         "android"
       ]
@@ -166,6 +166,12 @@
       "text": "Destaque só um trecho do versículo: arraste sobre as palavras, ou segure uma delas na tela sensível ao toque, e escolha uma cor. Anotar, compartilhar e copiar também funcionam só com o trecho.",
       "platforms": [
         "web"
+      ]
+    },
+    {
+      "text": "Errou o nome do livro? A busca ainda leva ao capítulo ou versículo digitado: “Gnesis 2” agora encontra Gênesis 2, em Livros e em Episódios.",
+      "platforms": [
+        "all"
       ]
     },
     {
@@ -228,6 +234,12 @@
       ]
     },
     {
+      "text": "Com o aparelho na horizontal, as opções abertas pela tela Perfil, como doar ou falar com o suporte, agora aparecem em uma janela no centro, e não em um painel na parte de baixo.",
+      "platforms": [
+        "android"
+      ]
+    },
+    {
       "text": "Corrigimos um problema que podia fazer sua assinatura Pro parecer inativa por um tempo ao abrir o app ou quando a internet caía.",
       "platforms": [
         "all"
@@ -277,12 +289,6 @@
       ]
     },
     {
-      "text": "Com o aparelho na horizontal, as opções abertas pela tela Perfil, como doar ou falar com o suporte, agora aparecem em uma janela no centro, e não em um painel na parte de baixo.",
-      "platforms": [
-        "android"
-      ]
-    },
-    {
       "text": "Estreitar a janela com um livro ou uma série aberta ao lado da lista não fecha mais o app.",
       "platforms": [
         "mac"
@@ -318,12 +324,6 @@
         "android",
         "ios",
         "mac"
-      ]
-    },
-    {
-      "text": "Errou o nome do livro? A busca ainda leva ao capítulo ou versículo digitado: “Gnesis 2” agora encontra Gênesis 2, em Livros e em Episódios.",
-      "platforms": [
-        "all"
       ]
     },
     {

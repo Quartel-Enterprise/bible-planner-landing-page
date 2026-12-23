@@ -121,7 +121,7 @@
       ]
     },
     {
-      "text": "En tablets y teléfonos plegables abiertos, un botón en el lector abre y cierra el panel lateral con el estudio del capítulo, para que leas solo con el texto en pantalla.",
+      "text": "En tabletas y teléfonos plegables abiertos, un botón en el lector abre y cierra el panel lateral con el estudio del capítulo, para que leas solo con el texto en pantalla.",
       "platforms": [
         "android"
       ]
@@ -133,7 +133,7 @@
       ]
     },
     {
-      "text": "En tablets y plegables, escribe con el lápiz junto a cada versículo: con el panel lateral cerrado, el espacio al lado del texto se convierte en un margen para tus notas.",
+      "text": "En tabletas y plegables, escribe con el lápiz junto a cada versículo: con el panel lateral cerrado, el espacio al lado del texto se convierte en un margen para tus notas.",
       "platforms": [
         "android"
       ]
@@ -166,6 +166,12 @@
       "text": "Resalta solo un fragmento del versículo: arrastra sobre las palabras, o mantén pulsada una en la pantalla táctil, y elige un color. Anotar, compartir y copiar también funcionan solo con el fragmento.",
       "platforms": [
         "web"
+      ]
+    },
+    {
+      "text": "¿Escribiste mal el libro? La búsqueda igual te lleva al capítulo o versículo que pusiste: “Gnesis 2” ahora encuentra Génesis 2, en Libros y en Episodios.",
+      "platforms": [
+        "all"
       ]
     },
     {
@@ -228,6 +234,12 @@
       ]
     },
     {
+      "text": "En horizontal, las opciones que abres desde la pantalla Perfil, como donar o hablar con soporte, ahora aparecen en una ventana en el centro, en lugar de un panel en la parte inferior.",
+      "platforms": [
+        "android"
+      ]
+    },
+    {
       "text": "Corregimos un problema que podía hacer que tu suscripción Pro pareciera inactiva por un rato al abrir la app o cuando se perdía la conexión a internet.",
       "platforms": [
         "all"
@@ -277,12 +289,6 @@
       ]
     },
     {
-      "text": "En horizontal, las opciones que abres desde la pantalla Perfil, como donar o hablar con soporte, ahora aparecen en una ventana en el centro, en lugar de un panel en la parte inferior.",
-      "platforms": [
-        "android"
-      ]
-    },
-    {
       "text": "Estrechar la ventana con un libro o una serie abierta junto a la lista ya no cierra la app.",
       "platforms": [
         "mac"
@@ -318,12 +324,6 @@
         "android",
         "ios",
         "mac"
-      ]
-    },
-    {
-      "text": "¿Escribiste mal el libro? La búsqueda igual te lleva al capítulo o versículo que pusiste: “Gnesis 2” ahora encuentra Génesis 2, en Libros y en Episodios.",
-      "platforms": [
-        "all"
       ]
     },
     {
