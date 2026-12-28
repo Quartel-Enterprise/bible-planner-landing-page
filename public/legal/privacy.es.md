@@ -53,7 +53,7 @@ Si eliges suscribirte a Bible Planner Pro, la compra se procesa a través de Goo
 - No recopilamos ni almacenamos detalles de pago ni tarjetas de crédito.
 - Recibimos la confirmación de la suscripción e información sobre ella, como plan, tienda y vigencia, para desbloquear las funciones Pro y permitirte gestionarla.
 - RevenueCat recibe un identificador de tu cuenta de Bible Planner (o un identificador aleatorio, si no has iniciado sesión), para que la suscripción funcione en todos tus dispositivos.
-- En las aplicaciones, RevenueCat también puede recibir el identificador de instalación de Firebase, usado para contabilizar las compras en nuestras métricas.
+- En las aplicaciones para Android, iOS y macOS, RevenueCat también puede recibir el identificador de instalación de Firebase, usado para contabilizar las compras en nuestras métricas.
 
 ### 2.6 Datos de Analítica y Diagnóstico
 

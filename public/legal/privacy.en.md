@@ -53,7 +53,7 @@ If you choose to subscribe to Bible Planner Pro, the purchase is processed by th
 - We do not collect or store payment details or credit cards.
 - We receive confirmation of your subscription and information about it, such as plan, store, and expiration, to unlock Pro features and let you manage it.
 - RevenueCat receives an identifier of your Bible Planner account (or a random identifier if you have not signed in), so that the subscription works on all your devices.
-- In the apps, RevenueCat may also receive the Firebase installation identifier, used to count purchases in our metrics.
+- In the Android, iOS, and macOS apps, RevenueCat may also receive the Firebase installation identifier, used to count purchases in our metrics.
 
 ### 2.6 Analytics and Diagnostics Data
 

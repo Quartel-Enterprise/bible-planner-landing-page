@@ -53,7 +53,7 @@ Se você optar por assinar o Bible Planner Pro, a compra é processada pela Goog
 - Não coletamos nem armazenamos detalhes de pagamento ou cartões de crédito.
 - Recebemos a confirmação da assinatura e informações sobre ela, como plano, loja e validade, para desbloquear os recursos Pro e permitir que você a gerencie.
 - A RevenueCat recebe um identificador da sua conta do Bible Planner (ou um identificador aleatório, se você não fez login), para que a assinatura valha em todos os seus dispositivos.
-- Nos aplicativos, a RevenueCat também pode receber o identificador de instalação do Firebase, usado para contabilizar as compras em nossas métricas.
+- Nos aplicativos para Android, iOS e macOS, a RevenueCat também pode receber o identificador de instalação do Firebase, usado para contabilizar as compras em nossas métricas.
 
 ### 2.6 Dados de Analytics e Diagnóstico
 
