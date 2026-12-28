@@ -1,6 +1,6 @@
 ---
 title: Termos de Serviço
-updated: 2026-12-21
+updated: 2026-12-28
 ---
 
 ## 1. Aceitação dos Termos {#acceptance-of-terms}
@@ -9,7 +9,7 @@ Ao baixar, instalar, acessar ou usar o Bible Planner ("o App", "o Serviço"), vo
 
 ## 2. Descrição do Serviço {#description-of-service}
 
-O Bible Planner é um aplicativo para celular, Mac e web projetado para ajudá-lo a planejar e acompanhar seu progresso de leitura da Bíblia. O App oferece:
+O Bible Planner é um aplicativo para celular, Mac, Windows e web projetado para ajudá-lo a planejar e acompanhar seu progresso de leitura da Bíblia. O App oferece:
 
 - Planos de Leitura: múltiplos tipos de planos, incluindo ordem dos livros e ordem cronológica
 - Acompanhamento de Progresso: acompanhe o progresso da leitura no nível de livro, capítulo e versículo
@@ -23,7 +23,7 @@ O Bible Planner é um aplicativo para celular, Mac e web projetado para ajudá-l
 - Conta e Sincronização (Opcional): faça login com Google ou Apple para sincronizar seu progresso e preferências entre dispositivos, e gerencie os dispositivos conectados
 - Personalização de Perfil: edite seu nome de exibição e foto de perfil
 - Personalização de Tema: temas claro e escuro, suporte a cores dinâmicas do Material You e seleção de tema personalizado
-- Suporte Multiplataforma: disponível no Android, iOS, macOS e Web
+- Suporte Multiplataforma: disponível no Android, iOS, macOS, Windows e Web
 - Solicitações de Avaliação: o App pode solicitar que você o avalie na Google Play Store ou na Apple App Store, usando o recurso nativo de avaliação da plataforma, em determinados marcos de leitura
 
 ## 3. Contas e Login {#accounts-and-sign-in}
@@ -50,11 +50,11 @@ O Bible Planner oferece uma assinatura opcional 'Pro' com recursos adicionais, c
 
 ### 4.2 Processamento de Pagamento
 
-Os pagamentos são processados pela Google Play Store no Android, pela Apple App Store no iOS e no macOS e por uma página de checkout operada pela RevenueCat na versão Web. Utilizamos a RevenueCat para gerenciar e validar o status da sua assinatura em todas as plataformas. Uma assinatura vinculada à sua conta libera o Pro em todas as plataformas em que você entrar com ela.
+Os pagamentos são processados pela Google Play Store no Android, pela Apple App Store no iOS e no macOS e por uma página de checkout operada pela RevenueCat nas versões para Windows e Web. Utilizamos a RevenueCat para gerenciar e validar o status da sua assinatura em todas as plataformas. Uma assinatura vinculada à sua conta libera o Pro em todas as plataformas em que você entrar com ela.
 
 ### 4.3 Gerenciamento, Troca de Plano e Cancelamento
 
-- Você pode gerenciar ou cancelar sua assinatura a qualquer momento onde a contratou: na Google Play, na App Store ou, para assinaturas feitas na versão Web do App, no portal do assinante. O App mostra o caminho
+- Você pode gerenciar ou cancelar sua assinatura a qualquer momento onde a contratou: na Google Play, na App Store ou, para assinaturas feitas na versão para Windows ou Web do App, no portal do assinante. O App mostra o caminho
 - Ao cancelar, você mantém o Pro até o fim do período já pago
 - Você pode trocar entre os planos mensal e anual. Quando a troca começa a valer e como ela é cobrada dependem da loja e são informados antes da confirmação
 - Reembolsos seguem as políticas da loja em que você assinou e a legislação de proteção ao consumidor aplicável
@@ -176,7 +176,7 @@ O App pode não ser compatível com todos os dispositivos ou versões de sistema
 
 ### 10.4 Serviços de Terceiros
 
-O App integra serviços de terceiros para fornecer seus recursos, incluindo Firebase (Google), Supabase, RevenueCat, Google AdMob, Google Gemini, Microsoft Azure, Cloudflare, Google Sign-In e Sign in with Apple. Não somos responsáveis pela disponibilidade, funcionalidade, segurança ou conteúdo desses serviços de terceiros, que são regidos por seus próprios termos e políticas de privacidade.
+O App integra serviços de terceiros para fornecer seus recursos, incluindo Firebase (Google), Supabase, RevenueCat, Google AdMob, Google Gemini, Microsoft Azure, Microsoft Store, Sentry, Cloudflare, Google Sign-In e Sign in with Apple. Não somos responsáveis pela disponibilidade, funcionalidade, segurança ou conteúdo desses serviços de terceiros, que são regidos por seus próprios termos e políticas de privacidade.
 
 ## 11. Modificações aos Termos {#modifications-to-terms}
 

@@ -1,6 +1,6 @@
 ---
 title: Términos de Servicio
-updated: 2026-12-21
+updated: 2026-12-28
 ---
 
 ## 1. Aceptación de los Términos {#acceptance-of-terms}
@@ -9,7 +9,7 @@ Al descargar, instalar, acceder o utilizar Bible Planner ("la App", "el Servicio
 
 ## 2. Descripción del Servicio {#description-of-service}
 
-Bible Planner es una aplicación para móviles, Mac y web diseñada para ayudarte a planificar y realizar un seguimiento de tu progreso de lectura de la Biblia. La App proporciona:
+Bible Planner es una aplicación para móviles, Mac, Windows y web diseñada para ayudarte a planificar y realizar un seguimiento de tu progreso de lectura de la Biblia. La App proporciona:
 
 - Planes de Lectura: múltiples tipos de planes, incluyendo orden de libros y orden cronológico
 - Seguimiento de Progreso: rastrea el progreso de la lectura a nivel de libro, capítulo y versículo
@@ -23,7 +23,7 @@ Bible Planner es una aplicación para móviles, Mac y web diseñada para ayudart
 - Cuenta y Sincronización (Opcional): inicia sesión con Google o Apple para sincronizar tu progreso y preferencias entre dispositivos, y gestiona los dispositivos conectados
 - Personalización de Perfil: edita tu nombre de usuario y foto de perfil
 - Personalización de Tema: temas claro y oscuro, soporte para colores dinámicos de Material You y selección de tema personalizado
-- Soporte Multiplataforma: disponible en Android, iOS, macOS y Web
+- Soporte Multiplataforma: disponible en Android, iOS, macOS, Windows y Web
 - Solicitudes de Reseña: la App puede pedirte que la califiques en la Google Play Store o la Apple App Store, usando el aviso nativo de reseñas de la plataforma, en ciertos hitos de lectura
 
 ## 3. Cuentas e Inicio de Sesión {#accounts-and-sign-in}
@@ -50,11 +50,11 @@ Bible Planner ofrece una suscripción opcional 'Pro' con funciones adicionales, 
 
 ### 4.2 Procesamiento de Pagos
 
-Los pagos se procesan a través de Google Play Store en Android, de Apple App Store en iOS y macOS y de una página de pago operada por RevenueCat en la versión Web. Utilizamos RevenueCat para gestionar y validar el estado de tu suscripción en todas las plataformas. Una suscripción vinculada a tu cuenta activa Pro en todas las plataformas en las que inicies sesión con ella.
+Los pagos se procesan a través de Google Play Store en Android, de Apple App Store en iOS y macOS y de una página de pago operada por RevenueCat en las versiones para Windows y Web. Utilizamos RevenueCat para gestionar y validar el estado de tu suscripción en todas las plataformas. Una suscripción vinculada a tu cuenta activa Pro en todas las plataformas en las que inicies sesión con ella.
 
 ### 4.3 Gestión, Cambio de Plan y Cancelación
 
-- Puedes gestionar o cancelar tu suscripción en cualquier momento donde la contrataste: en Google Play, en la App Store o, para suscripciones hechas en la versión Web de la App, en el portal del suscriptor. La App te indica el camino
+- Puedes gestionar o cancelar tu suscripción en cualquier momento donde la contrataste: en Google Play, en la App Store o, para suscripciones hechas en la versión para Windows o Web de la App, en el portal del suscriptor. La App te indica el camino
 - Al cancelar, conservas Pro hasta el final del período ya pagado
 - Puedes cambiar entre los planes mensual y anual. Cuándo entra en vigor el cambio y cómo se cobra dependen de la tienda y se informan antes de confirmar
 - Los reembolsos siguen las políticas de la tienda donde te suscribiste y la legislación de protección al consumidor aplicable
@@ -176,7 +176,7 @@ La App puede no ser compatible con todos los dispositivos o versiones de sistema
 
 ### 10.4 Servicios de Terceros
 
-La App integra servicios de terceros para proporcionar sus funciones, incluyendo Firebase (Google), Supabase, RevenueCat, Google AdMob, Google Gemini, Microsoft Azure, Cloudflare, Google Sign-In y Sign in with Apple. No somos responsables de la disponibilidad, funcionalidad, seguridad o contenido de estos servicios de terceros, que se rigen por sus propios términos y políticas de privacidad.
+La App integra servicios de terceros para proporcionar sus funciones, incluyendo Firebase (Google), Supabase, RevenueCat, Google AdMob, Google Gemini, Microsoft Azure, Microsoft Store, Sentry, Cloudflare, Google Sign-In y Sign in with Apple. No somos responsables de la disponibilidad, funcionalidad, seguridad o contenido de estos servicios de terceros, que se rigen por sus propios términos y políticas de privacidad.
 
 ## 11. Modificaciones a los Términos {#modifications-to-terms}
 
