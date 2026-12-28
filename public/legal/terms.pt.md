@@ -9,7 +9,7 @@ Ao baixar, instalar, acessar ou usar o Bible Planner ("o App", "o Serviço"), vo
 
 ## 2. Descrição do Serviço {#description-of-service}
 
-O Bible Planner é um aplicativo para celular, Mac e web projetado para ajudá-lo a planejar e acompanhar seu progresso de leitura da Bíblia. O App oferece:
+O Bible Planner é um aplicativo para celular, Mac, Windows e web projetado para ajudá-lo a planejar e acompanhar seu progresso de leitura da Bíblia. O App oferece:
 
 - Planos de Leitura: múltiplos tipos de planos, incluindo ordem dos livros e ordem cronológica
 - Acompanhamento de Progresso: acompanhe o progresso da leitura no nível de livro, capítulo e versículo

@@ -142,7 +142,7 @@ Seu progresso de leitura, marcações, notas, preferências e downloads são arm
 
 ### 4.2 Sincronização na Nuvem (Ao Fazer Login)
 
-Ao fazer login, seu progresso, marcações, notas, favoritos, preferências, conversas do chat, progresso e votos nos episódios e a lista de dispositivos conectados também são armazenados em nosso banco de dados na nuvem, hospedado pelo Supabase, para permitir sincronização entre dispositivos. Os servidores utilizados por nossos provedores (como Supabase, Google, Cloudflare e RevenueCat) podem estar localizados fora do Brasil; nesses casos, adotamos os cuidados exigidos pela legislação aplicável para proteger seus dados em transferências internacionais.
+Ao fazer login, seu progresso, marcações, notas, favoritos, preferências, conversas do chat, progresso e votos nos episódios e a lista de dispositivos conectados também são armazenados em nosso banco de dados na nuvem, hospedado pelo Supabase, para permitir sincronização entre dispositivos. Os servidores utilizados por nossos provedores (como Supabase, Google, Cloudflare, RevenueCat e Sentry) podem estar localizados fora do Brasil; nesses casos, adotamos os cuidados exigidos pela legislação aplicável para proteger seus dados em transferências internacionais.
 
 ### 4.3 Retenção de Dados
 

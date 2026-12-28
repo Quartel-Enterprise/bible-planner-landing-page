@@ -142,7 +142,7 @@ Tu progreso de lectura, anotaciones, notas, preferencias y descargas se almacena
 
 ### 4.2 Sincronización en la Nube (Al Iniciar Sesión)
 
-Al iniciar sesión, tu progreso, anotaciones, notas, favoritos, preferencias, conversaciones del chat, progreso y votos en los episodios y la lista de dispositivos conectados también se almacenan en nuestra base de datos en la nube, alojada por Supabase, para permitir la sincronización entre dispositivos. Los servidores utilizados por nuestros proveedores (como Supabase, Google, Cloudflare y RevenueCat) pueden estar ubicados fuera de Brasil; en esos casos, adoptamos los cuidados exigidos por la legislación aplicable para proteger tus datos en transferencias internacionales.
+Al iniciar sesión, tu progreso, anotaciones, notas, favoritos, preferencias, conversaciones del chat, progreso y votos en los episodios y la lista de dispositivos conectados también se almacenan en nuestra base de datos en la nube, alojada por Supabase, para permitir la sincronización entre dispositivos. Los servidores utilizados por nuestros proveedores (como Supabase, Google, Cloudflare, RevenueCat y Sentry) pueden estar ubicados fuera de Brasil; en esos casos, adoptamos los cuidados exigidos por la legislación aplicable para proteger tus datos en transferencias internacionales.
 
 ### 4.3 Retención de Datos
 

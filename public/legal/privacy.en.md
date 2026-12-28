@@ -142,7 +142,7 @@ Your reading progress, annotations, notes, preferences, and downloads are stored
 
 ### 4.2 Cloud Sync (When You Sign In)
 
-When you sign in, your progress, annotations, notes, favorites, preferences, chat conversations, episode progress and votes, and connected devices list are also stored in our cloud database, hosted by Supabase, to enable syncing across devices. The servers used by our providers (such as Supabase, Google, Cloudflare, and RevenueCat) may be located outside Brazil; in these cases, we take the precautions required by applicable law to protect your data in international transfers.
+When you sign in, your progress, annotations, notes, favorites, preferences, chat conversations, episode progress and votes, and connected devices list are also stored in our cloud database, hosted by Supabase, to enable syncing across devices. The servers used by our providers (such as Supabase, Google, Cloudflare, RevenueCat, and Sentry) may be located outside Brazil; in these cases, we take the precautions required by applicable law to protect your data in international transfers.
 
 ### 4.3 Data Retention
 

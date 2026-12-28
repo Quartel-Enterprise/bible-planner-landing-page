@@ -9,7 +9,7 @@ By downloading, installing, accessing, or using Bible Planner ("the App", "the S
 
 ## 2. Description of Service {#description-of-service}
 
-Bible Planner is an application for mobile, Mac, and web designed to help you plan and track your Bible reading progress. The App provides:
+Bible Planner is an application for mobile, Mac, Windows, and web designed to help you plan and track your Bible reading progress. The App provides:
 
 - Reading Plans: multiple reading plan types, including books order and chronological order
 - Progress Tracking: track reading progress at the book, chapter, and verse level
