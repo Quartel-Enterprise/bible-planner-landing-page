@@ -65,7 +65,6 @@ En las aplicaciones para Android, iOS y macOS, utilizamos Firebase Analytics, Fi
 - Información técnica del dispositivo: modelo, sistema operativo, versión de la App, idioma y tema
 - Si eres suscriptor Pro (sin detalles de la suscripción) — usado solo para segmentar métricas de uso
 - Estos datos se tratan de forma agregada y, en la mayoría de los casos, no se vinculan directamente a tu nombre o correo electrónico
-- La versión para Linux y la versión anterior para Windows se descontinuaron en diciembre de 2026. Quien aún use una de ellas sigue enviando informes de fallos a Sentry y datos de uso a Google Analytics
 
 ### 2.7 Publicidad (Videos con Recompensa)
 

@@ -65,7 +65,6 @@ In the Android, iOS, and macOS apps, we use Firebase Analytics, Firebase Crashly
 - Technical device information: model, operating system, App version, language, and theme
 - Whether you are a Pro subscriber (no subscription details) — used only to segment usage metrics
 - This data is handled in aggregate and, in most cases, is not directly linked to your name or email
-- The Linux version and the previous Windows version were discontinued in December 2026. Anyone still using one of them continues to send crash reports to Sentry and usage data to Google Analytics
 
 ### 2.7 Advertising (Rewarded Videos)
 
