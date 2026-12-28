@@ -1,11 +1,11 @@
 ---
 title: Política de Privacidad
-updated: 2026-12-18
+updated: 2026-12-28
 ---
 
 ## 1. Introducción {#introduction}
 
-¡Bienvenido a Bible Planner! Esta Política de Privacidad explica cómo recopilamos, usamos, almacenamos y protegemos tu información cuando utilizas nuestra aplicación (disponible en Android, iOS, macOS y Web) y nuestro sitio web. Bible Planner es desarrollado por PI Software LTDA ("nosotros"). Al usar la App, aceptas la recopilación y el uso de información de acuerdo con esta Política.
+¡Bienvenido a Bible Planner! Esta Política de Privacidad explica cómo recopilamos, usamos, almacenamos y protegemos tu información cuando utilizas nuestra aplicación (disponible en Android, iOS, macOS, Windows y Web) y nuestro sitio web. Bible Planner es desarrollado por PI Software LTDA ("nosotros"). Al usar la App, aceptas la recopilación y el uso de información de acuerdo con esta Política.
 
 ## 2. Información que Recopilamos {#information-we-collect}
 
@@ -48,7 +48,7 @@ La App ofrece estudios del día y del capítulo y un chat sobre la Biblia, gener
 
 ### 2.5 Datos de Suscripción (Opcional)
 
-Si eliges suscribirte a Bible Planner Pro, la compra se procesa a través de Google Play Store (Android), de Apple App Store (iOS y macOS) o, en la versión Web, de una página de pago operada por RevenueCat. Utilizamos RevenueCat para gestionar el estado de tu suscripción en todas las plataformas.
+Si eliges suscribirte a Bible Planner Pro, la compra se procesa a través de Google Play Store (Android), de Apple App Store (iOS y macOS) o, en las versiones para Windows y Web, de una página de pago operada por RevenueCat. Utilizamos RevenueCat para gestionar el estado de tu suscripción en todas las plataformas.
 
 - No recopilamos ni almacenamos detalles de pago ni tarjetas de crédito.
 - Recibimos la confirmación de la suscripción e información sobre ella, como plan, tienda y vigencia, para desbloquear las funciones Pro y permitirte gestionarla.
@@ -57,7 +57,7 @@ Si eliges suscribirte a Bible Planner Pro, la compra se procesa a través de Goo
 
 ### 2.6 Datos de Analítica y Diagnóstico
 
-En las aplicaciones para Android, iOS y macOS, utilizamos Firebase Analytics, Firebase Crashlytics, Firebase Remote Config y, en las plataformas de Apple, Firebase Performance Monitoring, para entender cómo se utiliza la App, identificar fallos y mejorar tu experiencia. La versión Web de la App no envía estos datos de analítica. Esto incluye:
+En las aplicaciones para Android, iOS y macOS, utilizamos Firebase Analytics, Firebase Crashlytics, Firebase Remote Config y, en las plataformas de Apple, Firebase Performance Monitoring, para entender cómo se utiliza la App, identificar fallos y mejorar tu experiencia. En la aplicación para Windows, usamos para ello Google Analytics, con un identificador aleatorio de la instalación, y Sentry, que recibe los informes de fallos. La versión Web de la App no envía estos datos de analítica. Esto incluye:
 
 - Pantallas visitadas y acciones realizadas en la App (ej.: completar un día de lectura, abrir un plan, iniciar o completar un episodio)
 - En las búsquedas, solo información como la longitud del texto buscado, nunca el texto en sí. El contenido de tus notas y de los mensajes del chat tampoco se envía a la analítica
@@ -65,7 +65,7 @@ En las aplicaciones para Android, iOS y macOS, utilizamos Firebase Analytics, Fi
 - Información técnica del dispositivo: modelo, sistema operativo, versión de la App, idioma y tema
 - Si eres suscriptor Pro (sin detalles de la suscripción) — usado solo para segmentar métricas de uso
 - Estos datos se tratan de forma agregada y, en la mayoría de los casos, no se vinculan directamente a tu nombre o correo electrónico
-- Las versiones para Windows y Linux se descontinuaron en diciembre de 2026. Quien aún use una versión antigua sigue enviando informes de fallos a Sentry y datos de uso a Google Analytics
+- La versión para Linux y la versión anterior para Windows se descontinuaron en diciembre de 2026. Quien aún use una de ellas sigue enviando informes de fallos a Sentry y datos de uso a Google Analytics
 
 ### 2.7 Publicidad (Videos con Recompensa)
 
@@ -105,7 +105,7 @@ Estos accesos son opcionales y se usan solo cuando utilizas la función:
 
 ### 2.11 Seguridad y Prevención de Abusos
 
-Para confirmar que las solicitudes a nuestro servidor provienen de la App legítima, utilizamos Firebase App Check. Este recurre a Play Integrity (Android), a App Attest o DeviceCheck (Apple) y a reCAPTCHA Enterprise (Web), que analizan información técnica del dispositivo o del navegador. También enviamos a nuestro servidor la versión de la App y la plataforma.
+Para confirmar que las solicitudes a nuestro servidor provienen de la App legítima, utilizamos Firebase App Check. Este recurre a Play Integrity (Android), a App Attest o DeviceCheck (Apple) y a reCAPTCHA Enterprise (Web), que analizan información técnica del dispositivo o del navegador. En Windows, nuestro servidor pregunta a Microsoft Store si la App se obtuvo allí, con un código que la tienda genera para tu cuenta de Microsoft y que no nos dice quién eres. También enviamos a nuestro servidor la versión de la App y la plataforma.
 
 ### 2.12 Datos que NO Recopilamos
 
@@ -146,7 +146,7 @@ Al iniciar sesión, tu progreso, anotaciones, notas, favoritos, preferencias, co
 
 ### 4.3 Retención de Datos
 
-Mantenemos los datos de tu cuenta mientras esté activa. Cuando eliminas tu cuenta desde la App, los datos vinculados a ella se borran de nuestra base de datos activa en el momento de la eliminación, excepto cuando la ley exija su retención. Las copias de seguridad que mantiene el proveedor de la base de datos pueden contener esos datos durante un período limitado, hasta que se reemplacen. Los registros mantenidos por terceros, como los de compras en las tiendas de aplicaciones y en RevenueCat y los datos de analítica, siguen los plazos de retención de esos servicios.
+Mantenemos los datos de tu cuenta mientras esté activa. Cuando eliminas tu cuenta desde la App, los datos vinculados a ella se borran de nuestra base de datos activa en el momento de la eliminación, excepto cuando la ley exija su retención. Las copias de seguridad que mantiene el proveedor de la base de datos pueden contener esos datos durante un período limitado, hasta que se reemplacen. Los registros mantenidos por terceros, como los de compras en las tiendas de aplicaciones y en RevenueCat, los datos de analítica y los informes de fallos, siguen los plazos de retención de esos servicios.
 
 ## 5. Compartición de Datos y Servicios de Terceros {#data-sharing-and-third-party-services}
 
@@ -157,9 +157,11 @@ Bible Planner no vende tus datos. Compartimos información solo con los servicio
 - Microsoft Azure: generación de las voces que narran los capítulos (recibe solo el texto bíblico)
 - Cloudflare: alojamiento del sitio y de la versión Web y entrega de los audios y videos
 - Firebase y Google Analytics (Google): analítica, informes de fallos (Crashlytics), rendimiento, configuración remota de funciones y verificación de la App (App Check)
+- Sentry: informes de fallos de la aplicación para Windows
+- Microsoft Store: distribución de la aplicación para Windows y verificación de la App
 - ipapi.co: estimación de la ciudad y el país a partir de la dirección IP, para la lista de dispositivos conectados
 - Google AdMob: visualización de los videos con recompensa opcionales y gestión del consentimiento publicitario
-- RevenueCat: gestión y validación de suscripciones (en la versión Web, también el pago)
+- RevenueCat: gestión y validación de suscripciones (en las versiones para Windows y Web, también el pago)
 - Google Sign-In y Sign in with Apple: autenticación de cuenta
 - Tiendas de Aplicaciones (Apple/Google): procesamiento de pagos
 - OpenAI (anuncios de ChatGPT) y Meta: medición de campañas publicitarias (visitas al sitio, clics de descarga e instalaciones atribuidas)
@@ -177,7 +179,7 @@ De acuerdo con la Ley General de Protección de Datos de Brasil (LGPD) y otras l
 
 ## 7. Eliminación de Cuenta y Datos {#account-and-data-deletion}
 
-Puedes eliminar tu cuenta directamente en la App, con la opción "Eliminar cuenta" del Perfil. La eliminación es permanente y borra de nuestros servidores tu cuenta, foto de perfil, progreso, anotaciones, notas, conversaciones y borradores del chat, registros de uso de la IA y de contenidos desbloqueados, datos de episodios, preferencias y dispositivos conectados. Las copias de seguridad y los registros de compra siguen la Sección 4.3. La eliminación no cancela la suscripción Pro: cancélala antes en la tienda o en la versión Web de la App, donde te hayas suscrito. Si no tienes acceso a la App, solicita la eliminación por correo a quare.software@gmail.com, indicando el correo utilizado para iniciar sesión. También puedes borrar tu progreso de lectura desde la propia App, sin eliminar la cuenta.
+Puedes eliminar tu cuenta directamente en la App, con la opción "Eliminar cuenta" del Perfil. La eliminación es permanente y borra de nuestros servidores tu cuenta, foto de perfil, progreso, anotaciones, notas, conversaciones y borradores del chat, registros de uso de la IA y de contenidos desbloqueados, datos de episodios, preferencias y dispositivos conectados. Las copias de seguridad y los registros de compra siguen la Sección 4.3. La eliminación no cancela la suscripción Pro: cancélala antes en la tienda o en la App, en la versión para Windows o Web, donde te hayas suscrito. Si no tienes acceso a la App, solicita la eliminación por correo a quare.software@gmail.com, indicando el correo utilizado para iniciar sesión. También puedes borrar tu progreso de lectura desde la propia App, sin eliminar la cuenta.
 
 ## 8. Privacidad de los Niños {#childrens-privacy}
 
@@ -197,4 +199,4 @@ Si tienes preguntas sobre esta Política de Privacidad o deseas ejercer tus dere
 
 > **Resumen**
 >
-> Bible Planner funciona sin conexión para el progreso básico de lectura y ofrece inicio de sesión opcional (Google/Apple) para sincronizar tus datos entre dispositivos y usar funciones como los estudios con IA, el chat y la narración de los capítulos. Al iniciar sesión, recopilamos tu nombre, correo electrónico, foto de perfil y la ubicación aproximada de los dispositivos conectados a tu cuenta. Las preguntas del chat son procesadas por Google Gemini y se guardan en tu cuenta hasta que las elimines. Utilizamos Firebase y Google Analytics para entender el uso de la App y del sitio, y medimos nuestras campañas publicitarias con los píxeles de OpenAI y Meta. Los anuncios en la App aparecen solo como videos con recompensa opcionales. No vendemos tus datos. Puedes eliminar tu cuenta y tus datos en cualquier momento desde la propia App o por correo a quare.software@gmail.com.
+> Bible Planner funciona sin conexión para el progreso básico de lectura y ofrece inicio de sesión opcional (Google/Apple) para sincronizar tus datos entre dispositivos y usar funciones como los estudios con IA, el chat y la narración de los capítulos. Al iniciar sesión, recopilamos tu nombre, correo electrónico, foto de perfil y la ubicación aproximada de los dispositivos conectados a tu cuenta. Las preguntas del chat son procesadas por Google Gemini y se guardan en tu cuenta hasta que las elimines. Utilizamos Firebase, Google Analytics y, en Windows, Sentry para entender el uso de la App y del sitio y corregir fallos, y medimos nuestras campañas publicitarias con los píxeles de OpenAI y Meta. Los anuncios en la App aparecen solo como videos con recompensa opcionales. No vendemos tus datos. Puedes eliminar tu cuenta y tus datos en cualquier momento desde la propia App o por correo a quare.software@gmail.com.

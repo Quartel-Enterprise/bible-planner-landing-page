@@ -1,6 +1,6 @@
 ---
 title: Terms of Service
-updated: 2026-12-21
+updated: 2026-12-28
 ---
 
 ## 1. Acceptance of Terms {#acceptance-of-terms}
@@ -23,7 +23,7 @@ Bible Planner is an application for mobile, Mac, and web designed to help you pl
 - Account and Sync (Optional): sign in with Google or Apple to sync your progress and preferences across devices, and manage connected devices
 - Profile Customization: edit your display name and profile photo
 - Theme Customization: light and dark themes, Material You dynamic colors support, and custom theme selection
-- Multi-platform Support: available on Android, iOS, macOS, and Web
+- Multi-platform Support: available on Android, iOS, macOS, Windows, and Web
 - App Store Review Prompts: the App may ask you to rate it on the Google Play Store or Apple App Store, using the platform's native review prompt, at certain reading milestones
 
 ## 3. Accounts and Sign-In {#accounts-and-sign-in}
@@ -50,11 +50,11 @@ Bible Planner offers an optional 'Pro' subscription with additional features, su
 
 ### 4.2 Payment Processing
 
-Payments are processed by the Google Play Store on Android, by the Apple App Store on iOS and macOS, and by a checkout page operated by RevenueCat in the Web version. We use RevenueCat to manage and validate your subscription status on all platforms. A subscription linked to your account unlocks Pro on every platform where you sign in with it.
+Payments are processed by the Google Play Store on Android, by the Apple App Store on iOS and macOS, and by a checkout page operated by RevenueCat in the Windows and Web versions. We use RevenueCat to manage and validate your subscription status on all platforms. A subscription linked to your account unlocks Pro on every platform where you sign in with it.
 
 ### 4.3 Management, Plan Changes, and Cancellation
 
-- You can manage or cancel your subscription at any time where you subscribed: in Google Play, in the App Store, or, for subscriptions made in the Web version of the App, in the subscriber portal. The App shows you the way
+- You can manage or cancel your subscription at any time where you subscribed: in Google Play, in the App Store, or, for subscriptions made in the Windows or Web version of the App, in the subscriber portal. The App shows you the way
 - When you cancel, you keep Pro until the end of the period already paid for
 - You can switch between the monthly and annual plans. When the change takes effect and how it is charged depend on the store and are shown before you confirm
 - Refunds follow the policies of the store where you subscribed and applicable consumer protection law
@@ -176,7 +176,7 @@ The App may not be compatible with all devices or operating system versions. We 
 
 ### 10.4 Third-Party Services
 
-The App integrates third-party services to provide its features, including Firebase (Google), Supabase, RevenueCat, Google AdMob, Google Gemini, Microsoft Azure, Cloudflare, Google Sign-In, and Sign in with Apple. We are not responsible for the availability, functionality, security, or content of these third-party services, which are governed by their own terms and privacy policies.
+The App integrates third-party services to provide its features, including Firebase (Google), Supabase, RevenueCat, Google AdMob, Google Gemini, Microsoft Azure, Microsoft Store, Sentry, Cloudflare, Google Sign-In, and Sign in with Apple. We are not responsible for the availability, functionality, security, or content of these third-party services, which are governed by their own terms and privacy policies.
 
 ## 11. Modifications to Terms {#modifications-to-terms}
 
