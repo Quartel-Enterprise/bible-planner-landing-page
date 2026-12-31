@@ -139,7 +139,7 @@ Utilizamos la información recopilada para:
 
 ### 4.1 Almacenamiento Local
 
-Tu progreso de lectura, anotaciones, notas, preferencias y descargas se almacenan localmente en tu dispositivo. En la versión Web, se guardan en el almacenamiento de tu navegador, junto con tu sesión; borrar los datos del sitio en el navegador los elimina. Si no inicias sesión, tu progreso, tus anotaciones y tus notas permanecen solo en tu dispositivo.
+Tu progreso de lectura, anotaciones, notas, preferencias y descargas se almacenan localmente en tu dispositivo. En la versión Web, se guardan en el almacenamiento de tu navegador, junto con tu sesión y el identificador de instalación de Firebase usado para los informes de fallos (Sección 2.6); borrar los datos del sitio en el navegador los elimina. Si no inicias sesión, tu progreso, tus anotaciones y tus notas permanecen solo en tu dispositivo.
 
 ### 4.2 Sincronización en la Nube (Al Iniciar Sesión)
 

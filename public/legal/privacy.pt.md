@@ -139,7 +139,7 @@ Utilizamos as informações coletadas para:
 
 ### 4.1 Armazenamento Local
 
-Seu progresso de leitura, marcações, notas, preferências e downloads são armazenados localmente no seu dispositivo. Na versão Web, ficam no armazenamento do seu navegador, junto com a sua sessão de login; limpar os dados do site no navegador os apaga. Se você não fizer login, seu progresso, suas marcações e suas notas permanecem apenas no seu dispositivo.
+Seu progresso de leitura, marcações, notas, preferências e downloads são armazenados localmente no seu dispositivo. Na versão Web, ficam no armazenamento do seu navegador, junto com a sua sessão de login e o identificador de instalação do Firebase usado nos relatórios de falha (Seção 2.6); limpar os dados do site no navegador os apaga. Se você não fizer login, seu progresso, suas marcações e suas notas permanecem apenas no seu dispositivo.
 
 ### 4.2 Sincronização na Nuvem (Ao Fazer Login)
 

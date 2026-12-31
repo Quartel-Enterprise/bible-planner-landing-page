@@ -139,7 +139,7 @@ We use the information we collect to:
 
 ### 4.1 Local Storage
 
-Your reading progress, annotations, notes, preferences, and downloads are stored locally on your device. In the Web version, they are kept in your browser's storage, along with your sign-in session; clearing the site's data in the browser erases them. If you do not sign in, your progress, annotations, and notes stay only on your device.
+Your reading progress, annotations, notes, preferences, and downloads are stored locally on your device. In the Web version, they are kept in your browser's storage, along with your sign-in session and the Firebase installation identifier used for crash reports (Section 2.6); clearing the site's data in the browser erases them. If you do not sign in, your progress, annotations, and notes stay only on your device.
 
 ### 4.2 Cloud Sync (When You Sign In)
 
