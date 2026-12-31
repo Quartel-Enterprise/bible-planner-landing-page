@@ -1,6 +1,6 @@
 ---
 title: Política de Privacidade
-updated: 2026-12-28
+updated: 2026-12-31
 ---
 
 ## 1. Introdução {#introduction}
@@ -57,7 +57,7 @@ Se você optar por assinar o Bible Planner Pro, a compra é processada pela Goog
 
 ### 2.6 Dados de Analytics e Diagnóstico
 
-Nos aplicativos para Android, iOS e macOS, utilizamos o Firebase Analytics, o Firebase Crashlytics, o Firebase Remote Config e, nas plataformas Apple, o Firebase Performance Monitoring, para entender como o App é utilizado, identificar falhas e melhorar sua experiência. No aplicativo para Windows, usamos para isso o Google Analytics, com um identificador aleatório da instalação, e o Sentry, que recebe os relatórios de falha. A versão Web do App não envia esses dados de analytics. Isso inclui:
+Nos aplicativos para Android, iOS e macOS, utilizamos o Firebase Analytics, o Firebase Crashlytics, o Firebase Remote Config e, nas plataformas Apple, o Firebase Performance Monitoring, para entender como o App é utilizado, identificar falhas e melhorar sua experiência. No aplicativo para Windows, usamos para isso o Google Analytics, com um identificador aleatório da instalação, e o Sentry, que recebe os relatórios de falha. Isso inclui:
 
 - Telas visitadas e ações realizadas no App (ex: concluir um dia de leitura, abrir um plano, iniciar ou concluir um episódio)
 - Nas buscas, apenas informações como o tamanho do texto pesquisado, nunca o texto em si. O conteúdo das suas notas e das mensagens do chat também não é enviado ao analytics
@@ -65,6 +65,8 @@ Nos aplicativos para Android, iOS e macOS, utilizamos o Firebase Analytics, o Fi
 - Informações técnicas do dispositivo: modelo, sistema operacional, versão do App, idioma e tema
 - Se você é assinante Pro (sem detalhes da assinatura) — usado apenas para segmentar métricas de uso
 - Esses dados são tratados de forma agregada e, na maioria dos casos, não são vinculados diretamente ao seu nome ou e-mail
+
+Na versão Web do App, não enviamos dados de analytics sobre as telas que você visita, o que você faz ou o que você busca, mas enviamos relatórios de erros e falhas ao Firebase Crashlytics. Ele recebe um registro quando uma visita começa, o que nos permite contar as visitas de cada instalação e ver em quantas delas há falhas, e, quando algo falha, o tipo, a mensagem e o rastreamento técnico do erro, junto com a versão do App, um identificador aleatório da visita e um identificador aleatório de instalação do Firebase guardado no seu navegador. Como em qualquer requisição na web, seu endereço IP e a identificação do seu navegador (user agent) chegam ao Google quando esses dados são enviados. Não acrescentamos a esses relatórios seu nome, e-mail ou identificador de conta, embora a mensagem ou o rastreamento técnico de um erro possa eventualmente conter informações sobre você.
 
 ### 2.7 Publicidade (Vídeos com Recompensa)
 
@@ -137,7 +139,7 @@ Utilizamos as informações coletadas para:
 
 ### 4.1 Armazenamento Local
 
-Seu progresso de leitura, marcações, notas, preferências e downloads são armazenados localmente no seu dispositivo. Na versão Web, ficam no armazenamento do seu navegador, junto com a sua sessão de login; limpar os dados do site no navegador os apaga. Se você não fizer login, seu progresso, suas marcações e suas notas permanecem apenas no seu dispositivo.
+Seu progresso de leitura, marcações, notas, preferências e downloads são armazenados localmente no seu dispositivo. Na versão Web, ficam no armazenamento do seu navegador, junto com a sua sessão de login e o identificador de instalação do Firebase usado nos relatórios de falha (Seção 2.6); limpar os dados do site no navegador os apaga. Se você não fizer login, seu progresso, suas marcações e suas notas permanecem apenas no seu dispositivo.
 
 ### 4.2 Sincronização na Nuvem (Ao Fazer Login)
 

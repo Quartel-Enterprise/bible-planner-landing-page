@@ -1,6 +1,6 @@
 ---
 title: Privacy Policy
-updated: 2026-12-28
+updated: 2026-12-31
 ---
 
 ## 1. Introduction {#introduction}
@@ -57,7 +57,7 @@ If you choose to subscribe to Bible Planner Pro, the purchase is processed by th
 
 ### 2.6 Analytics and Diagnostics Data
 
-In the Android, iOS, and macOS apps, we use Firebase Analytics, Firebase Crashlytics, Firebase Remote Config and, on Apple platforms, Firebase Performance Monitoring to understand how the App is used, identify crashes, and improve your experience. In the Windows app, we use Google Analytics for this, with a random identifier of the installation, and Sentry, which receives the crash reports. The Web version of the App does not send this analytics data. This includes:
+In the Android, iOS, and macOS apps, we use Firebase Analytics, Firebase Crashlytics, Firebase Remote Config and, on Apple platforms, Firebase Performance Monitoring to understand how the App is used, identify crashes, and improve your experience. In the Windows app, we use Google Analytics for this, with a random identifier of the installation, and Sentry, which receives the crash reports. This includes:
 
 - Screens visited and actions taken in the App (e.g., completing a reading day, opening a plan, starting or finishing an episode)
 - For searches, only information such as the length of the text searched, never the text itself. The content of your notes and chat messages is not sent to analytics either
@@ -65,6 +65,8 @@ In the Android, iOS, and macOS apps, we use Firebase Analytics, Firebase Crashly
 - Technical device information: model, operating system, App version, language, and theme
 - Whether you are a Pro subscriber (no subscription details) — used only to segment usage metrics
 - This data is handled in aggregate and, in most cases, is not directly linked to your name or email
+
+In the Web version of the App, we do not send analytics about the screens you visit, what you do, or what you search for, but we do send crash and error reports to Firebase Crashlytics. It receives a record when a visit starts, which lets us count the visits of each installation and see how many of them have failures, and, when something fails, the error's type, message, and technical trace, together with the App version, a random identifier of the visit, and a random Firebase installation identifier kept in your browser. As with any web request, your IP address and your browser's identification (user agent) reach Google when these are sent. We do not add your name, email, or account identifier to these reports, although an error's message or technical trace may occasionally contain information about you.
 
 ### 2.7 Advertising (Rewarded Videos)
 
@@ -137,7 +139,7 @@ We use the information we collect to:
 
 ### 4.1 Local Storage
 
-Your reading progress, annotations, notes, preferences, and downloads are stored locally on your device. In the Web version, they are kept in your browser's storage, along with your sign-in session; clearing the site's data in the browser erases them. If you do not sign in, your progress, annotations, and notes stay only on your device.
+Your reading progress, annotations, notes, preferences, and downloads are stored locally on your device. In the Web version, they are kept in your browser's storage, along with your sign-in session and the Firebase installation identifier used for crash reports (Section 2.6); clearing the site's data in the browser erases them. If you do not sign in, your progress, annotations, and notes stay only on your device.
 
 ### 4.2 Cloud Sync (When You Sign In)
 
