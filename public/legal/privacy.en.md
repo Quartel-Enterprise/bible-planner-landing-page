@@ -66,7 +66,7 @@ In the Android, iOS, and macOS apps, we use Firebase Analytics, Firebase Crashly
 - Whether you are a Pro subscriber (no subscription details) — used only to segment usage metrics
 - This data is handled in aggregate and, in most cases, is not directly linked to your name or email
 
-In the Web version of the App, we do not send product analytics (screens, actions, or searches), but we do send crash and error reports to Firebase Crashlytics. It receives a record when a visit starts and, when something fails, the error's type, message, and technical trace, together with the App version, a random identifier of the visit, and a random Firebase installation identifier kept in your browser. As with any web request, your IP address and your browser's identification (user agent) reach Google when these are sent. We do not attach your name, email, or account identifier to them.
+In the Web version of the App, we do not send analytics about the screens you visit, what you do, or what you search for, but we do send crash and error reports to Firebase Crashlytics. It receives a record when a visit starts, which lets us count the visits of each installation and see how many of them have failures, and, when something fails, the error's type, message, and technical trace, together with the App version, a random identifier of the visit, and a random Firebase installation identifier kept in your browser. As with any web request, your IP address and your browser's identification (user agent) reach Google when these are sent. We do not add your name, email, or account identifier to these reports, although an error's message or technical trace may occasionally contain information about you.
 
 ### 2.7 Advertising (Rewarded Videos)
 
