@@ -1,6 +1,6 @@
 ---
 title: Política de Privacidad
-updated: 2026-12-31
+updated: 2027-01-01
 ---
 
 ## 1. Introducción {#introduction}
@@ -66,7 +66,9 @@ En las aplicaciones para Android, iOS y macOS, utilizamos Firebase Analytics, Fi
 - Si eres suscriptor Pro (sin detalles de la suscripción) — usado solo para segmentar métricas de uso
 - Estos datos se tratan de forma agregada y, en la mayoría de los casos, no se vinculan directamente a tu nombre o correo electrónico
 
-En la versión Web de la App no enviamos datos de analítica sobre las pantallas que visitas, lo que haces ni lo que buscas, pero sí enviamos informes de errores y fallos a Firebase Crashlytics. Este recibe un registro cuando comienza una visita, lo que nos permite contar las visitas de cada instalación y ver en cuántas de ellas hay fallos, y, cuando algo falla, el tipo, el mensaje y la traza técnica del error, junto con la versión de la App, un identificador aleatorio de la visita y un identificador aleatorio de instalación de Firebase guardado en tu navegador. Como en cualquier solicitud web, tu dirección IP y la identificación de tu navegador (user agent) llegan a Google cuando se envían estos datos. No añadimos a estos informes tu nombre, correo electrónico ni identificador de cuenta, aunque el mensaje o la traza técnica de un error puede contener ocasionalmente información sobre ti.
+En la versión Web de la App usamos Google Analytics (Firebase) solo si lo aceptas en el aviso que muestra la App. Hasta entonces, y si lo rechazas, no se carga ningún código de analítica y no se envía nada a Google Analytics. Si lo aceptas, recibe las pantallas que visitas, las acciones que realizas, si eres suscriptor Pro, información técnica de tu navegador y dispositivo, tu idioma y tu ubicación aproximada, y usa cookies (_ga y _ga_NB0EFEKLPG) con un identificador aleatorio del navegador. No las usamos para publicidad. Puedes cambiar tu elección en cualquier momento en Perfil, en «Cookies de análisis»; rechazar detiene la recopilación y borra esas cookies.
+
+En la versión Web también enviamos informes de errores y fallos a Firebase Crashlytics, aceptes o no la analítica. Este recibe un registro cuando comienza una visita, lo que nos permite contar las visitas de cada instalación y ver en cuántas de ellas hay fallos, y, cuando algo falla, el tipo, el mensaje y la traza técnica del error, junto con la versión de la App, un identificador aleatorio de la visita y un identificador aleatorio de instalación de Firebase guardado en tu navegador. Como en cualquier solicitud web, tu dirección IP y la identificación de tu navegador (user agent) llegan a Google cuando se envían estos datos. No añadimos a estos informes tu nombre, correo electrónico ni identificador de cuenta, aunque el mensaje o la traza técnica de un error puede contener ocasionalmente información sobre ti.
 
 ### 2.7 Publicidad (Videos con Recompensa)
 
@@ -139,7 +141,7 @@ Utilizamos la información recopilada para:
 
 ### 4.1 Almacenamiento Local
 
-Tu progreso de lectura, anotaciones, notas, preferencias y descargas se almacenan localmente en tu dispositivo. En la versión Web, se guardan en el almacenamiento de tu navegador, junto con tu sesión y el identificador de instalación de Firebase usado para los informes de fallos (Sección 2.6); borrar los datos del sitio en el navegador los elimina. Si no inicias sesión, tu progreso, tus anotaciones y tus notas permanecen solo en tu dispositivo.
+Tu progreso de lectura, anotaciones, notas, preferencias y descargas se almacenan localmente en tu dispositivo. En la versión Web, se guardan en el almacenamiento de tu navegador, junto con tu sesión y el identificador de instalación de Firebase usado para los informes de fallos, tu elección sobre las cookies de análisis y, si las aceptas, esas cookies (Sección 2.6); borrar los datos del sitio en el navegador los elimina. Si no inicias sesión, tu progreso, tus anotaciones y tus notas permanecen solo en tu dispositivo.
 
 ### 4.2 Sincronización en la Nube (Al Iniciar Sesión)
 
@@ -200,4 +202,4 @@ Si tienes preguntas sobre esta Política de Privacidad o deseas ejercer tus dere
 
 > **Resumen**
 >
-> Bible Planner funciona sin conexión para el progreso básico de lectura y ofrece inicio de sesión opcional (Google/Apple) para sincronizar tus datos entre dispositivos y usar funciones como los estudios con IA, el chat y la narración de los capítulos. Al iniciar sesión, recopilamos tu nombre, correo electrónico, foto de perfil y la ubicación aproximada de los dispositivos conectados a tu cuenta. Las preguntas del chat son procesadas por Google Gemini y se guardan en tu cuenta hasta que las elimines. Utilizamos Firebase, Google Analytics y, en Windows, Sentry para entender el uso de la App y del sitio y corregir fallos, y medimos nuestras campañas publicitarias con los píxeles de OpenAI y Meta. Los anuncios en la App aparecen solo como videos con recompensa opcionales. No vendemos tus datos. Puedes eliminar tu cuenta y tus datos en cualquier momento desde la propia App o por correo a quare.software@gmail.com.
+> Bible Planner funciona sin conexión para el progreso básico de lectura y ofrece inicio de sesión opcional (Google/Apple) para sincronizar tus datos entre dispositivos y usar funciones como los estudios con IA, el chat y la narración de los capítulos. Al iniciar sesión, recopilamos tu nombre, correo electrónico, foto de perfil y la ubicación aproximada de los dispositivos conectados a tu cuenta. Las preguntas del chat son procesadas por Google Gemini y se guardan en tu cuenta hasta que las elimines. Utilizamos Firebase, Google Analytics y, en Windows, Sentry para entender el uso de la App y del sitio y corregir fallos (en la versión Web, la analítica solo si la aceptas), y medimos nuestras campañas publicitarias con los píxeles de OpenAI y Meta. Los anuncios en la App aparecen solo como videos con recompensa opcionales. No vendemos tus datos. Puedes eliminar tu cuenta y tus datos en cualquier momento desde la propia App o por correo a quare.software@gmail.com.
