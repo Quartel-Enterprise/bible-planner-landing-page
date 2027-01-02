@@ -167,7 +167,7 @@ const en = {
         freeName: 'Free',
         free: ['Both one-year reading plans', 'The complete Bible, offline too', 'Progress by book, chapter and verse', 'Highlights on the verse', 'The introductory episode of 48 books'],
         proName: 'Pro',
-        pro: ['Every episode, and their downloads', 'Chapter narration without limits', 'Unlimited AI studies and chat', 'Unlimited notes', 'The full highlight palette'],
+        pro: ['Every episode, and their downloads', 'Chapter narration without limits', 'Unlimited studies and AI chat', 'Unlimited notes', 'The full highlight palette'],
         proNote: 'Monthly or annual. The price for your region is shown in the app before you subscribe.',
     },
     privacy: {
@@ -358,7 +358,7 @@ const pt: LandingCopy = {
         freeName: 'Grátis',
         free: ['Os dois planos de leitura de 1 ano', 'A Bíblia completa, também offline', 'Progresso por livro, capítulo e versículo', 'Destaques no versículo', 'O episódio de introdução de 48 livros'],
         proName: 'Pro',
-        pro: ['Todos os episódios, e o download deles', 'Narração dos capítulos sem limite', 'Estudos e chat com IA ilimitados', 'Notas ilimitadas', 'A paleta completa de destaques'],
+        pro: ['Todos os episódios, e o download deles', 'Narração dos capítulos sem limite', 'Estudos ilimitados e chat com IA ilimitado', 'Notas ilimitadas', 'A paleta completa de destaques'],
         proNote: 'Mensal ou anual. O preço da sua região aparece no app antes de assinar.',
     },
     privacy: {
@@ -547,7 +547,7 @@ const es: LandingCopy = {
         freeName: 'Gratis',
         free: ['Los dos planes de lectura de 1 año', 'La Biblia completa, también sin conexión', 'Progreso por libro, capítulo y versículo', 'Resaltados en el versículo', 'El episodio de introducción de 48 libros'],
         proName: 'Pro',
-        pro: ['Todos los episodios, y su descarga', 'Narración de capítulos sin límite', 'Estudios y chat con IA ilimitados', 'Notas ilimitadas', 'La paleta completa de resaltados'],
+        pro: ['Todos los episodios, y su descarga', 'Narración de capítulos sin límite', 'Estudios ilimitados y chat con IA ilimitado', 'Notas ilimitadas', 'La paleta completa de resaltados'],
         proNote: 'Mensual o anual. El precio de tu región aparece en la app antes de suscribirte.',
     },
     privacy: {
