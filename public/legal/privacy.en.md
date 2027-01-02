@@ -66,7 +66,7 @@ In the Android, iOS, and macOS apps, we use Firebase Analytics, Firebase Crashly
 - Whether you are a Pro subscriber (no subscription details) — used only to segment usage metrics
 - This data is handled in aggregate and, in most cases, is not directly linked to your name or email
 
-In the Web version of the App, we also use Google Analytics (Firebase) while you use it. It receives the screens you visit, the actions you take, whether you are a Pro subscriber, technical information about your browser and device, your language and your approximate location, and it uses cookies (_ga and _ga_NB0EFEKLPG) with a random identifier of the browser. We do not use them for advertising. Clearing the site's data in the browser removes them, and browser settings or extensions that block cookies or Google Analytics also apply.
+In the Web version of the App, we also use Google Analytics (Firebase) while you use it. It receives the screens you visit, the actions you take, whether you are a Pro subscriber, technical information about your browser and device, your language and your approximate location (estimated from your IP address, which reaches Google as with any web request), and it uses cookies (_ga and _ga_NB0EFEKLPG) with a random identifier of the browser. We do not use them for advertising. Clearing the site's data in the browser removes them, and browser settings or extensions that block cookies or Google Analytics also apply.
 
 In the Web version we also send crash and error reports to Firebase Crashlytics. It receives a record when a visit starts, which lets us count the visits of each installation and see how many of them have failures, and, when something fails, the error's type, message, and technical trace, together with the App version, a random identifier of the visit, and a random Firebase installation identifier kept in your browser. As with any web request, your IP address and your browser's identification (user agent) reach Google when these are sent. We do not add your name, email, or account identifier to these reports, although an error's message or technical trace may occasionally contain information about you.
 
@@ -141,7 +141,7 @@ We use the information we collect to:
 
 ### 4.1 Local Storage
 
-Your reading progress, annotations, notes, preferences, and downloads are stored locally on your device. In the Web version, they are kept in your browser's storage, along with your sign-in session and the Firebase installation identifier used for crash reports and the Google Analytics cookies (Section 2.6); clearing the site's data in the browser erases them. If you do not sign in, your progress, annotations, and notes stay only on your device.
+Your reading progress, annotations, notes, preferences, and downloads are stored locally on your device. In the Web version, they are kept in your browser's storage, along with your sign-in session, the Google Analytics cookies, and the Firebase installation identifier used for crash reports (Section 2.6); clearing the site's data in the browser erases them. If you do not sign in, your progress, annotations, and notes stay only on your device.
 
 ### 4.2 Cloud Sync (When You Sign In)
 
