@@ -1,6 +1,6 @@
 ---
 title: Política de Privacidade
-updated: 2026-12-31
+updated: 2027-01-01
 ---
 
 ## 1. Introdução {#introduction}
@@ -66,7 +66,9 @@ Nos aplicativos para Android, iOS e macOS, utilizamos o Firebase Analytics, o Fi
 - Se você é assinante Pro (sem detalhes da assinatura) — usado apenas para segmentar métricas de uso
 - Esses dados são tratados de forma agregada e, na maioria dos casos, não são vinculados diretamente ao seu nome ou e-mail
 
-Na versão Web do App, não enviamos dados de analytics sobre as telas que você visita, o que você faz ou o que você busca, mas enviamos relatórios de erros e falhas ao Firebase Crashlytics. Ele recebe um registro quando uma visita começa, o que nos permite contar as visitas de cada instalação e ver em quantas delas há falhas, e, quando algo falha, o tipo, a mensagem e o rastreamento técnico do erro, junto com a versão do App, um identificador aleatório da visita e um identificador aleatório de instalação do Firebase guardado no seu navegador. Como em qualquer requisição na web, seu endereço IP e a identificação do seu navegador (user agent) chegam ao Google quando esses dados são enviados. Não acrescentamos a esses relatórios seu nome, e-mail ou identificador de conta, embora a mensagem ou o rastreamento técnico de um erro possa eventualmente conter informações sobre você.
+Na versão Web do App, também usamos o Google Analytics (Firebase) enquanto você a usa. Ele recebe as telas que você visita, as ações que você realiza, se você é assinante Pro, informações técnicas do seu navegador e dispositivo, seu idioma e sua localização aproximada, e usa cookies (_ga e _ga_NB0EFEKLPG) com um identificador aleatório do navegador. Não os usamos para publicidade. Limpar os dados do site no navegador os remove, e as configurações ou extensões do navegador que bloqueiam cookies ou o Google Analytics também valem.
+
+Na versão Web, também enviamos relatórios de erros e falhas ao Firebase Crashlytics. Ele recebe um registro quando uma visita começa, o que nos permite contar as visitas de cada instalação e ver em quantas delas há falhas, e, quando algo falha, o tipo, a mensagem e o rastreamento técnico do erro, junto com a versão do App, um identificador aleatório da visita e um identificador aleatório de instalação do Firebase guardado no seu navegador. Como em qualquer requisição na web, seu endereço IP e a identificação do seu navegador (user agent) chegam ao Google quando esses dados são enviados. Não acrescentamos a esses relatórios seu nome, e-mail ou identificador de conta, embora a mensagem ou o rastreamento técnico de um erro possa eventualmente conter informações sobre você.
 
 ### 2.7 Publicidade (Vídeos com Recompensa)
 
@@ -139,7 +141,7 @@ Utilizamos as informações coletadas para:
 
 ### 4.1 Armazenamento Local
 
-Seu progresso de leitura, marcações, notas, preferências e downloads são armazenados localmente no seu dispositivo. Na versão Web, ficam no armazenamento do seu navegador, junto com a sua sessão de login e o identificador de instalação do Firebase usado nos relatórios de falha (Seção 2.6); limpar os dados do site no navegador os apaga. Se você não fizer login, seu progresso, suas marcações e suas notas permanecem apenas no seu dispositivo.
+Seu progresso de leitura, marcações, notas, preferências e downloads são armazenados localmente no seu dispositivo. Na versão Web, ficam no armazenamento do seu navegador, junto com a sua sessão de login e o identificador de instalação do Firebase usado nos relatórios de falha e os cookies do Google Analytics (Seção 2.6); limpar os dados do site no navegador os apaga. Se você não fizer login, seu progresso, suas marcações e suas notas permanecem apenas no seu dispositivo.
 
 ### 4.2 Sincronização na Nuvem (Ao Fazer Login)
 
